@@ -1,0 +1,68 @@
+---
+// Placeholder used everywhere the real content is temporarily hidden.
+// Artwork: Wikimedia Commons "Emoji u1f6a7.svg" (Apache License 2.0) — see
+// CREDITS.md at the repo root for the attribution and licence text.
+interface Props {
+	heading?: string;
+}
+
+const { heading = 'Page under construction' } = Astro.props;
+---
+
+<section class="uc" aria-labelledby="uc-heading">
+	<img
+		class="uc-art"
+		src="/media/construction-barrier.svg"
+		alt="A yellow-and-black striped construction barricade"
+		width="220"
+		height="220"
+		decoding="async"
+	/>
+	<div class="uc-text">
+		<h1 id="uc-heading">{heading}</h1>
+		<slot />
+	</div>
+</section>
+
+<style>
+	.uc {
+		display: flex;
+		align-items: center;
+		gap: 2em;
+		flex-wrap: wrap;
+		margin: 1em 0 2em;
+	}
+
+	.uc-art {
+		width: 200px;
+		height: auto;
+		flex: 0 0 auto;
+	}
+
+	.uc-text {
+		flex: 1 1 260px;
+	}
+
+	.uc-text h1 {
+		margin: 0 0 0.35em;
+	}
+
+	.uc-text :global(p) {
+		margin: 0;
+		color: rgb(var(--gray-dark));
+	}
+
+	.uc-text :global(a) {
+		font-weight: 600;
+	}
+
+	@media (max-width: 720px) {
+		.uc {
+			gap: 1em;
+		}
+
+		.uc-art {
+			width: 140px;
+		}
+	}
+</style>
