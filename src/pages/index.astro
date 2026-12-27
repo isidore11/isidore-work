@@ -5,7 +5,6 @@ import ContactInfo from '../components/ContactInfo.astro';
 import { SITE_DESCRIPTION, LANDING } from '../consts';
 import { projects } from '../lib/projects';
 import { domainMap } from '../data/domains';
-import { professionalEntries } from '../data/professional';
 
 const pageTitle = `${LANDING.name} — Electrical & Computer Engineering, UVA`;
 
@@ -21,11 +20,12 @@ const featured = flagshipSlugs
 <Layout title={pageTitle} description={SITE_DESCRIPTION}>
 	<section class="home-intro" id="about">
 		<div class="home-intro-text">
-			<h1>{LANDING.name}</h1>
 			{LANDING.availability ? <p class="availability">{LANDING.availability}</p> : null}
 			{LANDING.bio.map((para) => <p set:html={para} />)}
 		</div>
 	</section>
+
+	<hr class="section-divider" />
 
 	<section class="home-section" id="featured">
 		<h2>Featured Visual Projects</h2>
@@ -53,11 +53,14 @@ const featured = flagshipSlugs
 		</div>
 	</section>
 
+	<hr class="section-divider" />
+
 	<section class="home-section" id="work">
 		<h2>{LANDING.workHeading}</h2>
-		<p>{LANDING.workBlurb.replace('{count}', String(professionalEntries.length))}</p>
 		<ProfessionalWork />
 	</section>
+
+	<hr class="section-divider" />
 
 	<section class="home-section home-contact" id="contact">
 		<h2>{LANDING.contactHeading}</h2>

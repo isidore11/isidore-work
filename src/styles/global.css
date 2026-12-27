@@ -893,3 +893,33 @@ input:focus-visible,
 		display: none;
 	}
 }
+
+/* ===== Sidebar left-justified details, bottom-edge contact, section dividers ===== */
+.sidebar-card {
+	min-height: calc(100vh - var(--header-h) - 4em);
+}
+.sidebar-details {
+	width: 100%;
+	text-align: left;
+}
+.sidebar-details .sidebar-role,
+.sidebar-details .sidebar-location {
+	margin: 0 0 0.75em;
+	font-size: 0.85em;
+	color: rgb(var(--gray-dark));
+	line-height: 1.5;
+	white-space: nowrap;
+}
+.sidebar-details .sidebar-location {
+	color: rgb(var(--gray));
+}
+.sidebar-links-full {
+	margin-top: auto;
+	padding-top: 1em;
+	border-top: 1px solid rgb(var(--gray-light));
+}
+.section-divider {
+	border: none;
+	border-top: 1px solid rgb(var(--gray-light));
+	margin: 2.25em 0;
+}

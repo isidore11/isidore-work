@@ -1,83 +1,70 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { professionalEntries } from '../../data/professional';
-import { monthYear, period } from '../../lib/dates';
+import { ROLES, type Role } from '../../data/roles';
+import { period } from '../../lib/dates';
 
 export function getStaticPaths() {
-	return professionalEntries.map((entry) => ({
-		params: { slug: entry.project.slug },
-		props: { entry },
+	const byRole = new Map<string, { role: Role; projects: (typeof professionalEntries)[number]['project'][] }>();
+	for (const entry of professionalEntries) {
+		if (!entry.role) continue;
+		const existing = byRole.get(entry.role.id);
+		if (existing) {
+			existing.projects.push(entry.project);
+		} else {
+			byRole.set(entry.role.id, { role: entry.role, projects: [entry.project] });
+		}
+	}
+	return ROLES.filter((r) => byRole.has(r.id)).map((role) => ({
+		params: { slug: role.id },
+		props: { role, projects: byRole.get(role.id)!.projects },
 	}));
 }
 
-const { entry } = Astro.props;
-const { project, role } = entry;
-
-const cover =
-	project.cover ||
-	(() => {
-		const a = project.assets.find((x) => x.type === 'image' || x.thumb);
-		if (!a) return null;
-		return a.type === 'image' ? a.src : (a.thumb ?? null);
-	})();
+const { role, projects } = Astro.props;
 ---
 
-<Layout title={`${project.name} — Professional Work`} description={project.summary || project.name}>
+<Layout title={`${role.org} — ${role.title}`} description={`${role.title} at ${role.org}`}>
 	<p style="margin-bottom: 1em;"><a href="/#work">&larr; Back to Professional Work</a></p>
 
-	<h1>{project.name}</h1>
+	<h1>{role.org}</h1>
 	<p class="work-org">
-		{role ? (
-			<>
-				{role.org}
-				{role.title ? ` · ${role.title}` : ''}
-				{role.location ? ` — ${role.location}` : ''}
-				{' · '}
-				{period(role)}
-			</>
-		) : (
-			monthYear(project.date)
-		)}
+		{role.title}
+		{role.location ? ` — ${role.location}` : ''}
+		{' · '}
+		{period(role)}
 	</p>
 
-	{cover ? (
-		<div style="margin: 1.5em 0;">
-			<img src={cover} alt={project.name} style="max-width: 100%; border-radius: 8px;" />
-		</div>
-	) : null}
+	{projects.map((project) => (
+		<section id={project.slug} style="margin-top: 2em; padding-top: 1.5em; border-top: 1px solid rgb(var(--gray-light));">
+			<h2>{project.name}</h2>
+			{project.summary ? <p>{project.summary}</p> : null}
 
-	{project.summary ? <p>{project.summary}</p> : null}
+			{project.deliverables && project.deliverables.length ? (
+				<>
+					<h3>Deliverables</h3>
+					<ul>
+						{project.deliverables.map((d) => <li>{d}</li>)}
+					</ul>
+				</>
+			) : null}
 
-	{project.deliverables && project.deliverables.length ? (
-		<section id="deliverables" style="margin-top: 1.5em;">
-			<h2>Deliverables</h2>
-			<ul>
-				{project.deliverables.map((d) => <li>{d}</li>)}
-			</ul>
+			{project.tools && project.tools.length ? (
+				<p><strong>Tools:</strong> {project.tools.join(' · ')}</p>
+			) : null}
+
+			{project.assets.length ? (
+				<>
+					<h3>Artifacts &amp; Links</h3>
+					<ul>
+						{project.assets.map((a) => (
+							<li>
+								<a href={a.src} target="_blank" rel="noopener">{a.label || a.src.split('/').pop()}</a>
+							</li>
+						))}
+					</ul>
+				</>
+			) : null}
 		</section>
-	) : null}
-
-	{project.tools && project.tools.length ? (
-		<section id="tools" style="margin-top: 1.5em;">
-			<h2>Tools</h2>
-			<p>{project.tools.join(' · ')}</p>
-		</section>
-	) : null}
-
-	{project.assets.length ? (
-		<section id="artifacts" style="margin-top: 1.5em;">
-			<h2>Artifacts &amp; Links</h2>
-			<ul>
-				{project.assets.map((a) => (
-					<li>
-						<a href={a.src} target="_blank" rel="noopener">{a.label || a.src.split('/').pop()}</a>
-					</li>
-				))}
-			</ul>
-		</section>
-	) : null}
-
-	<p style="margin-top: 2em;">
-		<a href={`/projects/${project.slug}`}>View full project record &rarr;</a>
-	</p>
+	))}
 </Layout>

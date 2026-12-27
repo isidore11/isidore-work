@@ -1,69 +1,57 @@
 ---
 import { professionalEntries } from '../data/professional';
-import { monthYear, period } from '../lib/dates';
+import { ROLES, type Role } from '../data/roles';
+import { period } from '../lib/dates';
 
-// Card-cover resolution, same rule as the projects grid: an explicit cover wins,
-// otherwise the first image (or the first asset with a thumbnail).
-function coverOf(p: (typeof professionalEntries)[number]['project']): string | null {
-	if (p.cover) return p.cover;
-	const asset = p.assets.find((a) => a.type === 'image' || a.thumb);
-	if (!asset) return null;
-	return asset.type === 'image' ? asset.src : (asset.thumb ?? null);
+interface PositionGroup {
+	id: string;
+	role: Role;
+	projects: (typeof professionalEntries)[number]['project'][];
 }
 
-const entries = professionalEntries.map((e) => ({ ...e, cover: coverOf(e.project) }));
+const byRole = new Map<string, PositionGroup>();
+for (const entry of professionalEntries) {
+	if (!entry.role) continue;
+	const existing = byRole.get(entry.role.id);
+	if (existing) {
+		existing.projects.push(entry.project);
+	} else {
+		byRole.set(entry.role.id, {
+			id: entry.role.id,
+			role: entry.role,
+			projects: [entry.project],
+		});
+	}
+}
+
+const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup => Boolean(g));
 ---
 
 <div class="work-list">
-	{entries.map(({ project, role, cover }) => (
-		<article class="work-entry" id={project.slug}>
+	{groups.map(({ id, role, projects }) => (
+		<article class="work-entry" id={id}>
 			<div class="work-head">
-				<h3><a href={`/work/${project.slug}`}>{project.name}</a></h3>
-				<span class="work-when">
-					{role ? period(role) : monthYear(project.date)}
-				</span>
+				<h3><a href={`/work/${id}`}>{role.org}</a></h3>
+				<span class="work-when">{period(role)}</span>
 			</div>
 
-			{role ? (
-				<p class="work-org">
-					{role.org}
-					{role.title ? ` · ${role.title}` : ''}
-					{role.location ? <span class="work-place"> — {role.location}</span> : null}
-				</p>
-			) : (
-				<p class="work-org">{monthYear(project.date)}</p>
-			)}
+			<p class="work-org">
+				{role.title}
+				{role.location ? <span class="work-place"> — {role.location}</span> : null}
+			</p>
 
 			<div class="work-body">
 				<div class="work-text">
-					{project.summary ? <p class="work-summary">{project.summary}</p> : null}
-
-					{project.deliverables && project.deliverables.length ? (
-						<>
-							<p class="work-label">Deliverables</p>
-							<ul class="work-contrib">
-								{project.deliverables.map((d) => <li>{d}</li>)}
-							</ul>
-						</>
-					) : null}
-
-					{project.tools && project.tools.length ? (
-						<p class="work-facts"><strong>Tools:</strong> {project.tools.join(' · ')}</p>
-					) : null}
-
-					{project.status ? <span class="status-pill">{project.status}</span> : null}
+					<ul class="work-contrib">
+						{projects.map((p) => (
+							<li><strong>{p.name}</strong>{p.summary ? ` — ${p.summary}` : ''}</li>
+						))}
+					</ul>
 
 					<div class="work-see-more">
-						<a class="see-more-btn" href={`/work/${project.slug}`}>See more +</a>
+						<a class="see-more-btn" href={`/work/${id}`}>See more +</a>
 					</div>
 				</div>
-
-				{cover ? (
-					<div class="work-media">
-						{/* decorative: the entry's <h3> link already names the project */}
-						<img src={cover} alt="" loading="lazy" />
-					</div>
-				) : null}
 			</div>
 		</article>
 	))}

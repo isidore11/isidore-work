@@ -18,7 +18,6 @@ const isActive = (href: string) => {
 <a class="skip-link" href="#main">Skip to content</a>
 <header>
 	<nav aria-label="Main">
-		<a class="brand" href="/">{SITE_TITLE}</a>
 		<div class="nav-links">
 			{links.map(link => (
 				<a href={link.href} class={isActive(link.href) ? 'active' : ''} aria-current={isActive(link.href) ? 'page' : undefined}>

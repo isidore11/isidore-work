@@ -1,6 +1,5 @@
 ---
 import { EMAIL, GITHUB_URL, LINKEDIN_URL, LANDING } from '../consts';
-import { AWARDS } from '../data/roles';
 ---
 
 <aside class="profile-sidebar" aria-label="Profile">
@@ -11,15 +10,18 @@ import { AWARDS } from '../data/roles';
 			class="sidebar-photo"
 		/>
 		<p class="sidebar-name">{LANDING.name}</p>
-		<p class="sidebar-role">
-			ECE, University of Virginia<br />
-			U.S. Navy Veteran (MH-53E)<br />
-			F.E. Certified
-		</p>
 
-		{LANDING.availability ? (
-			<p class="sidebar-badge">{LANDING.availability}</p>
-		) : null}
+		<div class="sidebar-details">
+			<p class="sidebar-role">
+				Electrical Engineering Student @ University of Virginia<br />
+				U.S. Navy Veteran<br />
+				<a href="https://account.ncees.org/rn/2515399-1958199-5aee720" target="_blank" rel="noopener">F.E. Certified</a>
+			</p>
+			<p class="sidebar-location">
+				Charlottesville, VA<br />
+				University of Virginia
+			</p>
+		</div>
 
 		<a href="/isidore-larocco-resume.pdf" class="sidebar-cv-btn" target="_blank" rel="noopener">
 			Download Resume (PDF) &darr;
@@ -39,19 +41,5 @@ import { AWARDS } from '../data/roles';
 				<span>{LINKEDIN_URL}</span>
 			</a>
 		</div>
-
-		{AWARDS.length ? (
-			<div class="sidebar-creds">
-				<p class="sidebar-creds-title">Credentials &amp; Awards</p>
-				<ul>
-					{AWARDS.map((a) => (
-						<li>
-							<strong>{a.id === 'C01' ? 'F.E. Certified (ECE)' : a.title}</strong>
-							<span>{a.org}</span>
-						</li>
-					))}
-				</ul>
-			</div>
-		) : null}
 	</div>
 </aside>
