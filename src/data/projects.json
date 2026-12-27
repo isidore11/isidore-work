@@ -122,7 +122,7 @@
 		"audience": "UVA",
 		"effort": "",
 		"timeHours": "",
-		"summary": "Team briefing analysing UVA Research Computing (HPRC) high-performance-computing initiatives against the course's smart-communities framework.",
+		"summary": "Team briefing analyzing UVA Research Computing (HPRC) high-performance-computing initiatives against the course's smart-communities framework.",
 		"hasVisuals": false,
 		"tags": [
 			"smart-cities",
@@ -199,7 +199,7 @@
 	},
 	{
 		"slug": "openboard-lecture-to-concept-map-automation-pipeline",
-		"name": "OpenBoard Lecture-to-Concept-Map Automation Pipeline (LLM + OCR + NetworkX -> self-hosted OpenBoard)",
+		"name": "OpenBoard Lecture-to-Concept-Map Automation Pipeline (LLM + OCR + NetworkX → self-hosted OpenBoard)",
 		"date": "2026-08-27",
 		"domain": "software-data",
 		"category": "Personal",
@@ -352,14 +352,14 @@
 	},
 	{
 		"slug": "aes-flagship-energy-startups-report",
-		"name": "Flagship energy-tech startups report (analysis + visualisation)",
+		"name": "Flagship energy-tech startups report (analysis + visualization)",
 		"date": "2026-06",
 		"domain": "software-data",
 		"category": "Work",
 		"audience": "American Energy Society",
 		"effort": "",
 		"timeHours": "",
-		"summary": "Analysed and visualised the sourced startup dataset with Excel and Python for the Society's flagship energy-tech startups report.",
+		"summary": "Analyzed and visualized the sourced startup dataset with Excel and Python for the Society's flagship energy-tech startups report.",
 		"hasVisuals": false,
 		"tags": [
 			"data-analysis",
@@ -1501,88 +1501,6 @@
 		"kind": "Coursework"
 	},
 	{
-		"slug": "photoshop-living-room-gallery-wall",
-		"name": "Living-room gallery wall - generative/reference composite",
-		"date": "2025-03-15",
-		"domain": "creative-media",
-		"category": "Personal",
-		"audience": "Self",
-		"effort": "",
-		"timeHours": "",
-		"summary": "Photographed a living-room wall, then composited a full gallery-wall layout in Paint.NET/Photoshop as a visual planning tool before hanging anything.",
-		"hasVisuals": true,
-		"tags": [
-			"photo-compositing",
-			"paint.net",
-			"spatial-planning",
-			"visual-design"
-		],
-		"assets": [
-			{
-				"type": "image",
-				"src": "/projects/photoshop-living-room-gallery-wall/gallery_wall_1.jpg",
-				"caption": "Interior photograph"
-			},
-			{
-				"type": "image",
-				"src": "/projects/photoshop-living-room-gallery-wall/20250315_202506.jpg",
-				"caption": "Layout plan drawn over the photograph"
-			},
-			{
-				"type": "pdf",
-				"src": "/projects/photoshop-living-room-gallery-wall/gallery_wall.pdf",
-				"caption": "Gallery-wall layout PDF"
-			}
-		],
-		"org": "Personal",
-		"kind": "Personal",
-		"deliverables": [
-			"gallery wall composite (.pdn + .jpg)",
-			"layout PDF"
-		],
-		"tools": [
-			"Paint.NET",
-			"Photoshop"
-		]
-	},
-	{
-		"slug": "photoshop-bathroom-pete",
-		"name": "'Bathroom Pete' - interior photo composite",
-		"date": "2025-03-15",
-		"domain": "creative-media",
-		"category": "Personal",
-		"audience": "Self",
-		"effort": "",
-		"timeHours": "",
-		"summary": "Interior photograph cleaned up and recomposited into a finished image (bathroom_petey.png) from three source frames.",
-		"hasVisuals": true,
-		"tags": [
-			"photo-retouching",
-			"compositing"
-		],
-		"assets": [
-			{
-				"type": "image",
-				"src": "/projects/photoshop-bathroom-pete/PXL_20240413_135602593.jpg",
-				"caption": "Source frame"
-			},
-			{
-				"type": "image",
-				"src": "/projects/photoshop-bathroom-pete/bathroom_petey.jpg",
-				"caption": "Finished composite"
-			}
-		],
-		"org": "Personal",
-		"kind": "Personal",
-		"deliverables": [
-			"bathroom_petey.png finished composite"
-		],
-		"tools": [
-			"Paint.NET",
-			"Photoshop"
-		]
-	},
-	{
 		"slug": "thevenin-equivalent-website",
 		"name": "Thevenin-equivalent explainer website",
 		"date": "2025-03-11",
@@ -1986,7 +1904,7 @@
 		"audience": "Fairlead Integrated Solutions",
 		"effort": "",
 		"timeHours": "",
-		"summary": "Electrical assembly work on naval/marine electronic systems via the DoD Skillbridge programme, including EMI filtering troubleshooting.",
+		"summary": "Electrical assembly work on naval/marine electronic systems via the DoD Skillbridge program, including EMI filtering troubleshooting.",
 		"hasVisuals": false,
 		"tags": [
 			"electrical-assembly",
@@ -2008,14 +1926,14 @@
 	},
 	{
 		"slug": "navy-maintenance-training-program",
-		"name": "Maintenance training programme for 56 personnel (compliance 91% -> 97%)",
+		"name": "Maintenance training program for 56 personnel (compliance 91% → 97%)",
 		"date": "2023-01",
 		"domain": "teaching-field",
 		"category": "Work",
 		"audience": "U.S. Navy (HM-12)",
 		"effort": "",
 		"timeHours": "",
-		"summary": "Managed training for 56 personnel and documented corrective actions in detailed maintenance reports, raising programme compliance from 91% to 97% over ten months.",
+		"summary": "Managed training for 56 personnel and documented corrective actions in detailed maintenance reports, raising program compliance from 91% to 97% over ten months.",
 		"hasVisuals": false,
 		"tags": [
 			"training-management",
@@ -2397,7 +2315,7 @@
 	},
 	{
 		"slug": "rkc-coaching-and-canal-tour",
-		"name": "RKC summer coaching and Detroit canal tour programme",
+		"name": "RKC summer coaching and Detroit canal tour program",
 		"date": "2017-06",
 		"domain": "teaching-field",
 		"category": "Work",

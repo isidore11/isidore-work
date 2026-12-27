@@ -1,17 +1,120 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import UnderConstruction from '../../components/UnderConstruction.astro';
 import { projects } from '../../lib/projects';
+import { domainMap } from '../../data/domains';
+import { monthYear } from '../../lib/dates';
 
-// The paths still exist so every project URL answers 200 rather than 404;
-// the content behind them is withheld while the site is being rebuilt.
 export function getStaticPaths() {
-	return projects.map((p) => ({ params: { slug: p.slug } }));
+	return projects.map((p) => ({
+		params: { slug: p.slug },
+		props: { project: p },
+	}));
 }
+
+const { project } = Astro.props;
+const dom = domainMap[project.domain];
+const images = project.assets.filter((a) => a.type === 'image' && a.src);
+const coverSrc = project.cover || (images.length ? images[0].src : null);
+const otherAssets = project.assets.filter((a) => a.type !== 'image' && a.src);
+const meta = [monthYear(project.date), project.category, project.effort, project.course, project.term].filter(Boolean);
 ---
 
-<Layout title="Isidore LaRocco — Projects" description="The project archive is temporarily offline.">
-	<UnderConstruction>
-		<p>The project archive is being rebuilt. <a href="/contact">Get in touch</a> if you need details on a specific project.</p>
-	</UnderConstruction>
+<Layout title={`${project.name} — Isidore LaRocco`} description={project.summary || project.name}>
+	<article class="project-detail">
+		<nav class="detail-back" aria-label="Breadcrumb">
+			<a href="/projects">&larr; All projects</a>
+			{dom ? (
+				<>
+					<span aria-hidden="true">/</span>
+					<a href={`/projects?domain=${encodeURIComponent(dom.slug)}`} style={`color: ${dom.color}`}>{dom.label}</a>
+				</>
+			) : null}
+		</nav>
+
+		<header class="detail-head">
+			<div class="card-meta">
+				{meta.map((part, i) => (
+					<>
+						{i > 0 ? <span>·</span> : null}
+						<span>{part}</span>
+					</>
+				))}
+				{project.status ? <span class="status-pill">{project.status}</span> : null}
+			</div>
+			<h1>{project.name}</h1>
+			{project.summary ? <p class="detail-summary">{project.summary}</p> : null}
+			{project.tags?.length ? (
+				<div class="card-tags">
+					{project.tags.map((t) => <span class="tag">{t}</span>)}
+				</div>
+			) : null}
+		</header>
+
+		{coverSrc ? (
+			<figure class="detail-hero">
+				<img src={coverSrc} alt={project.name} />
+			</figure>
+		) : null}
+
+		{(project.org || project.tools?.length || project.deliverables?.length) ? (
+			<section class="detail-meta-grid">
+				{project.org ? (
+					<div>
+						<h2>Organization</h2>
+						<p>{project.org}</p>
+					</div>
+				) : null}
+				{project.tools?.length ? (
+					<div>
+						<h2>Tools &amp; Stack</h2>
+						<p>{project.tools.join(' · ')}</p>
+					</div>
+				) : null}
+				{project.deliverables?.length ? (
+					<div class="detail-deliverables">
+						<h2>Deliverables</h2>
+						<ul>
+							{project.deliverables.map((d) => <li>{d}</li>)}
+						</ul>
+					</div>
+				) : null}
+			</section>
+		) : null}
+
+		{project.body ? (
+			<section class="detail-body">
+				<div set:html={project.body} />
+			</section>
+		) : null}
+
+		{images.length > 1 ? (
+			<section class="detail-gallery">
+				<h2>Gallery</h2>
+				<div class="gallery-grid">
+					{images.map((a) => (
+						<figure>
+							<a href={a.src} target="_blank" rel="noopener">
+								<img src={a.thumb || a.src} alt={a.title || project.name} loading="lazy" />
+							</a>
+							{a.title ? <figcaption>{a.title}</figcaption> : null}
+						</figure>
+					))}
+				</div>
+			</section>
+		) : null}
+
+		{otherAssets.length ? (
+			<section class="detail-assets">
+				<h2>Documents &amp; Artifacts</h2>
+				<ul>
+					{otherAssets.map((a) => (
+						<li>
+							<a href={a.src} target="_blank" rel="noopener">{a.title || a.src.split('/').pop()}</a>
+							{a.type ? <span class="asset-kind"> ({a.type})</span> : null}
+						</li>
+					))}
+				</ul>
+			</section>
+		) : null}
+	</article>
 </Layout>

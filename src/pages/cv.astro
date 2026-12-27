@@ -1,11 +1,75 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import UnderConstruction from '../components/UnderConstruction.astro';
+import { LANDING, EMAIL, GITHUB_URL, LINKEDIN_URL } from '../consts';
+import { ROLES, EDUCATION, AWARDS } from '../data/roles';
+import { period } from '../lib/dates';
 ---
 
-<Layout title="Isidore LaRocco — CV" description="Experience, education, awards and credentials.">
-	<UnderConstruction>
-		<p>The CV page is being revised. <a href="/contact">Get in touch</a> if you need it in the meantime.</p>
-		<p><a href="/isidore-larocco-cv.pdf" class="sidebar-cv-btn" style="width: auto; padding: 0.6em 1.2em;" target="_blank" rel="noopener">Download CV (PDF) &darr;</a></p>
-	</UnderConstruction>
+<Layout title={`${LANDING.name} — CV`} description="Experience, education, awards and credentials.">
+	<article class="cv-page">
+		<header class="cv-head">
+			<div>
+				<h1>Curriculum Vitae</h1>
+				<p class="cv-subtitle">{LANDING.name} · Electrical &amp; Computer Engineering, UVA · U.S. Navy Veteran (MH-53E)</p>
+			</div>
+			<a href="/isidore-larocco-cv.pdf" class="sidebar-cv-btn" style="width: auto; padding: 0.6em 1.2em; white-space: nowrap;" target="_blank" rel="noopener">
+				Download CV (PDF) &darr;
+			</a>
+		</header>
+
+		<section class="home-section">
+			<h2>Education</h2>
+			<ul class="cv-list">
+				{EDUCATION.map((ed) => (
+					<li>
+						<div class="cv-row">
+							<strong>{ed.school}</strong>
+							<span class="work-when">{ed.when || ''}</span>
+						</div>
+						<p>{ed.degree}{ed.detail ? ` — ${ed.detail}` : ''}</p>
+					</li>
+				))}
+			</ul>
+		</section>
+
+		<section class="home-section">
+			<h2>Experience</h2>
+			<ul class="cv-list">
+				{ROLES.map((r) => (
+					<li>
+						<div class="cv-row">
+							<strong>{r.title} — {r.org}</strong>
+							<span class="work-when">{period(r)}</span>
+						</div>
+						{r.location ? <p class="cv-loc">{r.location}</p> : null}
+					</li>
+				))}
+			</ul>
+		</section>
+
+		{AWARDS.length ? (
+			<section class="home-section">
+				<h2>Credentials &amp; Awards</h2>
+				<ul class="cv-list">
+					{AWARDS.map((a) => (
+						<li>
+							<div class="cv-row">
+								<strong>{a.id === 'C01' ? 'FE Exam Passed (ECE)' : a.title}</strong>
+								<span class="work-when">{a.org}</span>
+							</div>
+						</li>
+					))}
+				</ul>
+			</section>
+		) : null}
+
+		<section class="home-section">
+			<h2>Contact</h2>
+			<p class="contact-links">
+				<a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+				<a href={LINKEDIN_URL} rel="me">LinkedIn</a>
+				<a href={GITHUB_URL} rel="me">GitHub</a>
+			</p>
+		</section>
+	</article>
 </Layout>
