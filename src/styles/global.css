@@ -42,7 +42,7 @@
 	font-display: swap;
 }
 body {
-	font-family: "Atkinson", sans-serif;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 	margin: 0;
 	padding: 0;
 	text-align: left;
@@ -334,7 +334,7 @@ hr {
 .card-meta {
 	display: flex; gap: 0.4em; flex-wrap: wrap;
 	font-size: 0.76em; letter-spacing: 0.03em; text-transform: uppercase;
-	color: rgb(var(--gray)); font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+	color: rgb(var(--gray)); font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 }
 .card-body h3 { margin: 0; font-size: 1.05em; line-height: 1.25; }
 .card-summary { margin: 0; font-size: 0.9em; color: rgb(var(--gray-dark)); }
@@ -356,7 +356,7 @@ hr {
 .detail-meta {
 	display: flex; gap: 0.5em; flex-wrap: wrap; margin: 0.6em 0 1.2em;
 	font-size: 0.82em; color: rgb(var(--gray));
-	font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 }
 .detail-summary { font-size: 1.15em; line-height: 1.7; }
 .gallery { display: flex; flex-direction: column; gap: 1.5em; margin-top: 2em; }
@@ -505,7 +505,7 @@ input:focus-visible,
 }
 .fact-label {
 	font-size: 0.76em; letter-spacing: 0.04em; text-transform: uppercase;
-	color: rgb(var(--gray)); font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+	color: rgb(var(--gray)); font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 	min-width: 6.5em;
 }
 
@@ -556,7 +556,7 @@ input:focus-visible,
 .work-head h3 a:hover { color: var(--accent); }
 .work-when {
 	font-size: 0.8em; color: rgb(var(--gray)); white-space: nowrap;
-	font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 }
 .work-org { margin: 0.25em 0 0.8em; font-weight: 600; color: rgb(var(--gray-dark)); }
 .work-place { font-weight: 400; color: rgb(var(--gray)); }
@@ -566,7 +566,7 @@ input:focus-visible,
 .work-label {
 	font-size: 0.76em; letter-spacing: 0.04em; text-transform: uppercase;
 	color: rgb(var(--gray)); margin: 0.8em 0 0.2em;
-	font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 }
 .work-contrib { margin: 0 0 0.6em; padding-left: 1.2em; }
 .work-contrib li { margin-bottom: 0.2em; }
@@ -603,7 +603,7 @@ input:focus-visible,
 .cv-entry-head h3 { margin: 0; font-size: 1.1em; }
 .cv-entry-when {
 	font-size: 0.82em; color: rgb(var(--gray));
-	font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 	white-space: nowrap;
 }
 .cv-org { font-size: 0.95em; color: rgb(var(--gray-dark)); font-weight: 600; margin: 0.15em 0 0.4em; }
@@ -754,5 +754,5 @@ input:focus-visible,
 	letter-spacing: 0.05em;
 	text-transform: uppercase;
 	color: rgb(var(--gray));
-	font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 }
