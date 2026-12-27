@@ -35,6 +35,6 @@ export const LANDING: Landing = {
 	"workBlurb": "Roles held for an employer or institution — {count} records, newest first. Each entry links to its full write-up with the documents and images that came out of it.",
 	"moreHeading": "Everything else",
 	"moreBlurb": "Coursework, personal builds, research and volunteer programmes — {count} more records, filterable by domain and category. Roles, awards and credentials are on the <a href=\"/cv\">CV page</a>.",
-	"contactHeading": "Get in touch",
+	"contactHeading": "",
 	"contactBlurb": "Email is the fastest way to reach me; LinkedIn works too. The <a href=\"/contact\">contact page</a> lists both addresses."
 };

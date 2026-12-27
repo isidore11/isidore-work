@@ -171,6 +171,32 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
+		id: "fairlead-systems",
+		title: "1st Class Electrical Assembly Technician (DoD Skillbridge)",
+		org: "Fairlead Integrated Solutions",
+		location: "Portsmouth, VA",
+		kind: "Role",
+		start: "2023-03",
+		end: "2024-02",
+		current: false,
+		employment: "Skillbridge (full-time)",
+		summary: "Skillbridge placement assembling and troubleshooting naval electronic assemblies.",
+		achievements: [
+				"Electrical assembly to mil-spec workmanship standards",
+				"EMI-filter troubleshooting documented in a recorded Q&A session."
+		],
+		skills: [
+				"electrical-assembly",
+				"emi-filtering",
+				"harnessing",
+				"mil-spec-workmanship"
+		],
+		tools: [
+				"hand tools",
+				"test equipment"
+		],
+	},
+	{
 		id: "us-navy",
 		title: "Helicopter Airframe Mechanic, Active Duty (E-5)",
 		org: "U.S. Navy (HM-12, MH-53E Sea Dragon)",
@@ -209,35 +235,9 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "fairlead-systems",
-		title: "1st Class Electrical Assembly Technician (DoD Skillbridge)",
-		org: "Fairlead Integrated Solutions",
-		location: "Portsmouth, VA",
-		kind: "Role",
-		start: "2023-03",
-		end: "2024-02",
-		current: false,
-		employment: "Skillbridge (full-time)",
-		summary: "Skillbridge placement assembling and troubleshooting naval electronic assemblies.",
-		achievements: [
-				"Electrical assembly to mil-spec workmanship standards",
-				"EMI-filter troubleshooting documented in a recorded Q&A session."
-		],
-		skills: [
-				"electrical-assembly",
-				"emi-filtering",
-				"harnessing",
-				"mil-spec-workmanship"
-		],
-		tools: [
-				"hand tools",
-				"test equipment"
-		],
-	},
-	{
 		id: "riverside-kayak-connection",
 		title: "Youth Coach and Historical Canal Tour Guide",
-		org: "Riverside Kayak Connection (RKC)",
+		org: "Riverside Kayak Connection",
 		location: "Detroit, MI",
 		kind: "Role",
 		start: "2017-06",
