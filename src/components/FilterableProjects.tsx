@@ -175,32 +175,34 @@ export default function FilterableProjects({ projects, domains, categories }: Pr
 						);
 					})}
 				</div>
-				<div
-					className="chip-row"
-					role="radiogroup"
-					aria-label="Filter by category"
-					onKeyDown={(e) => onRadioKeys(e, categories, category, setCategory, categoryRefs)}
-				>
-					{categories.map((c, i) => {
-						const on = category === c;
-						return (
-							<button
-								key={c}
-								ref={(el) => {
-									categoryRefs.current[i] = el;
-								}}
-								type="button"
-								className={"chip cat" + (on ? " on" : "")}
-								role="radio"
-								aria-checked={on}
-								tabIndex={on || (category === null && i === 0) ? 0 : -1}
-								title={on ? `Clear the ${c} filter` : `Show only ${c} projects`}
-								onClick={() => pick(category, c, setCategory)}
-							>
-								{c}
-							</button>
-						);
-					})}
+				<div className="chip-row">
+					<div
+						className="chip-row"
+						role="radiogroup"
+						aria-label="Filter by category"
+						onKeyDown={(e) => onRadioKeys(e, categories, category, setCategory, categoryRefs)}
+					>
+						{categories.map((c, i) => {
+							const on = category === c;
+							return (
+								<button
+									key={c}
+									ref={(el) => {
+										categoryRefs.current[i] = el;
+									}}
+									type="button"
+									className={"chip cat" + (on ? " on" : "")}
+									role="radio"
+									aria-checked={on}
+									tabIndex={on || (category === null && i === 0) ? 0 : -1}
+									title={on ? `Clear the ${c} filter` : `Show only ${c} projects`}
+									onClick={() => pick(category, c, setCategory)}
+								>
+									{c}
+								</button>
+							);
+						})}
+					</div>
 					<button
 						type="button"
 						className={"chip cat" + (visualsOnly ? " on" : "")}

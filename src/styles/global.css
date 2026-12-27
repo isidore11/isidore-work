@@ -41,6 +41,9 @@
 	font-style: normal;
 	font-display: swap;
 }
+html {
+	overflow-x: clip;
+}
 body {
 	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
 	margin: 0;
@@ -49,6 +52,7 @@ body {
 	background: #fafafa;
 	word-wrap: break-word;
 	overflow-wrap: break-word;
+	overflow-x: clip;
 	color: rgb(var(--gray-dark));
 	font-size: 16px;
 	line-height: 1.6;
@@ -282,9 +286,9 @@ hr {
 
 /* filter bar */
 .filter-bar {
-	position: sticky; top: var(--header-h); z-index: 50;
+	position: sticky; top: var(--header-h); z-index: 60;
 	background: #fafafa;
-	padding: 1em 0; margin-bottom: 1.5em;
+	padding: 0.9em 0; margin-bottom: 1.5em;
 	border-bottom: 1px solid rgb(var(--gray-light));
 }
 .filter-search {
@@ -649,7 +653,7 @@ input:focus-visible,
 	background: #e0e0e0;
 	box-shadow: 0 4px 14px rgba(var(--gray), 0.25);
 }
-.sidebar-name { margin: 0.2em 0 0; font-size: 1.2em; }
+.sidebar-name { margin: 0.2em 0 0; font-size: 1.2em; font-weight: 700; color: rgb(var(--black)); line-height: 1.2; }
 .sidebar-role { margin: 0; font-size: 0.85em; color: rgb(var(--gray)); line-height: 1.4; }
 .sidebar-badge {
 	margin: 0.1em 0;
@@ -687,8 +691,10 @@ input:focus-visible,
 	margin-top: 0.2em;
 	text-align: left;
 }
-.sidebar-creds h3 {
+.sidebar-creds h3,
+.sidebar-creds-title {
 	font-size: 0.72em;
+	font-weight: 700;
 	letter-spacing: 0.06em;
 	text-transform: uppercase;
 	color: rgb(var(--gray));

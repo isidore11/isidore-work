@@ -10,7 +10,7 @@ import { AWARDS } from '../data/roles';
 			alt={`${LANDING.name} — portrait`}
 			class="sidebar-photo"
 		/>
-		<h2 class="sidebar-name">{LANDING.name}</h2>
+		<p class="sidebar-name">{LANDING.name}</p>
 		<p class="sidebar-role">
 			Electrical &amp; Computer Engineering, UVA<br />
 			U.S. Navy Veteran (MH-53E)
@@ -42,7 +42,7 @@ import { AWARDS } from '../data/roles';
 
 		{AWARDS.length ? (
 			<div class="sidebar-creds">
-				<h3>Credentials &amp; Awards</h3>
+				<p class="sidebar-creds-title">Credentials &amp; Awards</p>
 				<ul>
 					{AWARDS.map((a) => (
 						<li>
