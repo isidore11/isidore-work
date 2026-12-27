@@ -923,3 +923,26 @@ input:focus-visible,
 	border-top: 1px solid rgb(var(--gray-light));
 	margin: 2.25em 0;
 }
+
+.sidebar-location-center {
+	margin: -0.35em 0 0.25em;
+	font-size: 0.85em;
+	color: rgb(var(--gray));
+	white-space: nowrap;
+}
+.sidebar-line {
+	margin: 0 0 0.35em;
+	font-size: 0.84em;
+	line-height: 1.4;
+	color: rgb(var(--gray-dark));
+	white-space: nowrap;
+}
+.sidebar-sub {
+	font-size: 0.86em;
+	color: rgb(var(--gray));
+}
+.sidebar-inline-link {
+	text-decoration: none;
+	margin-left: 0.25em;
+	font-size: 0.9em;
+}
