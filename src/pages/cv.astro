@@ -10,21 +10,65 @@ const other = POSITIONS.filter((r) => r.kind !== 'Role');
 <Layout title="Isidore LaRocco — Resume &amp; CV" description="Resume, experience, education, awards and credentials.">
 	<section id="resume">
 		<h1>Resume</h1>
-		<p>
+		<div class="resume-top-row">
 			<a href="/resume_larocco_isidore.pdf" class="sidebar-cv-btn" style="width: auto; padding: 0.65em 1.3em;" target="_blank" rel="noopener">
 				Download Resume (PDF) &darr;
 			</a>
-		</p>
-		<div style="max-width: 420px; margin: 1em 0 1.25em; border: 1px solid rgb(var(--gray-light)); border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
-			<a href="/resume_larocco_isidore.pdf" target="_blank" rel="noopener" style="display: block;">
+			<a href="/resume_larocco_isidore.png" target="_blank" rel="noopener" class="resume-thumb-wrap" aria-label="Open resume preview in new tab">
 				<img
 					src="/resume_larocco_isidore.png"
 					alt="Isidore LaRocco Resume"
-					style="width: 100%; height: auto; display: block;"
+					class="resume-thumb-img"
 				/>
+				<span class="resume-thumb-overlay">Open in new tab</span>
 			</a>
 		</div>
 	</section>
+
+	<style>
+		.resume-top-row {
+			display: flex;
+			align-items: center;
+			gap: 1.25rem;
+			flex-wrap: wrap;
+			margin: 0.75rem 0 1.25rem;
+		}
+		.resume-thumb-wrap {
+			position: relative;
+			display: block;
+			width: 105px;
+			border: 1px solid rgb(var(--gray-light));
+			border-radius: 6px;
+			overflow: hidden;
+			background: #fff;
+			box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+			text-decoration: none;
+		}
+		.resume-thumb-img {
+			width: 100%;
+			height: auto;
+			display: block;
+		}
+		.resume-thumb-overlay {
+			position: absolute;
+			inset: 0;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			text-align: center;
+			padding: 0.25rem;
+			background: rgba(15, 23, 42, 0.72);
+			color: #fff;
+			font-size: 0.7rem;
+			font-weight: 600;
+			opacity: 0;
+			transition: opacity 0.15s ease;
+		}
+		.resume-thumb-wrap:hover .resume-thumb-overlay,
+		.resume-thumb-wrap:focus-visible .resume-thumb-overlay {
+			opacity: 1;
+		}
+	</style>
 
 	<hr class="section-divider" />
 

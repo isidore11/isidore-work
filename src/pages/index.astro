@@ -66,34 +66,4 @@ const featured = flagshipSlugs
 		<h2>Contact</h2>
 		<ContactInfo />
 	</section>
-
-	<nav class="home-timeline" aria-label="Experience timeline">
-		<a href="#american-energy-society"><strong>2026–Present</strong><span>AES</span></a>
-		<a href="#uva"><strong>2025–Present</strong><span>UVA</span></a>
-		<a href="#dominion-energy"><strong>2025</strong><span>Dominion</span></a>
-		<a href="#fairlead-systems"><strong>2024</strong><span>Fairlead</span></a>
-		<a href="#us-navy"><strong>2019–2024</strong><span>U.S. Navy</span></a>
-		<a href="#riverside-kayak-connection"><strong>2015–2019</strong><span>Riverside</span></a>
-	</nav>
-
-	<script>
-		const links = Array.from(document.querySelectorAll('.home-timeline a'));
-		const targets = links
-			.map((a) => document.querySelector(a.getAttribute('href') || ''))
-			.filter(Boolean);
-		if (targets.length && 'IntersectionObserver' in window) {
-			const obs = new IntersectionObserver(
-				(entries) => {
-					for (const e of entries) {
-						if (e.isIntersecting) {
-							const id = '#' + e.target.id;
-							for (const a of links) a.classList.toggle('active', a.getAttribute('href') === id);
-						}
-					}
-				},
-				{ rootMargin: '-30% 0px -55% 0px' }
-			);
-			for (const t of targets) obs.observe(t);
-		}
-	</script>
 </Layout>
