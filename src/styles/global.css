@@ -962,7 +962,7 @@ input:focus-visible,
 .work-list {
 	display: flex;
 	flex-direction: column;
-	gap: 1.25em;
+	gap: 0.9375em;
 }
 .work-entry.work-card {
 	background: #fff;
