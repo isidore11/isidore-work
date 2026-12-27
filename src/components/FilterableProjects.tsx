@@ -1,6 +1,14 @@
-import { Fragment, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import type { Project } from "../lib/projects";
 import type { Domain } from "../data/domains";
+
+/** Visual-first ranking: 2 = cover/image/thumb, 1 = other visual/PDF, 0 = text-only. */
+function visualRank(p: Project): number {
+	if (p.cover) return 2;
+	if (p.hasVisuals && p.assets.some((a) => a.type === "image" || a.thumb)) return 2;
+	if (p.hasVisuals || p.assets.length > 0) return 1;
+	return 0;
+}
 
 interface Props {
 	projects: Project[];
@@ -27,6 +35,28 @@ export default function FilterableProjects({ projects, domains, categories }: Pr
 	const [q, setQ] = useState("");
 	const domainRefs = useRef<(HTMLButtonElement | null)[]>([]);
 	const categoryRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+	// Hydrate filters from URL query string on client mount
+	useEffect(() => {
+		const params = new URLSearchParams(window.location.search);
+		const d = params.get("domain");
+		const c = params.get("category");
+		const query = params.get("q");
+		if (d && domains.some((x) => x.slug === d)) setDomain(d);
+		if (c && categories.includes(c)) setCategory(c);
+		if (query) setQ(query);
+	}, [domains, categories]);
+
+	// Keep URL query string in sync for shareable filtered links
+	useEffect(() => {
+		const params = new URLSearchParams();
+		if (domain) params.set("domain", domain);
+		if (category) params.set("category", category);
+		if (q.trim()) params.set("q", q.trim());
+		const qs = params.toString();
+		const next = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+		window.history.replaceState(null, "", next);
+	}, [domain, category, q]);
 
 	const pick = (current: string | null, value: string, setter: (v: string | null) => void) =>
 		setter(current === value ? null : value);
@@ -58,22 +88,36 @@ export default function FilterableProjects({ projects, domains, categories }: Pr
 
 	const filtered = useMemo(() => {
 		const needle = q.trim().toLowerCase();
-		return projects.filter((p) => {
-			if (domain && p.domain !== domain) return false;
-			if (category && p.category !== category) return false;
-			if (needle) {
-				const hay = (p.name + " " + p.summary + " " + p.tags.join(" ") + " " + (p.course ?? "") + " " + (p.org ?? "")).toLowerCase();
-				if (!hay.includes(needle)) return false;
-			}
-			return true;
-		});
+		return projects
+			.filter((p) => {
+				if (domain && p.domain !== domain) return false;
+				if (category && p.category !== category) return false;
+				if (needle) {
+					const hay = (p.name + " " + p.summary + " " + p.tags.join(" ") + " " + (p.course ?? "") + " " + (p.org ?? "")).toLowerCase();
+					if (!hay.includes(needle)) return false;
+				}
+				return true;
+			})
+			.sort((a, b) => {
+				const vr = visualRank(b) - visualRank(a);
+				if (vr !== 0) return vr;
+				return a.date < b.date ? 1 : -1;
+			});
 	}, [projects, domain, category, q]);
 
 	const grouped = useMemo(
 		() =>
 			domains
-				.map((d) => ({ domain: d, items: filtered.filter((p) => p.domain === d.slug) }))
-				.filter((g) => g.items.length > 0),
+				.map((d) => {
+					const items = filtered.filter((p) => p.domain === d.slug);
+					return {
+						domain: d,
+						visualItems: items.filter((p) => visualRank(p) > 0),
+						textItems: items.filter((p) => visualRank(p) === 0),
+						total: items.length,
+					};
+				})
+				.filter((g) => g.total > 0),
 		[filtered, domains],
 	);
 
@@ -125,32 +169,34 @@ export default function FilterableProjects({ projects, domains, categories }: Pr
 						);
 					})}
 				</div>
-				<div
-					className="chip-row"
-					role="radiogroup"
-					aria-label="Filter by category"
-					onKeyDown={(e) => onRadioKeys(e, categories, category, setCategory, categoryRefs)}
-				>
-					{categories.map((c, i) => {
-						const on = category === c;
-						return (
-							<button
-								key={c}
-								ref={(el) => {
-									categoryRefs.current[i] = el;
-								}}
-								type="button"
-								className={"chip cat" + (on ? " on" : "")}
-								role="radio"
-								aria-checked={on}
-								tabIndex={on || (category === null && i === 0) ? 0 : -1}
-								title={on ? `Clear the ${c} filter` : `Show only ${c} projects`}
-								onClick={() => pick(category, c, setCategory)}
-							>
-								{c}
-							</button>
-						);
-					})}
+				<div className="chip-row">
+					<div
+						className="chip-row"
+						role="radiogroup"
+						aria-label="Filter by category"
+						onKeyDown={(e) => onRadioKeys(e, categories, category, setCategory, categoryRefs)}
+					>
+						{categories.map((c, i) => {
+							const on = category === c;
+							return (
+								<button
+									key={c}
+									ref={(el) => {
+										categoryRefs.current[i] = el;
+									}}
+									type="button"
+									className={"chip cat" + (on ? " on" : "")}
+									role="radio"
+									aria-checked={on}
+									tabIndex={on || (category === null && i === 0) ? 0 : -1}
+									title={on ? `Clear the ${c} filter` : `Show only ${c} projects`}
+									onClick={() => pick(category, c, setCategory)}
+								>
+									{c}
+								</button>
+							);
+						})}
+					</div>
 					{anyFilter ? (
 						<button type="button" className="chip clear" onClick={clearAll}>
 							Clear ✕
@@ -171,11 +217,25 @@ export default function FilterableProjects({ projects, domains, categories }: Pr
 							<h2 style={{ color: g.domain.color }}>{g.domain.label}</h2>
 							<p>{g.domain.blurb}</p>
 						</div>
-						<div className="project-grid">
-							{g.items.map((p) => (
-								<Card key={p.slug} p={p} color={p.accentColor || g.domain.color} label={g.domain.label} />
-							))}
-						</div>
+						{g.visualItems.length > 0 ? (
+							<div className="project-grid">
+								{g.visualItems.map((p) => (
+									<Card key={p.slug} p={p} color={p.accentColor || g.domain.color} label={g.domain.label} />
+								))}
+							</div>
+						) : null}
+						{g.textItems.length > 0 ? (
+							<>
+								{g.visualItems.length > 0 ? (
+									<div className="text-only-divider">Text-only entries ({g.textItems.length})</div>
+								) : null}
+								<div className="project-grid">
+									{g.textItems.map((p) => (
+										<Card key={p.slug} p={p} color={p.accentColor || g.domain.color} label={g.domain.label} />
+									))}
+								</div>
+							</>
+						) : null}
 					</section>
 				))
 			)}

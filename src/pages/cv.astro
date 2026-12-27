@@ -3,8 +3,21 @@ import Layout from '../layouts/Layout.astro';
 import UnderConstruction from '../components/UnderConstruction.astro';
 ---
 
-<Layout title="Isidore LaRocco — CV" description="Experience, education, awards and credentials.">
-	<UnderConstruction>
-		<p>The CV is being revised. <a href="/contact">Get in touch</a> if you need it in the meantime.</p>
-	</UnderConstruction>
+<Layout title="Isidore LaRocco — Resume &amp; CV" description="Resume, experience, education, awards and credentials.">
+	<section id="resume">
+		<h1>Resume</h1>
+		<p>Download the latest one-page engineering resume below.</p>
+		<p>
+			<a href="/isidore-larocco-resume.pdf" class="sidebar-cv-btn" style="width: auto; padding: 0.65em 1.3em;" target="_blank" rel="noopener">
+				Download Resume (PDF) &darr;
+			</a>
+		</p>
+	</section>
+
+	<section id="cv" style="margin-top: 2.5em;">
+		<h2>CV</h2>
+		<UnderConstruction>
+			<p>The full CV page is being revised. <a href="/contact">Get in touch</a> if you need it in the meantime.</p>
+		</UnderConstruction>
+	</section>
 </Layout>

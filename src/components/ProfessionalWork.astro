@@ -18,7 +18,7 @@ const entries = professionalEntries.map((e) => ({ ...e, cover: coverOf(e.project
 	{entries.map(({ project, role, cover }) => (
 		<article class="work-entry" id={project.slug}>
 			<div class="work-head">
-				<h3><a href={`/projects/${project.slug}`}>{project.name}</a></h3>
+				<h3><a href={`/work/${project.slug}`}>{project.name}</a></h3>
 				<span class="work-when">
 					{role ? period(role) : monthYear(project.date)}
 				</span>
@@ -53,9 +53,9 @@ const entries = professionalEntries.map((e) => ({ ...e, cover: coverOf(e.project
 
 					{project.status ? <span class="status-pill">{project.status}</span> : null}
 
-					<p class="work-links">
-						<a href={`/projects/${project.slug}`}>Project page &rarr;</a>
-					</p>
+					<div class="work-see-more">
+						<a class="see-more-btn" href={`/work/${project.slug}`}>See more +</a>
+					</div>
 				</div>
 
 				{cover ? (
