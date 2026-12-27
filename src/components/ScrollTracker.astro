@@ -56,6 +56,15 @@
 				{ rootMargin: '-15% 0px -65% 0px', threshold: 0 },
 			);
 			for (const item of items) io.observe(item.el);
+			window.addEventListener(
+				'scroll',
+				() => {
+					if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+						setActive(items[items.length - 1].id);
+					}
+				},
+				{ passive: true },
+			);
 		}
 	}
 </script>

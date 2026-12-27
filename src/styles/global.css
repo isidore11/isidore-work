@@ -1011,11 +1011,10 @@ hr.section-divider {
 .work-list::before {
 	content: '';
 	position: absolute;
-	left: 50%;
-	transform: translateX(-50%);
+	left: 2rem;
 	top: 1rem;
 	bottom: 1rem;
-	width: 3px;
+	width: 2px;
 	background: rgb(var(--gray));
 	z-index: 0;
 }
