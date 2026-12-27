@@ -76,7 +76,7 @@
 	},
 	{
 		"slug": "ece-4501-hw-co-design-for-ml",
-		"name": "ECE 4501/6501 Hardware-Software Co-Design for ML - coursework and lecture concept maps",
+		"name": "Hardware-Software Co-Design for ML",
 		"date": "2026-09-10",
 		"domain": "software-data",
 		"category": "School",
@@ -115,7 +115,7 @@
 	},
 	{
 		"slug": "ce-4610-smart-communities-final-project",
-		"name": "CE 4610 Smart Communities - UVA HPRC high-performance-computing initiatives briefing",
+		"name": "UVA HPRC High-Performance Computing Briefing",
 		"date": "2026-09-09",
 		"domain": "policy-writing",
 		"category": "School",
@@ -199,7 +199,7 @@
 	},
 	{
 		"slug": "openboard-lecture-to-concept-map-automation-pipeline",
-		"name": "OpenBoard Lecture-to-Concept-Map Automation Pipeline (LLM + OCR + NetworkX → self-hosted OpenBoard)",
+		"name": "OpenBoard Lecture-to-Concept-Map Pipeline",
 		"date": "2026-08-27",
 		"domain": "software-data",
 		"category": "Personal",
@@ -220,7 +220,7 @@
 	},
 	{
 		"slug": "ece-4440-4991-capstone-dog-diving-scoring-system",
-		"name": "ECE 4440/4991 Capstone - Dog Diving (DockDogs) automated scoring system",
+		"name": "Dog Diving Automated Scoring Capstone",
 		"date": "2026-08-26",
 		"domain": "embedded-hw",
 		"category": "School",
@@ -275,7 +275,7 @@
 	},
 	{
 		"slug": "text-and-pdf-to-audiobook-converter",
-		"name": "Text & PDF to Audiobook Converter (edge-tts, CLI + tkinter GUI)",
+		"name": "Text & PDF to Audiobook Converter (edge-tts)",
 		"date": "2026-08-25",
 		"domain": "software-data",
 		"category": "Personal",
@@ -324,7 +324,7 @@
 	},
 	{
 		"slug": "aes-research-data-documentation-and-onboarding",
-		"name": "Research data-collection, cleaning and analysis documentation (intern onboarding)",
+		"name": "AES Research Data Pipeline Documentation",
 		"date": "2026-07",
 		"domain": "software-data",
 		"category": "Work",
@@ -352,7 +352,7 @@
 	},
 	{
 		"slug": "aes-flagship-energy-startups-report",
-		"name": "Flagship energy-tech startups report (analysis + visualization)",
+		"name": "Energy-Tech Startups Flagship Report",
 		"date": "2026-06",
 		"domain": "software-data",
 		"category": "Work",
@@ -411,7 +411,7 @@
 	},
 	{
 		"slug": "ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res",
-		"name": "ECE 4907 Gupta Lab - Rare-Earth Element recovery from HDDs (LIBS/EDS/laser ablation) research report",
+		"name": "Rare-Earth Element Recovery from HDDs (LIBS/EDS)",
 		"date": "2026-05-27",
 		"domain": "research-lab",
 		"category": "School",
@@ -540,7 +540,7 @@
 	},
 	{
 		"slug": "ece-3250-research-project-advanced-transmission-grid-reliabi",
-		"name": "ECE 3250 Research Project - Advanced transmission / grid reliability (group)",
+		"name": "Transmission Grid Reliability Research",
 		"date": "2026-04-19",
 		"domain": "power-energy",
 		"category": "School",
@@ -568,7 +568,7 @@
 	},
 	{
 		"slug": "sts-3020-course-paper-presentation-poster",
-		"name": "STS 3020 Course Paper - Presentation + Poster (Accelerate Nuclear Power with Modular Regulations)",
+		"name": "Modular Nuclear Power Regulation Poster & Talk",
 		"date": "2026-04-13",
 		"domain": "policy-writing",
 		"category": "School",
@@ -601,7 +601,7 @@
 	},
 	{
 		"slug": "sts-3020-policy-memo-4",
-		"name": "STS 3020 Policy Memo #4 (health agencies / public confidence)",
+		"name": "Policy Memo: Health Agencies & Public Trust",
 		"date": "2026-04-05",
 		"domain": "policy-writing",
 		"category": "School",
@@ -629,7 +629,7 @@
 	},
 	{
 		"slug": "sts-3020-issue-advocacy-deliverable-4-impact-assembly-reflec",
-		"name": "STS 3020 Issue Advocacy Deliverable 4 - IMPACT Assembly Reflections",
+		"name": "IMPACT Assembly Advocacy Reflections",
 		"date": "2026-03-29",
 		"domain": "policy-writing",
 		"category": "School",
@@ -657,7 +657,7 @@
 	},
 	{
 		"slug": "sts-3020-issue-advocacy-deliverable-2-transportation-impact",
-		"name": "STS 3020 Issue Advocacy Deliverable 2 - Transportation IMPACT",
+		"name": "Transportation IMPACT Advocacy Brief",
 		"date": "2026-03-01",
 		"domain": "policy-writing",
 		"category": "School",
@@ -685,7 +685,7 @@
 	},
 	{
 		"slug": "ece-3250-transformer-design-project",
-		"name": "ECE 3250 Transformer Design Project (Python design code + report)",
+		"name": "Transformer Design Code & Report",
 		"date": "2026-02-25",
 		"domain": "power-energy",
 		"category": "School",
@@ -713,7 +713,7 @@
 	},
 	{
 		"slug": "sts-3020-policy-memo-3",
-		"name": "STS 3020 Policy Memo #3 (NSF indirect costs / research funding)",
+		"name": "Policy Memo: NSF Indirect Research Costs",
 		"date": "2026-02-22",
 		"domain": "policy-writing",
 		"category": "School",
@@ -735,7 +735,7 @@
 	},
 	{
 		"slug": "sts-3020-course-paper-problem-statement",
-		"name": "STS 3020 Course Paper - Problem Statement (SMR nuclear regulation)",
+		"name": "SMR Nuclear Regulation Problem Statement",
 		"date": "2026-02-18",
 		"domain": "policy-writing",
 		"category": "School",
@@ -763,7 +763,7 @@
 	},
 	{
 		"slug": "sts-3020-issue-advocacy-deliverable-1-virginia-transit-prese",
-		"name": "STS 3020 Issue Advocacy Deliverable 1 - Virginia transit (CAT) presentation + summary",
+		"name": "Virginia Transit (CAT) Advocacy Briefing",
 		"date": "2026-02-08",
 		"domain": "policy-writing",
 		"category": "School",
@@ -1070,7 +1070,7 @@
 	},
 	{
 		"slug": "ece-3430-embedded-systems-final-project",
-		"name": "ECE 3430 Embedded Systems - Final Project (Booster Pack / SPI)",
+		"name": "Embedded Systems Booster Pack (SPI) Project",
 		"date": "2025-12-03",
 		"domain": "embedded-hw",
 		"category": "School",
@@ -1166,7 +1166,7 @@
 	},
 	{
 		"slug": "dominion-energy-summer-internship",
-		"name": "Dominion Energy Summer Internship (Design Team, field visits, feedback)",
+		"name": "Dominion Energy Design Team Internship",
 		"date": "2025-09-27",
 		"domain": "power-energy",
 		"category": "Work",
@@ -1302,7 +1302,7 @@
 	},
 	{
 		"slug": "dominion-route-planning-excel-tool",
-		"name": "Excel site-visit route-planning tool (Google Maps limit workaround)",
+		"name": "Excel Site-Visit Route-Planning Tool",
 		"date": "2025-06",
 		"domain": "software-data",
 		"category": "Work",
@@ -1363,7 +1363,7 @@
 	},
 	{
 		"slug": "dominion-municipal-and-utility-coordination",
-		"name": "Municipal / utility / nonprofit coordination for construction readiness",
+		"name": "Municipal & Utility Construction Coordination",
 		"date": "2025-05",
 		"domain": "power-energy",
 		"category": "Work",
@@ -1392,7 +1392,7 @@
 	},
 	{
 		"slug": "ece-2300-applied-circuits-boost-converter-pcb-project",
-		"name": "ECE 2300 Applied Circuits - Boost Converter PCB Project (KiCad + Multisim)",
+		"name": "Boost Converter PCB Design (KiCad & Multisim)",
 		"date": "2025-04-30",
 		"domain": "embedded-hw",
 		"category": "School",
@@ -1594,7 +1594,7 @@
 	},
 	{
 		"slug": "ece-3103-solid-state-devices-problem-sets",
-		"name": "ECE 3103 Solid State Devices - problem sets, quizzes and final exam review",
+		"name": "Solid State Devices Problem Sets & Review",
 		"date": "2025-01-01",
 		"domain": "research-lab",
 		"category": "School",
@@ -1637,7 +1637,7 @@
 	},
 	{
 		"slug": "ece-2410-intro-to-ml-final-project",
-		"name": "ECE 2410 Intro to ML - Final Project (student performance, kNN + linear regression)",
+		"name": "Student Performance ML Model (kNN & Regression)",
 		"date": "2024-12-02",
 		"domain": "software-data",
 		"category": "School",
@@ -1665,7 +1665,7 @@
 	},
 	{
 		"slug": "sts-2600-engineering-ethics-essays",
-		"name": "STS 2600 Introduction to Engineering Ethics - essays and debate",
+		"name": "Engineering Ethics Essays & Debate",
 		"date": "2024-12-01",
 		"domain": "policy-writing",
 		"category": "School",
@@ -1705,7 +1705,7 @@
 	},
 	{
 		"slug": "apma-3100-probability-project-2",
-		"name": "APMA 3100 Probability - Project 2 (Jupyter notebook + report + appendix)",
+		"name": "Probability Modeling Report & Notebook",
 		"date": "2024-11-03",
 		"domain": "software-data",
 		"category": "School",
@@ -1780,7 +1780,7 @@
 	},
 	{
 		"slug": "ece-2330-digital-logic-design-learning-activities",
-		"name": "ECE 2330 Digital Logic Design - Learning Activities (FPGA/VHDL, LA0-LA7)",
+		"name": "Digital Logic Design Labs (FPGA/VHDL)",
 		"date": "2024-09-20",
 		"domain": "embedded-hw",
 		"category": "School",
@@ -1818,7 +1818,7 @@
 	},
 	{
 		"slug": "egr-125-intro-engineering-final-exam",
-		"name": "EGR 125 Introduction to Engineering - design/analysis final exam project",
+		"name": "Intro to Engineering Final Design Project",
 		"date": "2024-05-02",
 		"domain": "software-data",
 		"category": "School",
@@ -1926,7 +1926,7 @@
 	},
 	{
 		"slug": "navy-maintenance-training-program",
-		"name": "Maintenance training program for 56 personnel (compliance 91% → 97%)",
+		"name": "Navy Maintenance Training Program (91% → 97%)",
 		"date": "2023-01",
 		"domain": "teaching-field",
 		"category": "Work",
@@ -1954,7 +1954,7 @@
 	},
 	{
 		"slug": "arduino-weather-house",
-		"name": "Arduino 'Weather House' - MEGA temp/humidity + LCD + stepper build",
+		"name": "Arduino Weather House (MEGA, LCD, Stepper)",
 		"date": "2022-03",
 		"domain": "embedded-hw",
 		"category": "Personal",
@@ -2133,7 +2133,7 @@
 	},
 	{
 		"slug": "gel-3100-environmental-inquiry-ocean-garbage",
-		"name": "GEL 3100 Environmental Systems Analysis - Environmental Inquiry: ocean garbage",
+		"name": "Ocean Garbage Environmental Systems Analysis",
 		"date": "2018-12-04",
 		"domain": "research-lab",
 		"category": "School",
@@ -2181,7 +2181,7 @@
 	},
 	{
 		"slug": "ps-1030-american-government-federal-budget",
-		"name": "PS 1030 American Government - Federal Budget Challenge and House representation",
+		"name": "Federal Budget Challenge & House Simulation",
 		"date": "2018-09-30",
 		"domain": "policy-writing",
 		"category": "School",
@@ -2344,7 +2344,7 @@
 	},
 	{
 		"slug": "wayne-state-eng-3050-technical-writing-project",
-		"name": "ENG 3050 technical writing - Project 2 with scanned field appendix",
+		"name": "Technical Writing Project & Field Appendix",
 		"date": "2017-03-21",
 		"domain": "policy-writing",
 		"category": "School",
