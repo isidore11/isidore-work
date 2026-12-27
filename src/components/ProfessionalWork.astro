@@ -28,31 +28,43 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 ---
 
 <div class="work-list">
-	{groups.map(({ id, role, projects }) => (
-		<article class="work-entry" id={id}>
-			<div class="work-head">
-				<h3><a href={`/work/${id}`}>{role.org}</a></h3>
-				<span class="work-when">{period(role)}</span>
-			</div>
+	{groups.map(({ id, role, projects }) => {
+		const isNavy = role.id === 'R05';
+		return (
+			<article class="work-entry" id={id}>
+				<div class="work-head">
+					<h3><a href={`/work/${id}`}>{isNavy ? 'U.S. Navy (HM-12, MH-53E Sea Dragon)' : role.title}</a></h3>
+					<span class="work-when">{period(role)}</span>
+				</div>
 
-			<p class="work-org">
-				{role.title}
-				{role.location ? <span class="work-place"> — {role.location}</span> : null}
-			</p>
+				<p class="work-org">
+					{isNavy ? (
+						<>
+							Helicopter Airframe Mechanic (E-5) · Training Petty Officer · Quality Assurance Representative
+							{role.location ? <span class="work-place"> — {role.location}</span> : null}
+						</>
+					) : (
+						<>
+							{role.org}
+							{role.location ? <span class="work-place"> — {role.location}</span> : null}
+						</>
+					)}
+				</p>
 
-			<div class="work-body">
-				<div class="work-text">
-					<ul class="work-contrib">
-						{projects.map((p) => (
-							<li><strong>{p.name}</strong>{p.summary ? ` — ${p.summary}` : ''}</li>
-						))}
-					</ul>
+				<div class="work-body">
+					<div class="work-text">
+						<ul class="work-contrib">
+							{projects.map((p) => (
+								<li><strong>{p.name}</strong>{p.summary ? ` — ${p.summary}` : ''}</li>
+							))}
+						</ul>
 
-					<div class="work-see-more">
-						<a class="see-more-btn" href={`/work/${id}`}>See more +</a>
+						<div class="work-see-more">
+							<a class="see-more-btn" href={`/work/${id}`}>See more +</a>
+						</div>
 					</div>
 				</div>
-			</div>
-		</article>
-	))}
+			</article>
+		);
+	})}
 </div>

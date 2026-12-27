@@ -946,3 +946,8 @@ input:focus-visible,
 	margin-left: 0.25em;
 	font-size: 0.9em;
 }
+
+.sidebar-photo {
+	width: 168px;
+	height: 168px;
+}
