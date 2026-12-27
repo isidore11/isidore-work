@@ -4,6 +4,8 @@ import FilterableProjects from '../../components/FilterableProjects';
 import { projects } from '../../lib/projects';
 import { DOMAINS } from '../../data/domains';
 
+// Creative & Media is hidden for now until future work is uploaded.
+const activeDomains = DOMAINS.filter((d) => d.slug !== 'creative-media');
 const categories = Array.from(new Set(projects.map((p) => p.category).filter(Boolean))).sort();
 const visualCount = projects.filter((p) => p.hasVisuals).length;
 ---
@@ -14,8 +16,8 @@ const visualCount = projects.filter((p) => p.hasVisuals).length;
 >
 	<h1>Projects</h1>
 	<p>
-		{projects.length} records across {DOMAINS.length} domains. Projects with visible features
+		{projects.length} records across {activeDomains.length} domains. Projects with visible features
 		(<strong>{visualCount}</strong> with images, schematics, PDFs, or dashboards) are listed first in every domain.
 	</p>
-	<FilterableProjects client:load projects={projects} domains={DOMAINS} categories={categories} />
+	<FilterableProjects client:load projects={projects} domains={activeDomains} categories={categories} />
 </Layout>

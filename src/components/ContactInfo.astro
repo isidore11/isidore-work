@@ -3,7 +3,7 @@ import { EMAIL, EMAIL2, GITHUB_URL, LINKEDIN_URL } from '../consts';
 ---
 
 <div class="contact-block">
-	<h3>Email</h3>
+	<h2>Email</h2>
 	<p class="contact-emails">
 		<a href={`mailto:${EMAIL}`}>{EMAIL}</a>
 		{EMAIL2 ? (
@@ -14,7 +14,7 @@ import { EMAIL, EMAIL2, GITHUB_URL, LINKEDIN_URL } from '../consts';
 		) : null}
 	</p>
 
-	<h3>Links</h3>
+	<h2>Links</h2>
 	<div class="contact-links-list">
 		<a href={GITHUB_URL} target="_blank" rel="noopener" class="contact-link-row" title="GitHub">
 			<svg viewBox="0 0 24 24" aria-hidden="true">
@@ -36,7 +36,7 @@ import { EMAIL, EMAIL2, GITHUB_URL, LINKEDIN_URL } from '../consts';
 		max-width: 44em;
 		margin-top: 1em;
 	}
-	.contact-block h3 {
+	.contact-block h2 {
 		font-size: 1.15em;
 		margin: 1.25em 0 0.4em;
 	}
