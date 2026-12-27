@@ -212,7 +212,7 @@ export default function FilterableProjects({ projects, domains, categories }: Pr
 				<p className="empty">No projects match those filters.</p>
 			) : (
 				grouped.map((g) => (
-					<section key={g.domain.slug} className="domain-section">
+					<section key={g.domain.slug} id={g.domain.slug} className="domain-section">
 						<div className="domain-head" style={{ borderColor: g.domain.color }}>
 							<h2 style={{ color: g.domain.color }}>{g.domain.label}</h2>
 							<p>{g.domain.blurb}</p>

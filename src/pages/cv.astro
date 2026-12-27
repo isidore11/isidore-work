@@ -1,23 +1,95 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import UnderConstruction from '../components/UnderConstruction.astro';
+import { POSITIONS, AWARDS, EDUCATION } from '../data/roles';
+import { period } from '../lib/dates';
+
+const roles = POSITIONS.filter((r) => r.kind === 'Role');
+const other = POSITIONS.filter((r) => r.kind !== 'Role');
 ---
 
 <Layout title="Isidore LaRocco — Resume &amp; CV" description="Resume, experience, education, awards and credentials.">
 	<section id="resume">
 		<h1>Resume</h1>
-		<p>Download the latest one-page engineering resume below.</p>
 		<p>
-			<a href="/isidore-larocco-resume.pdf" class="sidebar-cv-btn" style="width: auto; padding: 0.65em 1.3em;" target="_blank" rel="noopener">
+			<a href="/resume_larocco_isidore.pdf" class="sidebar-cv-btn" style="width: auto; padding: 0.65em 1.3em;" target="_blank" rel="noopener">
 				Download Resume (PDF) &darr;
 			</a>
 		</p>
+		<div style="margin: 1.25em 0 2em; border: 1px solid rgb(var(--gray-light)); border-radius: 8px; overflow: hidden; background: #fff;">
+			<iframe
+				src="/resume_larocco_isidore.pdf#toolbar=0&navpanes=0"
+				title="Isidore LaRocco Resume Preview"
+				style="width: 100%; height: 920px; border: 0; display: block;"
+			></iframe>
+		</div>
 	</section>
 
-	<section id="cv" style="margin-top: 2.5em;">
+	<hr class="section-divider" />
+
+	<section id="cv">
 		<h2>CV</h2>
-		<UnderConstruction>
-			<p>The full CV page is being revised. <a href="/contact">Get in touch</a> if you need it in the meantime.</p>
-		</UnderConstruction>
+
+		<h3>Education</h3>
+		<ul>
+			{EDUCATION.map((e) => (
+				<li>
+					<strong>{e.institution}</strong> — {e.from}{e.current ? ' – Present' : e.to !== e.from ? ` – ${e.to}` : ''}
+				</li>
+			))}
+		</ul>
+
+		<h3 style="margin-top: 1.75em;">Experience</h3>
+		{roles.map((r) => (
+			<article style="margin: 1.25em 0; padding-bottom: 1em; border-bottom: 1px solid rgb(var(--gray-light));">
+				<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5em;">
+					<strong>{r.title}</strong>
+					<span style="color: rgb(var(--gray)); font-size: 0.92em;">{period(r)}</span>
+				</div>
+				<p style="margin: 0.15em 0 0.5em; color: rgb(var(--gray));">
+					{r.org}{r.location ? ` — ${r.location}` : ''}
+				</p>
+				{r.summary ? <p style="margin: 0 0 0.4em;">{r.summary}</p> : null}
+				{r.achievements.length ? (
+					<ul style="margin: 0.25em 0;">
+						{r.achievements.map((a) => <li>{a}</li>)}
+					</ul>
+				) : null}
+			</article>
+		))}
+
+		{other.length ? (
+			<>
+				<h3 style="margin-top: 1.75em;">Fellowships &amp; Volunteer</h3>
+				{other.map((r) => (
+					<article style="margin: 1em 0;">
+						<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5em;">
+							<strong>{r.title}</strong>
+							<span style="color: rgb(var(--gray)); font-size: 0.92em;">{period(r)}</span>
+						</div>
+						<p style="margin: 0.15em 0 0.4em; color: rgb(var(--gray));">
+							{r.org}{r.location ? ` — ${r.location}` : ''}
+						</p>
+						{r.achievements.length ? (
+							<ul style="margin: 0.25em 0;">
+								{r.achievements.map((a) => <li>{a}</li>)}
+							</ul>
+						) : null}
+					</article>
+				))}
+			</>
+		) : null}
+
+		{AWARDS.length ? (
+			<>
+				<h3 style="margin-top: 1.75em;">Credentials &amp; Awards</h3>
+				<ul>
+					{AWARDS.map((a) => (
+						<li>
+							<strong>{a.title}</strong> — {a.org} ({a.start})
+						</li>
+					))}
+				</ul>
+			</>
+		) : null}
 	</section>
 </Layout>
