@@ -25,7 +25,7 @@ export interface Education {
 
 export const ROLES: Role[] = [
 	{
-		id: "R01",
+		id: "american-energy-society",
 		title: "Research Intern",
 		org: "American Energy Society",
 		location: "San Francisco, CA (remote)",
@@ -57,7 +57,7 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "R02",
+		id: "gupta-lab",
 		title: "Undergraduate Research Assistant (Gupta Lab)",
 		org: "University of Virginia",
 		location: "Charlottesville, VA",
@@ -89,7 +89,7 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "R03",
+		id: "uva",
 		title: "Undergraduate Teaching Assistant, Applied Circuits (ECE 2300)",
 		org: "University of Virginia",
 		location: "Charlottesville, VA",
@@ -118,7 +118,7 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "R10",
+		id: "uva-mit-policy-internship-program",
 		title: "UVA x MIT Policy Internship Program (PIP)",
 		org: "University of Virginia",
 		location: "Charlottesville, VA / Washington, DC (Hybrid)",
@@ -142,7 +142,7 @@ export const ROLES: Role[] = [
 		tools: [],
 	},
 	{
-		id: "R04",
+		id: "dominion-energy",
 		title: "Customer Projects Designer I, Intern",
 		org: "Dominion Energy",
 		location: "Norfolk, VA",
@@ -171,7 +171,7 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "R05",
+		id: "us-navy",
 		title: "Helicopter Airframe Mechanic, Active Duty (E-5)",
 		org: "U.S. Navy (HM-12, MH-53E Sea Dragon)",
 		location: "Norfolk, VA",
@@ -209,7 +209,7 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "R06",
+		id: "fairlead-systems",
 		title: "1st Class Electrical Assembly Technician (DoD Skillbridge)",
 		org: "Fairlead Integrated Solutions",
 		location: "Portsmouth, VA",
@@ -235,7 +235,7 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "R07",
+		id: "riverside-kayak-connection",
 		title: "Youth Coach and Historical Canal Tour Guide",
 		org: "Riverside Kayak Connection (RKC)",
 		location: "Detroit, MI",
@@ -260,7 +260,7 @@ export const ROLES: Role[] = [
 		],
 	},
 	{
-		id: "R08",
+		id: "civic-cornerstone-fellowship",
 		title: "Civic Cornerstone Fellowship - cohort member",
 		org: "University of Virginia",
 		location: "Charlottesville, VA",
@@ -280,7 +280,7 @@ export const ROLES: Role[] = [
 		tools: [],
 	},
 	{
-		id: "R09",
+		id: "fix-it-dc",
 		title: "Fix-It DC Coach",
 		org: "Fix-It DC",
 		location: "Washington, DC",

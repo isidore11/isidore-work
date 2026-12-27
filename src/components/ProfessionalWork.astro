@@ -3,18 +3,9 @@ import { professionalEntries } from '../data/professional';
 import { ROLES, type Role } from '../data/roles';
 import { period } from '../lib/dates';
 
-const ORG_SLUG: Record<string, string> = {
-	R01: 'american-energy-society',
-	R03: 'uva',
-	R04: 'dominion-energy',
-	R05: 'us-navy',
-	R06: 'fairlead-systems',
-	R07: 'riverside-kayak-connection',
-};
-
 const TITLE_OVERRIDE: Record<string, string> = {
-	R06: 'Electrical Assembly Technician (DoD Skillbridge)',
-	R07: 'Kayak Instructor and Tour Guide',
+	'fairlead-systems': 'Electrical Assembly Technician (DoD Skillbridge)',
+	'riverside-kayak-connection': 'Kayak Instructor and Tour Guide',
 };
 
 interface PositionGroup {
@@ -33,7 +24,7 @@ for (const entry of professionalEntries) {
 	} else {
 		byRole.set(entry.role.id, {
 			id: entry.role.id,
-			slug: ORG_SLUG[entry.role.id] ?? entry.role.id,
+			slug: entry.role.id,
 			role: entry.role,
 			projects: [entry.project],
 		});
@@ -45,7 +36,7 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 
 <div class="work-list">
 	{groups.map(({ id, slug, role, projects }) => {
-		const isNavy = role.id === 'R05';
+		const isNavy = role.id === 'us-navy';
 		const heading = isNavy ? 'U.S. Navy (HM-12, MH-53E Sea Dragon)' : (TITLE_OVERRIDE[id] ?? role.title);
 		const bullets = projects.map((p) => p.summary).filter(Boolean);
 		return (

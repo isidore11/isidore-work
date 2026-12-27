@@ -5,14 +5,6 @@ import { ROLES, type Role } from '../data/roles';
 import { period } from '../lib/dates';
 
 export function getStaticPaths() {
-	const ORG_SLUG: Record<string, string> = {
-		R01: 'american-energy-society',
-		R03: 'uva',
-		R04: 'dominion-energy',
-		R05: 'us-navy',
-		R06: 'fairlead-systems',
-		R07: 'riverside-kayak-connection',
-	};
 	const byRole = new Map<string, { role: Role; projects: (typeof professionalEntries)[number]['project'][] }>();
 	for (const entry of professionalEntries) {
 		if (!entry.role) continue;
@@ -23,8 +15,8 @@ export function getStaticPaths() {
 			byRole.set(entry.role.id, { role: entry.role, projects: [entry.project] });
 		}
 	}
-	return ROLES.filter((r) => byRole.has(r.id) && ORG_SLUG[r.id]).map((role) => ({
-		params: { org: ORG_SLUG[role.id] },
+	return ROLES.filter((r) => byRole.has(r.id)).map((role) => ({
+		params: { org: role.id },
 		props: { role, projects: byRole.get(role.id)!.projects },
 	}));
 }
