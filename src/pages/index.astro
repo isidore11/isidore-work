@@ -13,7 +13,6 @@ const flagshipSlugs = [
 	'ece-4440-4991-capstone-dog-diving-scoring-system',
 	'ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res',
 	'ece-3250-research-project-advanced-transmission-grid-reliabi',
-	'arduino-weather-house',
 ];
 const featured = flagshipSlugs
 	.map((s) => projects.find((p) => p.slug === s))
@@ -34,12 +33,23 @@ const skillBuckets = [
 			{LANDING.availability ? <p class="availability">{LANDING.availability}</p> : null}
 			{LANDING.bio.map((para) => <p set:html={para} />)}
 			<nav class="jump-nav" aria-label="On this page">
-				<a href="#featured">Featured</a>
 				<a href="#navy">Navy Leadership</a>
+				<a href="#featured">Featured</a>
 				<a href="#skills">Skills Matrix</a>
 				<a href="#work">Professional Work</a>
 				<a href="/projects">All Projects ({projects.length})</a>
 			</nav>
+		</div>
+	</section>
+
+	<section class="home-section" id="navy">
+		<h2>Leadership &amp; Navy Impact</h2>
+		<p>Four years as an active-duty E-5 MH-53E Sea Dragon airframe mechanic (U.S. Navy, HM-12, Norfolk, VA).</p>
+		<div class="metrics-grid">
+			<div class="metric-card"><div class="metric-val">4+ yrs</div><div class="metric-lbl">MH-53E active-duty maintenance</div></div>
+			<div class="metric-card"><div class="metric-val">56</div><div class="metric-lbl">Personnel trained &amp; tracked</div></div>
+			<div class="metric-card"><div class="metric-val">91% &rarr; 97%</div><div class="metric-lbl">Compliance raised in 10 months</div></div>
+			<div class="metric-card"><div class="metric-val">FE Passed</div><div class="metric-lbl">NCEES ECE exam (Jun 2026)</div></div>
 		</div>
 	</section>
 
@@ -66,17 +76,6 @@ const skillBuckets = [
 					</a>
 				);
 			})}
-		</div>
-	</section>
-
-	<section class="home-section" id="navy">
-		<h2>Leadership &amp; Navy Impact</h2>
-		<p>Four years as an active-duty E-5 MH-53E Sea Dragon airframe mechanic (U.S. Navy, HM-12, Norfolk, VA).</p>
-		<div class="metrics-grid">
-			<div class="metric-card"><div class="metric-val">4+ yrs</div><div class="metric-lbl">MH-53E active-duty maintenance</div></div>
-			<div class="metric-card"><div class="metric-val">56</div><div class="metric-lbl">Personnel trained &amp; tracked</div></div>
-			<div class="metric-card"><div class="metric-val">91% &rarr; 97%</div><div class="metric-lbl">Compliance raised in 10 months</div></div>
-			<div class="metric-card"><div class="metric-val">FE Passed</div><div class="metric-lbl">NCEES ECE exam (Jun 2026)</div></div>
 		</div>
 	</section>
 
