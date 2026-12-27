@@ -8,6 +8,93 @@ const TITLE_OVERRIDE: Record<string, string> = {
 	'riverside-kayak-connection': 'Kayak Instructor and Tour Guide',
 };
 
+interface SubRole {
+	title: string;
+	meta: string;
+	when: string;
+	location?: string;
+	bullets: string[];
+}
+
+const GROUPED_TIMELINE: Record<string, { heading: string; subhead: string; items: SubRole[] }> = {
+	uva: {
+		heading: 'University of Virginia',
+		subhead: '1 yr 5 mos',
+		items: [
+			{
+				title: 'UVA x MIT Policy Internship Program (PIP)',
+				meta: 'Internship',
+				when: 'Jan 2026 – Present',
+				location: 'Hybrid',
+				bullets: [
+					'Course Policy Proposal: Accelerating Modern Nuclear Fission Deployment through Improved Data Access.',
+				],
+			},
+			{
+				title: 'Undergraduate Research Assistant, Mool C. Gupta Group',
+				meta: 'Part-time',
+				when: 'Jan 2026 – Jun 2026',
+				location: 'Charlottesville, VA · On-site',
+				bullets: [
+					'Performed and evaluated scalable laser ablation and laser heating recycling methods to improve critical material lifecycles and reduce electronic waste.',
+				],
+			},
+			{
+				title: 'Undergraduate Teaching Assistant, Applied Circuits',
+				meta: 'Part-time',
+				when: 'Aug 2025 – Dec 2025',
+				location: 'Charlottesville, VA · On-site',
+				bullets: [
+					'Assisted students during in-person lab sessions with circuit breadboarding, component selection, and the safe operation of test equipment.',
+				],
+			},
+		],
+	},
+	'us-navy': {
+		heading: 'U.S. Navy (HM-12, MH-53E Sea Dragon)',
+		subhead: 'Full-time · 5 yrs 1 mo',
+		items: [
+			{
+				title: 'Aviation Structural Mechanic / Airframer (E-5)',
+				meta: '',
+				when: 'Apr 2019 – Apr 2024',
+				bullets: [
+					'Corrected and inspected aircraft discrepancies, including landing gear, hydraulic systems, and flight controls for the MH-53E heavy lift helicopter in an active maintenance environment.',
+				],
+			},
+			{
+				title: 'Night Shift Supervisor',
+				meta: '',
+				when: 'Mar 2023 – Jan 2024',
+				location: 'Norfolk, VA · On-site',
+				bullets: [
+					'Led a team of eight mechanics to complete scheduled and unscheduled maintenance tasks on five aircraft.',
+					'Managed personnel training; ensured qualification of three trainees on essential ground equipment and job roles within 12 months of onboarding.',
+				],
+			},
+			{
+				title: 'Quality Assurance Representative',
+				meta: '',
+				when: 'Oct 2020 – Jan 2024',
+				location: 'Norfolk, VA · On-site',
+				bullets: [
+					'Conducted in-process and final inspections of procedures performed by workers on flight-critical and non-critical components, verifying maintenance requirements, documentation, and records.',
+				],
+			},
+			{
+				title: 'Tire and Wheel Maintenance Safety Program Manager',
+				meta: '',
+				when: 'Mar 2022 – May 2023',
+				location: 'HM-12, Norfolk, VA',
+				bullets: [
+					'Completed detailed reports showing evidence of compliance issues and recommending corrective actions.',
+					'Clarified compliance issues and degrees of violations by comparing activities against established criteria and consulting with the quality assurance department to deliver procedure corrections.',
+				],
+			},
+		],
+	},
+};
+
 interface PositionGroup {
 	id: string;
 	slug: string;
@@ -36,8 +123,45 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 
 <div class="work-list">
 	{groups.map(({ id, slug, role, projects }) => {
-		const isNavy = role.id === 'us-navy';
-		const heading = isNavy ? 'U.S. Navy (HM-12, MH-53E Sea Dragon)' : (TITLE_OVERRIDE[id] ?? role.title);
+		const timeline = GROUPED_TIMELINE[role.id];
+		if (timeline) {
+			return (
+				<article class="work-entry work-card" id={slug}>
+					<div class="work-head">
+						<h3><a href={`/${slug}`}>{timeline.heading}</a></h3>
+						<span class="work-when">{timeline.subhead}</span>
+					</div>
+
+					<div class="li-timeline">
+						{timeline.items.map((item) => (
+							<div class="li-item">
+								<span class="li-dot" aria-hidden="true"></span>
+								<div class="li-content">
+									<div class="li-head">
+										<strong class="li-title">{item.title}</strong>
+										<span class="work-when">{item.when}</span>
+									</div>
+									{(item.meta || item.location) ? (
+										<p class="li-meta">
+											{item.meta}{item.meta && item.location ? ' · ' : ''}{item.location}
+										</p>
+									) : null}
+									<ul class="work-contrib">
+										{item.bullets.map((b) => <li>{b}</li>)}
+									</ul>
+								</div>
+							</div>
+						))}
+					</div>
+
+					<div class="work-see-more">
+						<a class="see-more-btn" href={`/${slug}`}>See more +</a>
+					</div>
+				</article>
+			);
+		}
+
+		const heading = TITLE_OVERRIDE[id] ?? role.title;
 		const bullets = projects.map((p) => p.summary).filter(Boolean);
 		return (
 			<article class="work-entry work-card" id={slug}>
@@ -47,17 +171,8 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 				</div>
 
 				<p class="work-org">
-					{isNavy ? (
-						<>
-							Helicopter Airframe Mechanic (E-5) · Training Petty Officer · Quality Assurance Representative
-							{role.location ? <span class="work-place"> — {role.location}</span> : null}
-						</>
-					) : (
-						<>
-							{role.org}
-							{role.location ? <span class="work-place"> — {role.location}</span> : null}
-						</>
-					)}
+					{role.org}
+					{role.location ? <span class="work-place"> — {role.location}</span> : null}
 				</p>
 
 				<div class="work-body">
@@ -77,3 +192,59 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 		);
 	})}
 </div>
+
+<style>
+	.li-timeline {
+		position: relative;
+		margin-top: 0.75rem;
+		padding-left: 1.35rem;
+	}
+	.li-item {
+		position: relative;
+		padding-bottom: 1rem;
+	}
+	.li-item:last-child {
+		padding-bottom: 0.25rem;
+	}
+	.li-item::before {
+		content: '';
+		position: absolute;
+		left: -1rem;
+		top: 0.9rem;
+		bottom: -0.25rem;
+		width: 2px;
+		background: rgb(var(--gray-light));
+	}
+	.li-item:last-child::before {
+		display: none;
+	}
+	.li-dot {
+		position: absolute;
+		left: calc(-1rem - 3px);
+		top: 0.45rem;
+		width: 8px;
+		height: 8px;
+		border-radius: 999px;
+		background: rgb(var(--gray));
+	}
+	.li-head {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+	}
+	.li-title {
+		font-size: 0.98rem;
+		line-height: 1.3;
+	}
+	.li-meta {
+		margin: 0.15rem 0 0.35rem;
+		font-size: 0.85rem;
+		color: rgb(var(--gray));
+	}
+	.li-content .work-contrib {
+		margin-top: 0.25rem;
+		margin-bottom: 0;
+	}
+</style>
