@@ -29,8 +29,7 @@ export const LANDING: Landing = {
 	"selfieCaption": "",
 	"availability": "Open to Summer 2027 internships",
 	"bio": [
-		"Electrical &amp; computer engineering student at the University of Virginia, after four years as an MH-53E Sea Dragon airframe mechanic in the U.S. Navy. Work across power &amp; energy systems, embedded hardware, software &amp; data, lab research and science-and-technology policy.",
-		"Most recently a research intern at the American Energy Society, tracking energy-tech startups; before that a summer design internship at Dominion Energy and a DoD Skillbridge electrical-assembly placement at Fairlead Integrated Solutions."
+		"I am an Electrical Engineering student at the University of Virginia interested in the energy transition. I previously served as a helicopter mechanic working on the Navy's heavy lift helicopter, the MH-53E Sea Dragon."
 	],
 	"workHeading": "Professional Work",
 	"workBlurb": "Roles held for an employer or institution — {count} records, newest first. Each entry links to its full write-up with the documents and images that came out of it.",

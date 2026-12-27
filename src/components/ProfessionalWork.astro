@@ -135,7 +135,6 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 					<div class="li-timeline">
 						{timeline.items.map((item) => (
 							<div class="li-item">
-								<span class="li-dot" aria-hidden="true"></span>
 								<div class="li-content">
 									<div class="li-head">
 										<strong class="li-title">{item.title}</strong>
@@ -195,37 +194,13 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 
 <style>
 	.li-timeline {
-		position: relative;
 		margin-top: 0.75rem;
-		padding-left: 1.35rem;
 	}
 	.li-item {
-		position: relative;
-		padding-bottom: 1rem;
+		padding-bottom: 1.5rem;
 	}
 	.li-item:last-child {
 		padding-bottom: 0.25rem;
-	}
-	.li-item::before {
-		content: '';
-		position: absolute;
-		left: -1rem;
-		top: 0.9rem;
-		bottom: -0.25rem;
-		width: 2px;
-		background: rgb(var(--gray-light));
-	}
-	.li-item:last-child::before {
-		display: none;
-	}
-	.li-dot {
-		position: absolute;
-		left: calc(-1rem - 3px);
-		top: 0.45rem;
-		width: 8px;
-		height: 8px;
-		border-radius: 999px;
-		background: rgb(var(--gray));
 	}
 	.li-head {
 		display: flex;
