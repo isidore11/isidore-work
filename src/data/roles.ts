@@ -69,7 +69,9 @@ export const ROLES: Role[] = [
 		summary: "Lab research on selective material recovery from hard disk drive components.",
 		achievements: [
 				"Conducted laser-ablation experiments on HDD components for selective material recovery",
-				"evaluated scalable recycling methods to improve critical-material lifecycles and reduce electronic waste."
+				"evaluated scalable recycling methods to improve critical-material lifecycles and reduce electronic waste.",
+				"Characterized material compositions of HDD platters and magnets by developing custom Python scripts to process Laser-Induced Breakdown Spectroscopy (LIBS) depth profiling data.",
+				"Identified trace elemental concentrations of Nickel, Ruthenium, and Neodymium to optimize rare-earth element (REE) laser ablation methodologies."
 		],
 		skills: [
 				"libs",
@@ -99,7 +101,10 @@ export const ROLES: Role[] = [
 		summary: "Supported the ECE 2300 applied-circuits labs and student success.",
 		achievements: [
 				"Ran lab sections and supported students through circuit analysis, instrumentation and troubleshooting",
-				"graded work and produced worked solutions."
+				"graded work and produced worked solutions.",
+				"Assisted students during in-person lab sessions with circuit breadboarding, component selection, and the safe operation of test equipment.",
+				"Held weekly office hours to help students work through complex homework problems and review fundamental circuit analysis concepts before exams.",
+				"Answered student technical questions and clarified lab instructions to support the course instructor in maintaining a consistent learning pace."
 		],
 		skills: [
 				"lab-instruction",
@@ -111,6 +116,30 @@ export const ROLES: Role[] = [
 				"Multisim",
 				"AD2"
 		],
+	},
+	{
+		id: "R10",
+		title: "UVA x MIT Policy Internship Program (PIP)",
+		org: "University of Virginia",
+		location: "Charlottesville, VA / Washington, DC (Hybrid)",
+		kind: "Fellowship",
+		start: "2026-01",
+		end: "present",
+		current: true,
+		employment: "Internship",
+		summary: "Program introducing engineering students at UVA to science and technology policy, informally coordinated with MIT.",
+		achievements: [
+				"Course Policy Proposal: Accelerating Modern Nuclear Fission Deployment through Improved Data Access.",
+				"Analyzed technical standards and standardization challenges for microreactors and SMRs to make actionable policy recommendations.",
+				"Engaged with policymakers, analysts, and agency staff during a summer seminar series in Washington, D.C. to study the intersection of science and technology and federal policy."
+		],
+		skills: [
+				"science-policy",
+				"nuclear-energy",
+				"technical-standards",
+				"policy-analysis"
+		],
+		tools: [],
 	},
 	{
 		id: "R04",
@@ -156,7 +185,15 @@ export const ROLES: Role[] = [
 				"Inspected and repaired landing gear, hydraulics and flight controls to Naval Aviation standards",
 				"led maintenance crews through time-critical discrepancy resolution",
 				"interpreted technical manuals and engineering directives to determine repair feasibility",
-				"managed training for 56 personnel and raised programme compliance from 91% to 97% over ten months."
+				"managed training for 56 personnel and raised programme compliance from 91% to 97% over ten months.",
+				"Answered pilot, aircrew, and maintenance control questions to quickly resolve aircraft discrepancies and maintain a time-critical flight schedule.",
+				"Night Shift Supervisor (Mar 2023 - Jan 2024): Led a team of eight mechanics to complete scheduled and unscheduled maintenance tasks on five aircraft.",
+				"Managed personnel training; ensured qualification of three trainees on essential ground equipment and job roles (including maintenance auxiliary power carts and Plane Captain qualification) within 12 months of onboarding.",
+				"Represented the shift at daily stand-up meetings to evaluate and provide feedback on the production schedule.",
+				"Tracked workflow progress throughout the night, troubleshooting execution bottlenecks and communicating real-time updates when shifts in the maintenance plan occurred.",
+				"Quality Assurance Representative (Oct 2020 - Jan 2024): Conducted in-process and final inspections of procedures performed by workers on flight-critical and non-critical components, verifying maintenance requirements, documentation, and records.",
+				"Verified equipment condition to support pilots and flight-crew during time-critical flight schedules.",
+				"Clarified compliance issues and degrees of violations by comparing activities against established criteria and consulting with the quality assurance department to deliver procedure corrections."
 		],
 		skills: [
 				"hydraulics",
