@@ -1,0 +1,86 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { professionalEntries } from '../data/professional';
+import { ROLES, type Role } from '../data/roles';
+import { period } from '../lib/dates';
+
+export function getStaticPaths() {
+	const ORG_SLUG: Record<string, string> = {
+		R01: 'american-energy-society',
+		R03: 'uva',
+		R04: 'dominion-energy',
+		R05: 'us-navy',
+		R06: 'fairlead-systems',
+		R07: 'riverside-kayak-connection',
+	};
+	const byRole = new Map<string, { role: Role; projects: (typeof professionalEntries)[number]['project'][] }>();
+	for (const entry of professionalEntries) {
+		if (!entry.role) continue;
+		const existing = byRole.get(entry.role.id);
+		if (existing) {
+			existing.projects.push(entry.project);
+		} else {
+			byRole.set(entry.role.id, { role: entry.role, projects: [entry.project] });
+		}
+	}
+	return ROLES.filter((r) => byRole.has(r.id) && ORG_SLUG[r.id]).map((role) => ({
+		params: { org: ORG_SLUG[role.id] },
+		props: { role, projects: byRole.get(role.id)!.projects },
+	}));
+}
+
+const { role, projects } = Astro.props;
+const isPublicAsset = (src: string) => !src.toLowerCase().endsWith('dashboard.html');
+---
+
+<Layout title={`${role.org} — ${role.title}`} description={`${role.title} at ${role.org}`}>
+	<p style="margin-bottom: 1em;"><a href="/#work">&larr; Back to Professional Work</a></p>
+
+	<h1>{role.org}</h1>
+	<p class="work-org">
+		{role.title}
+		{role.location ? ` — ${role.location}` : ''}
+		{' · '}
+		{period(role)}
+	</p>
+
+	{projects.map((project) => {
+		const visibleAssets = project.assets.filter((a) => isPublicAsset(a.src));
+		return (
+			<section id={project.slug} style="margin-top: 2em; padding-top: 1.5em; border-top: 1px solid rgb(var(--gray-light));">
+				<h2><a href={`/projects/${project.slug}`}>{project.name}</a></h2>
+				{project.summary ? <p>{project.summary}</p> : null}
+
+				{project.deliverables && project.deliverables.length ? (
+					<>
+						<h3>Deliverables</h3>
+						<ul>
+							{project.deliverables.map((d) => <li>{d}</li>)}
+						</ul>
+					</>
+				) : null}
+
+				{project.tools && project.tools.length ? (
+					<p><strong>Tools:</strong> {project.tools.join(' · ')}</p>
+				) : null}
+
+				{visibleAssets.length ? (
+					<>
+						<h3>Artifacts &amp; Links</h3>
+						<ul>
+							{visibleAssets.map((a) => (
+								<li>
+									<a href={a.src} target="_blank" rel="noopener">{a.label || a.src.split('/').pop()}</a>
+								</li>
+							))}
+						</ul>
+					</>
+				) : null}
+
+				<p style="margin-top: 0.75em;">
+					<a href={`/projects/${project.slug}`}>View full project &rarr;</a>
+				</p>
+			</section>
+		);
+	})}
+</Layout>

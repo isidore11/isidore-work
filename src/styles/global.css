@@ -951,3 +951,23 @@ input:focus-visible,
 	width: 168px;
 	height: 168px;
 }
+
+.sidebar-uni {
+	font-weight: 600;
+	color: rgb(var(--black));
+}
+.sidebar-gap-after {
+	margin-bottom: 1.1em !important;
+}
+.work-list {
+	display: flex;
+	flex-direction: column;
+	gap: 1.25em;
+}
+.work-entry.work-card {
+	background: #fff;
+	border: 1px solid rgb(var(--gray-light));
+	border-radius: 12px;
+	padding: 1.35em 1.5em;
+	box-shadow: 0 2px 10px rgba(var(--gray), 0.12);
+}

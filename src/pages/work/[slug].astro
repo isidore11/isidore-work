@@ -53,15 +53,17 @@ const { role, projects } = Astro.props;
 				<p><strong>Tools:</strong> {project.tools.join(' · ')}</p>
 			) : null}
 
-			{project.assets.length ? (
+			{project.assets.filter((a) => !a.src.toLowerCase().endsWith('dashboard.html')).length ? (
 				<>
 					<h3>Artifacts &amp; Links</h3>
 					<ul>
-						{project.assets.map((a) => (
-							<li>
-								<a href={a.src} target="_blank" rel="noopener">{a.label || a.src.split('/').pop()}</a>
-							</li>
-						))}
+						{project.assets
+							.filter((a) => !a.src.toLowerCase().endsWith('dashboard.html'))
+							.map((a) => (
+								<li>
+									<a href={a.src} target="_blank" rel="noopener">{a.label || a.src.split('/').pop()}</a>
+								</li>
+							))}
 					</ul>
 				</>
 			) : null}

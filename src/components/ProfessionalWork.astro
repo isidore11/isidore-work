@@ -3,8 +3,23 @@ import { professionalEntries } from '../data/professional';
 import { ROLES, type Role } from '../data/roles';
 import { period } from '../lib/dates';
 
+const ORG_SLUG: Record<string, string> = {
+	R01: 'american-energy-society',
+	R03: 'uva',
+	R04: 'dominion-energy',
+	R05: 'us-navy',
+	R06: 'fairlead-systems',
+	R07: 'riverside-kayak-connection',
+};
+
+const TITLE_OVERRIDE: Record<string, string> = {
+	R06: 'Electrical Assembly Technician (DoD Skillbridge)',
+	R07: 'Kayak Instructor and Tour Guide',
+};
+
 interface PositionGroup {
 	id: string;
+	slug: string;
 	role: Role;
 	projects: (typeof professionalEntries)[number]['project'][];
 }
@@ -18,6 +33,7 @@ for (const entry of professionalEntries) {
 	} else {
 		byRole.set(entry.role.id, {
 			id: entry.role.id,
+			slug: ORG_SLUG[entry.role.id] ?? entry.role.id,
 			role: entry.role,
 			projects: [entry.project],
 		});
@@ -28,12 +44,14 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 ---
 
 <div class="work-list">
-	{groups.map(({ id, role, projects }) => {
+	{groups.map(({ id, slug, role, projects }) => {
 		const isNavy = role.id === 'R05';
+		const heading = isNavy ? 'U.S. Navy (HM-12, MH-53E Sea Dragon)' : (TITLE_OVERRIDE[id] ?? role.title);
+		const bullets = projects.map((p) => p.summary).filter(Boolean);
 		return (
-			<article class="work-entry" id={id}>
+			<article class="work-entry work-card" id={slug}>
 				<div class="work-head">
-					<h3><a href={`/work/${id}`}>{isNavy ? 'U.S. Navy (HM-12, MH-53E Sea Dragon)' : role.title}</a></h3>
+					<h3><a href={`/${slug}`}>{heading}</a></h3>
 					<span class="work-when">{period(role)}</span>
 				</div>
 
@@ -53,14 +71,14 @@ const groups = ROLES.map((r) => byRole.get(r.id)).filter((g): g is PositionGroup
 
 				<div class="work-body">
 					<div class="work-text">
-						<ul class="work-contrib">
-							{projects.map((p) => (
-								<li><strong>{p.name}</strong>{p.summary ? ` — ${p.summary}` : ''}</li>
-							))}
-						</ul>
+						{bullets.length ? (
+							<ul class="work-contrib">
+								{bullets.map((b) => <li>{b}</li>)}
+							</ul>
+						) : null}
 
 						<div class="work-see-more">
-							<a class="see-more-btn" href={`/work/${id}`}>See more +</a>
+							<a class="see-more-btn" href={`/${slug}`}>See more +</a>
 						</div>
 					</div>
 				</div>
