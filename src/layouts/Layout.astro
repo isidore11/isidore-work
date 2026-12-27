@@ -2,6 +2,7 @@
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Sidebar from '../components/Sidebar.astro';
 
 interface Props {
 	title: string;
@@ -9,7 +10,7 @@ interface Props {
 	image?: string;
 }
 
-const { title, description, image = '/blog-placeholder-1.jpg' } = Astro.props;
+const { title, description, image = '/media/LaRocco_Isidore.png' } = Astro.props;
 ---
 
 <!doctype html>
@@ -19,19 +20,21 @@ const { title, description, image = '/blog-placeholder-1.jpg' } = Astro.props;
 	</head>
 	<body>
 		<Header />
-		<main id="main" tabindex="-1">
-			<slot />
-		</main>
+		<div class="page-shell">
+			<Sidebar />
+			<main id="main" tabindex="-1">
+				<slot />
+			</main>
+		</div>
 		<Footer />
 	</body>
 </html>
 
 <style>
-	/* No width/max-width here: this scoped rule (main[data-astro-cid-…]) outranks
-	   global.css's `main`, so a max-width here silently defeated the responsive
-	   cap and pinned every page to 1100px. The shell lives in global.css. */
+	/* Layout shell lives in global.css so width/max-width stay responsive. */
 	main {
-		margin: 0 auto;
-		padding: 2em var(--gutter);
+		margin: 0;
+		padding: 0;
+		min-width: 0;
 	}
 </style>

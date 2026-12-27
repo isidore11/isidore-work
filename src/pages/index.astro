@@ -1,23 +1,116 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import UnderConstruction from '../components/UnderConstruction.astro';
+import ProfessionalWork from '../components/ProfessionalWork.astro';
 import { SITE_DESCRIPTION, EMAIL, GITHUB_URL, LINKEDIN_URL, LANDING } from '../consts';
+import { projects } from '../lib/projects';
+import { domainMap } from '../data/domains';
+import { professionalEntries, otherProjectCount } from '../data/professional';
 
 const pageTitle = `${LANDING.name} — Electrical & Computer Engineering, UVA`;
+
+const flagshipSlugs = [
+	'american-energy-society-energy-startups-dashboard',
+	'ece-4440-4991-capstone-dog-diving-scoring-system',
+	'ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res',
+	'ece-3250-research-project-advanced-transmission-grid-reliabi',
+	'arduino-weather-house',
+];
+const featured = flagshipSlugs
+	.map((s) => projects.find((p) => p.slug === s))
+	.filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+const skillBuckets = [
+	{ title: 'Power & Grid', color: '#c2410c', items: ['distribution', 'transmission', 'grid', 'AutoCAD', 'SMR'] },
+	{ title: 'Embedded & Hardware', color: '#7c3aed', items: ['FPGA', 'VHDL', 'Arduino', 'EMI', 'airframe'] },
+	{ title: 'Software & Data', color: '#2563eb', items: ['Python', 'D3', 'Excel', 'ML', 'dataset'] },
+	{ title: 'Lab & Policy', color: '#0f766e', items: ['LIBS', 'EDS', 'laser', 'policy', 'ethics'] },
+];
 ---
 
 <Layout title={pageTitle} description={SITE_DESCRIPTION}>
 	<section class="home-intro">
-		{LANDING.selfie ? (
-			<figure class="home-photo">
-				<img src={LANDING.selfie} alt={`${LANDING.name} — portrait`} />
-			</figure>
-		) : null}
+		<div class="home-intro-text">
+			<h1>{LANDING.name}</h1>
+			{LANDING.availability ? <p class="availability">{LANDING.availability}</p> : null}
+			{LANDING.bio.map((para) => <p set:html={para} />)}
+			<nav class="jump-nav" aria-label="On this page">
+				<a href="#featured">Featured</a>
+				<a href="#navy">Navy Leadership</a>
+				<a href="#skills">Skills Matrix</a>
+				<a href="#work">Professional Work</a>
+				<a href="/projects">All Projects ({projects.length})</a>
+			</nav>
+		</div>
+	</section>
 
-		<UnderConstruction />
+	<section class="home-section" id="featured">
+		<h2>Featured Visual Projects</h2>
+		<div class="project-grid">
+			{featured.map((p) => {
+				const asset = p.assets.find((a) => a.type === 'image' || a.thumb);
+				const coverSrc = p.cover || (asset ? (asset.type === 'image' ? asset.src : asset.thumb) : null);
+				const dom = domainMap[p.domain];
+				return (
+					<a href={`/projects/${p.slug}`} class="project-card">
+						{coverSrc ? (
+							<div class="card-media"><img src={coverSrc} alt="" loading="lazy" /></div>
+						) : (
+							<div class="card-media card-media--text" style={`color: ${dom?.color ?? '#2337ff'}`}>
+								<span>{dom?.label ?? p.domain}</span>
+							</div>
+						)}
+						<div class="card-body">
+							<div class="card-meta"><span>{p.date.slice(0, 4)}</span><span>·</span><span>{p.category}</span></div>
+							<h3>{p.name}</h3>
+						</div>
+					</a>
+				);
+			})}
+		</div>
+	</section>
+
+	<section class="home-section" id="navy">
+		<h2>Leadership &amp; Navy Impact</h2>
+		<p>Four years as an active-duty E-5 MH-53E Sea Dragon airframe mechanic (U.S. Navy, HM-12, Norfolk, VA).</p>
+		<div class="metrics-grid">
+			<div class="metric-card"><div class="metric-val">4+ yrs</div><div class="metric-lbl">MH-53E active-duty maintenance</div></div>
+			<div class="metric-card"><div class="metric-val">56</div><div class="metric-lbl">Personnel trained &amp; tracked</div></div>
+			<div class="metric-card"><div class="metric-val">91% &rarr; 97%</div><div class="metric-lbl">Compliance raised in 10 months</div></div>
+			<div class="metric-card"><div class="metric-val">FE Passed</div><div class="metric-lbl">NCEES ECE exam (Jun 2026)</div></div>
+		</div>
+	</section>
+
+	<section class="home-section" id="skills">
+		<h2>Skills &rarr; Projects</h2>
+		<div class="skills-matrix">
+			{skillBuckets.map((b) => (
+				<div class="skill-bucket" style={`border-top: 3px solid ${b.color}`}>
+					<h3>{b.title}</h3>
+					<div class="skill-links">
+						{b.items.map((item) => (
+							<a class="skill-chip" href={`/projects?q=${encodeURIComponent(item)}`}>{item}</a>
+						))}
+					</div>
+				</div>
+			))}
+		</div>
+	</section>
+
+	<section class="home-section" id="work">
+		<h2>{LANDING.workHeading}</h2>
+		<p>{LANDING.workBlurb.replace('{count}', String(professionalEntries.length))}</p>
+		<ProfessionalWork />
+	</section>
+
+	<section class="home-section home-more">
+		<h2>{LANDING.moreHeading}</h2>
+		<p set:html={LANDING.moreBlurb.replace('{count}', String(otherProjectCount))} />
+		<a class="more-link" href="/projects">Browse all {projects.length} projects &rarr;</a>
 	</section>
 
 	<section class="home-section home-contact">
+		<h2>{LANDING.contactHeading}</h2>
+		<p set:html={LANDING.contactBlurb} />
 		<p class="contact-links">
 			<a href={`mailto:${EMAIL}`}>{EMAIL}</a>
 			<a href={LINKEDIN_URL} rel="me">LinkedIn</a>
