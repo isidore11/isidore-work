@@ -263,6 +263,7 @@
 				"caption": "Project schedule (Gantt)"
 			}
 		],
+		"body": "<h2>Problem</h2>\n<p>DockDogs dog-diving competitions rely on manual judging to estimate jump distance from the pool edge, introducing subjectivity and slow turnaround between jumps.</p>\n<h2>Specific Role</h2>\n<p>Contributing to the ECE 4440/4991 Fall 2026 capstone team designing a camera-based automated scoring system to detect entry and exit events at the pool edge and compute jump distance and flight time.</p>\n<h2>Trade-offs</h2>\n<p>Balancing camera placement, lighting variability, and real-time splash detection against embedded compute constraints and outdoor event portability.</p>\n<h2>Proof of Work</h2>\n<p>Initial system architecture sketch and formal Project Proposal PDF documenting requirements, sensor placement, and evaluation criteria.</p>\n<h2>Outcomes</h2>\n<p>Established the technical baseline and proposal for automated jump-distance and timing measurement to replace manual line judging.</p>",
 		"course": "ECE 4440/4991",
 		"term": "2026 Fall",
 		"org": "Capstone committee / faculty",
@@ -319,6 +320,7 @@
 			}
 		],
 		"cover": "/projects/american-energy-society-energy-startups-dashboard/cover.svg",
+		"body": "<h2>Problem</h2>\n<p>Energy-sector analysts needed an interactive way to explore startups across funding stage, sector, and geography without manually slicing spreadsheets.</p>\n<h2>Specific Role</h2>\n<p>Built the interactive visualization layer using D3.js and Plotly, and prepared a standalone public demo backed by synthetic data so the interface could be showcased without exposing proprietary employer records.</p>\n<h2>Trade-offs</h2>\n<p>Replaced live internal datasets with synthetic records to preserve confidentiality while retaining realistic filtering, hover details, and comparative layouts.</p>\n<h2>Proof of Work</h2>\n<p>Interactive D3/Plotly dashboard profiling energy startups by funding, stage, and sector, paired with the published preview artwork on this page.</p>\n<h2>Outcomes</h2>\n<p>Delivered a reusable, browser-based exploration tool demonstrating data-pipeline and interactive visualization skills for energy-tech research.</p>",
 		"org": "Internship employer (AES)",
 		"kind": "Work"
 	},
@@ -452,6 +454,7 @@
 				"caption": "LaRocco Undergrad Research Report 2026 Spring FIRST SUBMISSION"
 			}
 		],
+		"body": "<h2>Problem</h2>\n<p>Scrapped hard disk drives contain valuable rare-earth elements (REEs) that are difficult to characterize and recover efficiently at scale.</p>\n<h2>Specific Role</h2>\n<p>Conducted undergraduate research in the Gupta Lab (ECE 4907) investigating REE characterization and recovery pathways using laser-induced breakdown spectroscopy (LIBS), energy-dispersive X-ray spectroscopy (EDS), and laser ablation.</p>\n<h2>Trade-offs</h2>\n<p>Weighing rapid, minimal-prep elemental screening (LIBS) against higher spatial/elemental resolution (EDS) and material ablation control.</p>\n<h2>Proof of Work</h2>\n<p>Research report and experimental documentation detailing sample preparation, spectroscopic methods, and comparative findings.</p>\n<h2>Outcomes</h2>\n<p>Documented a repeatable lab workflow for identifying rare-earth elements in end-of-life hard-drive magnets to support downstream recovery studies.</p>",
 		"course": "ECE 4907",
 		"term": "2026 Spring",
 		"org": "Research advisor / lab",
@@ -561,6 +564,7 @@
 				"caption": "Quanta Technology Report Advanced Transmission Technologies Planning Guide"
 			}
 		],
+		"body": "<h2>Problem</h2>\n<p>Modern power grids face rising demand, renewable integration challenges, and aging transmission infrastructure that strain system reliability.</p>\n<h2>Specific Role</h2>\n<p>Collaborated on the ECE 3250 group research project examining advanced transmission technologies and their role in strengthening bulk grid reliability.</p>\n<h2>Trade-offs</h2>\n<p>Evaluating capital cost, siting/permitting constraints, and operational complexity against thermal capacity gains and fault resilience.</p>\n<h2>Proof of Work</h2>\n<p>Structured group research report and supporting technical materials evaluating candidate transmission upgrades and reliability metrics.</p>\n<h2>Outcomes</h2>\n<p>Synthesized actionable comparisons of advanced transmission options for grid planners balancing reliability, cost, and deployment speed.</p>",
 		"course": "ECE 3250",
 		"term": "2026 Spring",
 		"org": "Course instructor (group)",
