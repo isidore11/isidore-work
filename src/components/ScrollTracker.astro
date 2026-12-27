@@ -16,7 +16,7 @@
 		const items = sections
 			.map((sec) => {
 				const h = sec.querySelector('h2, h1');
-				const label = h?.textContent?.trim();
+				const label = sec.dataset.sectionLabel?.trim() || h?.textContent?.trim();
 				return label ? { id: sec.id, label, el: sec } : null;
 			})
 			.filter((x): x is { id: string; label: string; el: HTMLElement } => Boolean(x));
@@ -44,27 +44,29 @@
 					a.classList.toggle('active', a.dataset.target === id);
 				}
 			};
-			setActive(items[0].id);
 
-			const io = new IntersectionObserver(
-				(entries) => {
-					const visible = entries
-						.filter((e) => e.isIntersecting)
-						.sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-					if (visible[0]) setActive(visible[0].target.id);
-				},
-				{ rootMargin: '-15% 0px -65% 0px', threshold: 0 },
-			);
-			for (const item of items) io.observe(item.el);
-			window.addEventListener(
-				'scroll',
-				() => {
-					if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-						setActive(items[items.length - 1].id);
+			const update = () => {
+				const atBottom =
+					window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+				if (atBottom) {
+					setActive(items[items.length - 1].id);
+					return;
+				}
+				const marker = window.innerHeight * 0.3;
+				let current = items[0].id;
+				for (const item of items) {
+					if (item.el.getBoundingClientRect().top <= marker) {
+						current = item.id;
+					} else {
+						break;
 					}
-				},
-				{ passive: true },
-			);
+				}
+				setActive(current);
+			};
+
+			update();
+			window.addEventListener('scroll', update, { passive: true });
+			window.addEventListener('resize', update, { passive: true });
 		}
 	}
 </script>
