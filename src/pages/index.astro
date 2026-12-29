@@ -20,7 +20,6 @@ const featured = flagshipSlugs
 <Layout title={pageTitle} description={SITE_DESCRIPTION}>
 	<section class="home-intro" id="about" data-section-label="Biography">
 		<div class="home-intro-text">
-			<h1 class="home-headline">Electrical Engineering &amp; Energy Systems</h1>
 			{LANDING.bio.map((para) => <p set:html={para} />)}
 			{LANDING.availability ? <p class="availability">{LANDING.availability}</p> : null}
 		</div>
