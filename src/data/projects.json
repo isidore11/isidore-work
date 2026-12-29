@@ -74,13 +74,20 @@
 		"effort": "Medium-High",
 		"timeHours": "",
 		"summary": "Hackathon evaluation studying model behavior and safety reporting dynamics, pairing structured n=30 JSONL/CSV experiment runs with the presentation deck.",
-		"hasVisuals": false,
+		"hasVisuals": true,
 		"tags": [
 			"ai-safety",
 			"evals",
 			"hackathon"
 		],
-		"assets": [],
+		"assets": [
+			{
+				"type": "pdf",
+				"src": "/projects/ai-safety-hackathon-2026/AI_Safety_Hackathon_Incident_Deck.pdf",
+				"caption": "Incident analysis & eval deck"
+			}
+		],
+		"cover": "/projects/ai-safety-hackathon-2026/cover_ai-safety-hackathon-2026_p1.png",
 		"term": "2026 Fall",
 		"org": "Independent",
 		"kind": "Personal",
@@ -119,6 +126,7 @@
 				"caption": "Topic-selection workshop deck"
 			}
 		],
+		"cover": "/projects/sts-4500-capstone-thesis/cover_sts-4500-capstone-thesis_p1.png",
 		"course": "STS 4500",
 		"term": "2026 Fall",
 		"org": "UVA",
@@ -157,6 +165,7 @@
 				"caption": "Week 3 dataset analysis report"
 			}
 		],
+		"cover": "/projects/ce-4610-hw3-smart-communities-dataset/cover_ce-4610-hw3-smart-communities-dataset_p1.png",
 		"course": "CE 4610",
 		"term": "2026 Fall",
 		"org": "UVA",
@@ -193,8 +202,14 @@
 				"type": "pdf",
 				"src": "/projects/ece-4501-hw-co-design-for-ml/Fall2026-ECE4501_6501-HW1.pdf",
 				"caption": "HW1"
+			},
+			{
+				"type": "pdf",
+				"src": "/projects/ece-4501-hw-co-design-for-ml/ECE4501_Paper_Presentation_LaRocco_zdn5uf.pdf",
+				"caption": "Paper presentation slides"
 			}
 		],
+		"cover": "/projects/ece-4501-hw-co-design-for-ml/cover_ece-4501-hw-co-design-for-ml_p1.png",
 		"course": "ECE 4501/6501",
 		"term": "2026 Fall",
 		"org": "UVA",
@@ -220,7 +235,7 @@
 		"effort": "High",
 		"timeHours": "",
 		"summary": "CE 4610 final project combining pulsed coherent radar hardware (XM125), embedded signal processing, and field evaluation into a privacy-first micro-mobility traffic counter.",
-		"hasVisuals": false,
+		"hasVisuals": true,
 		"tags": [
 			"smart-cities",
 			"radar",
@@ -228,7 +243,19 @@
 			"micro-mobility",
 			"privacy"
 		],
-		"assets": [],
+		"assets": [
+			{
+				"type": "pdf",
+				"src": "/projects/ce-4610-smart-communities-final-project/TallyHoo_Pitch_Deck.pdf",
+				"caption": "TallyHoo pitch deck"
+			},
+			{
+				"type": "pdf",
+				"src": "/projects/ce-4610-smart-communities-final-project/CE4610_Final_Project_Final_Presentation_LaRocco.pdf",
+				"caption": "Final project presentation"
+			}
+		],
+		"cover": "/projects/ce-4610-smart-communities-final-project/cover_ce-4610-smart-communities-final-project_p1.png",
 		"course": "CE 4610",
 		"term": "2026 Fall",
 		"org": "UVA",
@@ -365,6 +392,7 @@
 				"caption": "Project schedule (Gantt)"
 			}
 		],
+		"cover": "/projects/ece-4440-4991-capstone-dog-diving-scoring-system/cover_dog_diving_pipeline.svg",
 		"body": "<h2>Problem</h2>\n<p>DockDogs dog-diving competitions rely on manual judging to estimate jump distance from the pool edge, introducing subjectivity and slow turnaround between jumps.</p>\n<h2>Specific Role</h2>\n<p>Contributing to the ECE 4440/4991 Fall 2026 capstone team designing a camera-based automated scoring system to detect entry and exit events at the pool edge and compute jump distance and flight time.</p>\n<h2>Trade-offs</h2>\n<p>Balancing camera placement, lighting variability, and real-time splash detection against embedded compute constraints and outdoor event portability.</p>\n<h2>Proof of Work</h2>\n<p>Initial system architecture sketch and formal Project Proposal PDF documenting requirements, sensor placement, and evaluation criteria.</p>\n<h2>Outcomes</h2>\n<p>Established the technical baseline and proposal for automated jump-distance and timing measurement to replace manual line judging.</p>",
 		"course": "ECE 4440/4991",
 		"term": "2026 Fall",
@@ -419,6 +447,11 @@
 				"type": "embed",
 				"src": "/projects/american-energy-society-energy-startups-dashboard/dashboard.html",
 				"caption": "Live demo (synthetic data)"
+			},
+			{
+				"type": "embed",
+				"src": "/projects/american-energy-society-energy-startups-dashboard/aes_dummy_dashboard.html",
+				"caption": "Synthetic placeholder dashboard (sectors hidden)"
 			}
 		],
 		"cover": "/projects/american-energy-society-energy-startups-dashboard/cover.svg",
@@ -567,6 +600,7 @@
 				"caption": "LaRocco Undergrad Research Report 2026 Spring FIRST SUBMISSION"
 			}
 		],
+		"cover": "/projects/ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res/cover_gupta_ree_recovery.svg",
 		"body": "<h2>Problem</h2>\n<p>Scrapped hard disk drives contain valuable rare-earth elements (REEs) that are difficult to characterize and recover efficiently at scale.</p>\n<h2>Specific Role</h2>\n<p>Conducted undergraduate research in the Gupta Lab (ECE 4907) investigating REE characterization and recovery pathways using laser-induced breakdown spectroscopy (LIBS), energy-dispersive X-ray spectroscopy (EDS), and laser ablation.</p>\n<h2>Trade-offs</h2>\n<p>Weighing rapid, minimal-prep elemental screening (LIBS) against higher spatial/elemental resolution (EDS) and material ablation control.</p>\n<h2>Proof of Work</h2>\n<p>Research report and experimental documentation detailing sample preparation, spectroscopic methods, and comparative findings.</p>\n<h2>Outcomes</h2>\n<p>Documented a repeatable lab workflow for identifying rare-earth elements in end-of-life hard-drive magnets to support downstream recovery studies.</p>",
 		"course": "ECE 4907",
 		"term": "2026 Spring",
@@ -596,6 +630,7 @@
 				"caption": "Draft 1"
 			}
 		],
+		"cover": "/projects/sts-3020-course-paper-final-research-paper/cover_sts-3020-course-paper-final-research-paper_p1.png",
 		"course": "STS 3020",
 		"term": "2026 Spring",
 		"org": "Course instructor / JSPG",
@@ -655,6 +690,7 @@
 				"caption": "Quanta Technology Report Advanced Transmission Technologies Planning Guide"
 			}
 		],
+		"cover": "/projects/ece-3250-research-project-advanced-transmission-grid-reliabi/cover_ece-3250-research-project-advanced-transmission-_p1.png",
 		"body": "<h2>Problem</h2>\n<p>Modern power grids face rising demand, renewable integration challenges, and aging transmission infrastructure that strain system reliability.</p>\n<h2>Specific Role</h2>\n<p>Collaborated on the ECE 3250 group research project examining advanced transmission technologies and their role in strengthening bulk grid reliability.</p>\n<h2>Trade-offs</h2>\n<p>Evaluating capital cost, siting/permitting constraints, and operational complexity against thermal capacity gains and fault resilience.</p>\n<h2>Proof of Work</h2>\n<p>Structured group research report and supporting technical materials evaluating candidate transmission upgrades and reliability metrics.</p>\n<h2>Outcomes</h2>\n<p>Synthesized actionable comparisons of advanced transmission options for grid planners balancing reliability, cost, and deployment speed.</p>",
 		"course": "ECE 3250",
 		"term": "2026 Spring",
@@ -684,6 +720,7 @@
 				"caption": "Deliverable 2 Transportation IMPACT"
 			}
 		],
+		"cover": "/projects/sts-3020-issue-advocacy-deliverable-2-transportation-impact/cover_sts-3020-issue-advocacy-deliverable-2-transporta_p1.png",
 		"course": "STS 3020",
 		"term": "2026 Spring",
 		"org": "Course instructor / group",
@@ -712,6 +749,7 @@
 				"caption": "laminations singlephase"
 			}
 		],
+		"cover": "/projects/ece-3250-transformer-design-project/cover_ece-3250-transformer-design-project_p1.png",
 		"course": "ECE 3250",
 		"term": "2026 Spring",
 		"org": "Course instructor",
@@ -818,6 +856,7 @@
 				"caption": "Lab 10 — synchronous-machine testing and characteristic curves (report)"
 			}
 		],
+		"cover": "/projects/ece-3251-electric-machines-labs-1-10/120v_current.png",
 		"course": "ECE 3251",
 		"term": "2026 Spring",
 		"org": "Course instructor",
@@ -904,6 +943,7 @@
 				"caption": "AudioAnalyzer Schematic zdn5uf"
 			}
 		],
+		"cover": "/projects/ece-2600-electronics-audio-analyzer-final-project/peak_detector_graph.png",
 		"course": "ECE 2600",
 		"term": "2025 Fall",
 		"org": "Course instructor",
@@ -947,6 +987,7 @@
 				"caption": "schematic"
 			}
 		],
+		"cover": "/projects/ece-2700-signals-and-systems-dc-ac-converter-final-project/ECE2700_Final_Project.png",
 		"course": "ECE 2700",
 		"term": "2025 Fall",
 		"org": "Course instructor",
@@ -995,6 +1036,7 @@
 				"caption": "BOOSTXL EDUMKII Schematic"
 			}
 		],
+		"cover": "/projects/ece-3430-embedded-systems-final-project/Data_Flow_Diagram-Display_LCD.png",
 		"course": "ECE 3430",
 		"term": "2025 Fall",
 		"org": "Course instructor",
@@ -1043,6 +1085,7 @@
 				"caption": "2. Bode Plot"
 			}
 		],
+		"cover": "/projects/ece-2600-electronics-studios-1-8/Studio3_Diode_1N4001_waveform.png",
 		"course": "ECE 2600",
 		"term": "2025 Fall",
 		"org": "Course instructor",
@@ -1071,6 +1114,7 @@
 				"caption": "Design Team"
 			}
 		],
+		"cover": "/projects/dominion-energy-summer-internship/cover_dominion-energy-summer-internship_p1.png",
 		"org": "Internship employer",
 		"kind": "Work"
 	},
@@ -1147,6 +1191,7 @@
 				"caption": "Basic Oscilloscope Fundamentals"
 			}
 		],
+		"cover": "/projects/ece-3209-electromagnetic-fields-labs-1-6/experimental_simulation.png",
 		"course": "ECE 3209",
 		"term": "2025 Fall",
 		"org": "Course instructor",
@@ -1312,6 +1357,7 @@
 				"caption": "Practical Waveforms 25S"
 			}
 		],
+		"cover": "/projects/ece-2300-applied-circuits-boost-converter-pcb-project/BoostConverterWaveForm.png",
 		"course": "ECE 2300",
 		"term": "2025 Spring",
 		"org": "Course instructor",
@@ -1490,6 +1536,7 @@
 				"caption": "Homework 9"
 			}
 		],
+		"cover": "/projects/ece-3103-solid-state-devices-problem-sets/iv-curve.png",
 		"course": "ECE 3103",
 		"term": "term not recorded in folder name",
 		"org": "UVA",
@@ -1523,6 +1570,7 @@
 				"caption": "Project Summary"
 			}
 		],
+		"cover": "/projects/ece-2410-intro-to-ml-final-project/cover_ece-2410-intro-to-ml-final-project_p1.png",
 		"course": "ECE 2410",
 		"term": "2024 Fall",
 		"org": "Course instructor (group)",
@@ -1556,6 +1604,7 @@
 				"caption": "Boeing whistleblower case essay"
 			}
 		],
+		"cover": "/projects/sts-2600-engineering-ethics-essays/cover_sts-2600-engineering-ethics-essays_p1.png",
 		"course": "STS 2600",
 		"term": "2024 Fall",
 		"org": "UVA",
@@ -1591,6 +1640,7 @@
 				"caption": "Project 2 Stage 2"
 			}
 		],
+		"cover": "/projects/apma-3100-probability-project-2/cover_apma-3100-probability-project-2_p1.png",
 		"course": "APMA 3100",
 		"term": "2024 Fall",
 		"org": "Course instructor",
@@ -1822,6 +1872,7 @@
 				"caption": "Servo lesson"
 			}
 		],
+		"cover": "/projects/arduino-weather-house/circuit-DHT11.png",
 		"org": "Personal",
 		"kind": "Personal",
 		"deliverables": [
@@ -1927,6 +1978,7 @@
 				"caption": "Talking trash lesson plan"
 			}
 		],
+		"cover": "/projects/gel-3100-environmental-inquiry-ocean-garbage/beach-clean-up-lesson.png",
 		"course": "GEL 3100",
 		"term": "2018 Fall",
 		"org": "Wayne State University",
@@ -1964,6 +2016,7 @@
 				"caption": "Federal Budget Challenge write-up"
 			}
 		],
+		"cover": "/projects/ps-1030-american-government-federal-budget/cover_ps-1030-american-government-federal-budget_p1.png",
 		"course": "PS 1030",
 		"term": "2018 Fall",
 		"org": "Wayne State University",

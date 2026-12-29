@@ -1,0 +1,95 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Energy Startups Dashboard (Demo)</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+  :root{--o:#2563eb;--s:#10b981;--d:#f59e0b;--g:#6b7280}
+  body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#fafafa;color:#111}
+  header{padding:12px 20px;background:#111;color:#fff;display:flex;justify-content:space-between;align-items:center}
+  header h1{margin:0;font-size:17px}
+  .controls{display:flex;flex-wrap:wrap;gap:12px;padding:12px 20px;align-items:flex-end;background:#fff;border-bottom:1px solid #e5e5e5}
+  .controls label{display:flex;flex-direction:column;font-size:12px;color:#444;gap:4px;min-width:0}
+  select,input{padding:6px 8px;font-size:13px;border:1px solid #ccc;border-radius:6px;font-family:inherit}
+  #plot{padding:12px 20px;min-height:520px}
+  .note{padding:8px 20px;font-size:12px;color:#666}
+  .badge{font-size:12px;font-weight:600;background:#2563eb;color:#fff;padding:5px 12px;border-radius:14px}
+  .demo-pill{font-size:11px;font-weight:600;background:#f59e0b;color:#111;padding:4px 10px;border-radius:12px}
+</style></head>
+<body>
+<header>
+  <h1>Founder Movement: University &rarr; Startup</h1>
+  <div style="display:flex;gap:10px;align-items:center">
+    <span class="demo-pill">DEMO &middot; SYNTHETIC DATA</span>
+    <span id="rowcount" class="badge">1,240 moves (sample)</span>
+  </div>
+</header>
+
+<div class="controls">
+  <label>Zoom level
+    <select id="level">
+      <option value="state">State / Region</option>
+      <option value="org">Organization</option>
+      <option value="city">City</option>
+    </select>
+  </label>
+  <label>View
+    <select id="view">
+      <option value="sankey">Sankey diagram</option>
+      <option value="bars">Bar graph</option>
+      <option value="map">Flow map (US)</option>
+    </select>
+  </label>
+  <label>Year from <input type="number" id="ymin" style="width:80px" value="2018"></label>
+  <label>Year to <input type="number" id="ymax" style="width:80px" value="2026"></label>
+  <label>Min flow <input type="number" id="minflow" style="width:70px" min="1" value="10"></label>
+</div>
+
+<div id="plot"></div>
+<div class="note">Interactive UI demonstration populated entirely with synthetic placeholder data. No live dataset or sector breakdown is included.</div>
+
+<script>
+// 100% synthetic placeholder data (zero real Google Sheet data, zero sectors)
+const flows = [
+  {src:'Region A', dst:'Hub East', count:210, slat:42.36, slon:-71.06, dlat:40.71, dlon:-74.01},
+  {src:'Region A', dst:'Hub West', count:165, slat:42.36, slon:-71.06, dlat:37.77, dlon:-122.42},
+  {src:'Region B', dst:'Hub Central', count:140, slat:38.03, slon:-78.48, dlat:30.27, dlon:-97.74},
+  {src:'Region B', dst:'Hub East', count:125, slat:38.03, slon:-78.48, dlat:40.71, dlon:-74.01},
+  {src:'Region C', dst:'Hub West', count:260, slat:37.43, slon:-122.17, dlat:37.77, dlon:-122.42},
+  {src:'Region C', dst:'Hub North', count:95, slat:37.43, slon:-122.17, dlat:47.61, dlon:-122.33},
+  {src:'Region D', dst:'Hub Central', count:130, slat:42.28, slon:-83.74, dlat:30.27, dlon:-97.74},
+  {src:'Region D', dst:'Hub East', count:115, slat:42.28, slon:-83.74, dlat:40.71, dlon:-74.01}
+];
+
+function render(){
+  const view = document.getElementById('view').value;
+  if(view === 'sankey'){
+    const labels = [...new Set(flows.flatMap(f => [f.src, f.dst]))];
+    const idx = Object.fromEntries(labels.map((l,i) => [l,i]));
+    Plotly.newPlot('plot', [{
+      type:'sankey',
+      orientation:'h',
+      node:{pad:18, thickness:20, line:{color:'#333',width:0.5}, label:labels,
+            color:labels.map(l => l.startsWith('Region') ? '#2563eb' : '#10b981')},
+      link:{source:flows.map(f=>idx[f.src]), target:flows.map(f=>idx[f.dst]), value:flows.map(f=>f.count)}
+    }], {margin:{t:20,l:20,r:20,b:20}, height:500, paper_bgcolor:'#fafafa'});
+  } else if(view === 'bars'){
+    const totals = {};
+    flows.forEach(f => { totals[f.dst] = (totals[f.dst]||0) + f.count; });
+    Plotly.newPlot('plot', [{
+      type:'bar', x:Object.keys(totals), y:Object.values(totals),
+      marker:{color:'#2563eb'}
+    }], {title:'Sample Founder Destinations (Synthetic)', margin:{t:48,l:50,r:20,b:50}, height:500, paper_bgcolor:'#fafafa', plot_bgcolor:'#fafafa'});
+  } else {
+    const traces = flows.map(f => ({
+      type:'scattergeo', mode:'lines', lon:[f.slon, f.dlon], lat:[f.slat, f.dlat],
+      line:{width:Math.max(1.5, f.count/45), color:'#2563eb'}, opacity:0.65, showlegend:false
+    }));
+    Plotly.newPlot('plot', traces, {
+      geo:{scope:'usa', projection:{type:'albers usa'}, bgcolor:'#fafafa', landcolor:'#f1f5f9', subunitcolor:'#cbd5e1'},
+      margin:{t:20,l:10,r:10,b:10}, height:500, paper_bgcolor:'#fafafa'
+    });
+  }
+}
+document.getElementById('view').addEventListener('change', render);
+render();
+</script>
+</body></html>
