@@ -126,7 +126,6 @@
 				"caption": "Topic-selection workshop deck"
 			}
 		],
-		"cover": "/projects/sts-4500-capstone-thesis/cover_sts-4500-capstone-thesis_p1.png",
 		"course": "STS 4500",
 		"term": "2026 Fall",
 		"org": "UVA",
@@ -690,7 +689,6 @@
 				"caption": "Quanta Technology Report Advanced Transmission Technologies Planning Guide"
 			}
 		],
-		"cover": "/projects/ece-3250-research-project-advanced-transmission-grid-reliabi/cover_ece-3250-research-project-advanced-transmission-_p1.png",
 		"body": "<h2>Problem</h2>\n<p>Modern power grids face rising demand, renewable integration challenges, and aging transmission infrastructure that strain system reliability.</p>\n<h2>Specific Role</h2>\n<p>Collaborated on the ECE 3250 group research project examining advanced transmission technologies and their role in strengthening bulk grid reliability.</p>\n<h2>Trade-offs</h2>\n<p>Evaluating capital cost, siting/permitting constraints, and operational complexity against thermal capacity gains and fault resilience.</p>\n<h2>Proof of Work</h2>\n<p>Structured group research report and supporting technical materials evaluating candidate transmission upgrades and reliability metrics.</p>\n<h2>Outcomes</h2>\n<p>Synthesized actionable comparisons of advanced transmission options for grid planners balancing reliability, cost, and deployment speed.</p>",
 		"course": "ECE 3250",
 		"term": "2026 Spring",
@@ -749,7 +747,6 @@
 				"caption": "laminations singlephase"
 			}
 		],
-		"cover": "/projects/ece-3250-transformer-design-project/cover_ece-3250-transformer-design-project_p1.png",
 		"course": "ECE 3250",
 		"term": "2026 Spring",
 		"org": "Course instructor",
@@ -1114,7 +1111,6 @@
 				"caption": "Design Team"
 			}
 		],
-		"cover": "/projects/dominion-energy-summer-internship/cover_dominion-energy-summer-internship_p1.png",
 		"org": "Internship employer",
 		"kind": "Work"
 	},
@@ -1981,7 +1977,6 @@
 				"caption": "Talking trash lesson plan"
 			}
 		],
-		"cover": "/projects/gel-3100-environmental-inquiry-ocean-garbage/beach-clean-up-lesson.png",
 		"course": "GEL 3100",
 		"term": "2018 Fall",
 		"org": "Wayne State University",
