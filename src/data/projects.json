@@ -1406,6 +1406,7 @@
 				"caption": "HW8 Solar cell lab final"
 			}
 		],
+		"cover": "/projects/ece-4103-hw8-solar-cell-lab/cover_ece4103_solar_cell_plots.png",
 		"course": "ECE 4103",
 		"term": "2025 Spring",
 		"org": "Course instructor",
@@ -1726,6 +1727,7 @@
 				"caption": "LA10 Waveform"
 			}
 		],
+		"cover": "/projects/ece-2330-digital-logic-design-learning-activities/LA9_Part_2_Function_Flow_Chart.png",
 		"course": "ECE 2330",
 		"term": "2024 Fall",
 		"org": "Course instructor",
@@ -1768,6 +1770,7 @@
 				"caption": "Vending-machine C program"
 			}
 		],
+		"cover": "/projects/egr-125-intro-engineering-final-exam/Module3-ICA_UTS.png",
 		"course": "EGR 125",
 		"term": "2024 Spring",
 		"org": "Germanna Community College",
