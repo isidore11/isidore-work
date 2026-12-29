@@ -1,0 +1,1308 @@
+{
+  "generated_at": "2026-12-29T22:20:07.857Z",
+  "media_base_url": "https://isidore.work",
+  "project_count": 57,
+  "projects": [
+    {
+      "slug": "arduino-elegoo-mega-33-lesson-kit",
+      "name": "Arduino ELEGOO Mega 2560 - 33-lesson kit build-through",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "arduino-weather-house",
+      "name": "Arduino Weather House (MEGA, LCD, Stepper)",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:105",
+      "candidates": [
+        {
+          "id": "media:105",
+          "media_id": 105,
+          "filename": "circuit-DHT11.png",
+          "orig_name": "circuit-DHT11.png",
+          "src": "/media/circuit-DHT11.png",
+          "mime": "image/png",
+          "bytes": 82588,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "ece-2300-applied-circuits-boost-converter-pcb-project",
+      "name": "Boost Converter PCB Design (KiCad & Multisim)",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:71",
+      "candidates": [
+        {
+          "id": "media:71",
+          "media_id": 71,
+          "filename": "BoostConverterWaveForm.png",
+          "orig_name": "BoostConverterWaveForm.png",
+          "src": "/media/BoostConverterWaveForm.png",
+          "mime": "image/png",
+          "bytes": 77311,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:72",
+          "media_id": 72,
+          "filename": "Copy_of_Screenshot_2025-03-26_210549.png",
+          "orig_name": "Copy_of_Screenshot_2025-03-26_210549.png",
+          "src": "/media/Copy_of_Screenshot_2025-03-26_210549.png",
+          "mime": "image/png",
+          "bytes": 164121,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Copy of Screenshot 2025 03 26 210549"
+        },
+        {
+          "id": "media:73",
+          "media_id": 73,
+          "filename": "Screenshot_2025-03-26_210549.png",
+          "orig_name": "Screenshot_2025-03-26_210549.png",
+          "src": "/media/Screenshot_2025-03-26_210549.png",
+          "mime": "image/png",
+          "bytes": 164121,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Screenshot 2025 03 26 210549"
+        }
+      ]
+    },
+    {
+      "slug": "ece-2330-digital-logic-design-learning-activities",
+      "name": "Digital Logic Design Labs (FPGA/VHDL)",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:98",
+      "candidates": [
+        {
+          "id": "media:98",
+          "media_id": 98,
+          "filename": "LA9_Part_2_Function_Flow_Chart.png",
+          "orig_name": "LA9_Part_2_Function_Flow_Chart.png",
+          "src": "/media/LA9_Part_2_Function_Flow_Chart.png",
+          "mime": "image/png",
+          "bytes": 49222,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:97",
+          "media_id": 97,
+          "filename": "LA3_logic_table.png",
+          "orig_name": "LA3_logic_table.png",
+          "src": "/media/LA3_logic_table.png",
+          "mime": "image/png",
+          "bytes": 99457,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "LA3 logic table"
+        }
+      ]
+    },
+    {
+      "slug": "ece-2600-electronics-audio-analyzer-final-project",
+      "name": "Audio Analyzer Circuit & Enclosure",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:45",
+      "candidates": [
+        {
+          "id": "media:45",
+          "media_id": 45,
+          "filename": "peak_detector_graph.png",
+          "orig_name": "peak_detector_graph.png",
+          "src": "/media/peak_detector_graph.png",
+          "mime": "image/png",
+          "bytes": 175113,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:46",
+          "media_id": 46,
+          "filename": "PWM_waveforms.png",
+          "orig_name": "PWM_waveforms.png",
+          "src": "/media/PWM_waveforms.png",
+          "mime": "image/png",
+          "bytes": 319271,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "PWM waveforms"
+        },
+        {
+          "id": "media:47",
+          "media_id": 47,
+          "filename": "summing_amp_graph.png",
+          "orig_name": "summing_amp_graph.png",
+          "src": "/media/summing_amp_graph.png",
+          "mime": "image/png",
+          "bytes": 194562,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "summing amp graph"
+        },
+        {
+          "id": "media:48",
+          "media_id": 48,
+          "filename": "summing_amp_waveforms.png",
+          "orig_name": "summing_amp_waveforms.png",
+          "src": "/media/summing_amp_waveforms.png",
+          "mime": "image/png",
+          "bytes": 228857,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "summing amp waveforms"
+        }
+      ]
+    },
+    {
+      "slug": "ece-2600-electronics-studios-1-8",
+      "name": "Analog Electronics Studio Labs (Op-Amps, Filters & MOSFETs)",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:59",
+      "candidates": [
+        {
+          "id": "media:59",
+          "media_id": 59,
+          "filename": "Studio3_Diode_1N4001_waveform.png",
+          "orig_name": "Studio3_Diode_1N4001_waveform.png",
+          "src": "/media/Studio3_Diode_1N4001_waveform.png",
+          "mime": "image/png",
+          "bytes": 187600,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:60",
+          "media_id": 60,
+          "filename": "Studio3_Red_LED_waveform.png",
+          "orig_name": "Studio3_Red_LED_waveform.png",
+          "src": "/media/Studio3_Red_LED_waveform.png",
+          "mime": "image/png",
+          "bytes": 194018,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Studio3 Red LED waveform"
+        },
+        {
+          "id": "media:61",
+          "media_id": 61,
+          "filename": "studio4_differentiator_bode_plot.png",
+          "orig_name": "studio4_differentiator_bode_plot.png",
+          "src": "/media/studio4_differentiator_bode_plot.png",
+          "mime": "image/png",
+          "bytes": 277460,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "studio4 differentiator bode plot"
+        },
+        {
+          "id": "media:62",
+          "media_id": 62,
+          "filename": "studio6_graph_I_D_over_V_RD.png",
+          "orig_name": "studio6_graph_I_D_over_V_RD.png",
+          "src": "/media/studio6_graph_I_D_over_V_RD.png",
+          "mime": "image/png",
+          "bytes": 159727,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "studio6 graph I D over V RD"
+        }
+      ]
+    },
+    {
+      "slug": "ece-2700-signals-and-systems-dc-ac-converter-final-project",
+      "name": "DC-AC Inverter & Signal Analysis Project",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:50",
+      "candidates": [
+        {
+          "id": "media:50",
+          "media_id": 50,
+          "filename": "ECE2700_Final_Project.png",
+          "orig_name": "ECE2700_Final_Project.png",
+          "src": "/media/ECE2700_Final_Project.png",
+          "mime": "image/png",
+          "bytes": 5625,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:51",
+          "media_id": 51,
+          "filename": "flowchart.png",
+          "orig_name": "flowchart.png",
+          "src": "/media/flowchart.png",
+          "mime": "image/png",
+          "bytes": 53484,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "flowchart"
+        },
+        {
+          "id": "media:52",
+          "media_id": 52,
+          "filename": "Simulation_Results.png",
+          "orig_name": "Simulation_Results.png",
+          "src": "/media/Simulation_Results.png",
+          "mime": "image/png",
+          "bytes": 245608,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Simulation Results"
+        }
+      ]
+    },
+    {
+      "slug": "ece-3430-embedded-systems-final-project",
+      "name": "Embedded Systems Booster Pack (SPI) Project",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:54",
+      "candidates": [
+        {
+          "id": "media:54",
+          "media_id": 54,
+          "filename": "Data_Flow_Diagram-Display_LCD.png",
+          "orig_name": "Data_Flow_Diagram-Display_LCD.png",
+          "src": "/media/Data_Flow_Diagram-Display_LCD.png",
+          "mime": "image/png",
+          "bytes": 29270,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:55",
+          "media_id": 55,
+          "filename": "Data_Flow_Diagram-main.png",
+          "orig_name": "Data_Flow_Diagram-main.png",
+          "src": "/media/Data_Flow_Diagram-main.png",
+          "mime": "image/png",
+          "bytes": 10349,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Data Flow Diagram main"
+        },
+        {
+          "id": "media:56",
+          "media_id": 56,
+          "filename": "Data_Flow_Diagram-Play_Note.png",
+          "orig_name": "Data_Flow_Diagram-Play_Note.png",
+          "src": "/media/Data_Flow_Diagram-Play_Note.png",
+          "mime": "image/png",
+          "bytes": 37842,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Data Flow Diagram Play Note"
+        },
+        {
+          "id": "media:57",
+          "media_id": 57,
+          "filename": "Data_Flow_Diagram-UpdateFSM.png",
+          "orig_name": "Data_Flow_Diagram-UpdateFSM.png",
+          "src": "/media/Data_Flow_Diagram-UpdateFSM.png",
+          "mime": "image/png",
+          "bytes": 52295,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Data Flow Diagram UpdateFSM"
+        }
+      ]
+    },
+    {
+      "slug": "ece-4440-4991-capstone-dog-diving-scoring-system",
+      "name": "Dog Diving Automated Scoring Capstone",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "media:147",
+      "candidates": [
+        {
+          "id": "media:147",
+          "media_id": 147,
+          "filename": "cover_dog_diving_real_plan.png",
+          "orig_name": "cover_dog_diving_real_plan.png",
+          "src": "/media/cover_dog_diving_real_plan.png",
+          "mime": "image/png",
+          "bytes": 78812,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:4",
+          "media_id": 4,
+          "filename": "dockdogs_pixels_1920x1080.jpg",
+          "orig_name": "dockdogs_pixels_1920x1080.jpg",
+          "src": "/media/dockdogs_pixels_1920x1080.jpg",
+          "mime": "image/jpeg",
+          "bytes": 161226,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Pool-edge frame used for detection experiments"
+        },
+        {
+          "id": "media:5",
+          "media_id": 5,
+          "filename": "dogdiving_draft.jpg",
+          "orig_name": "dogdiving_draft.jpg",
+          "src": "/media/dogdiving_draft.jpg",
+          "mime": "image/jpeg",
+          "bytes": 137908,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Early concept render of the scoring view"
+        },
+        {
+          "id": "media:6",
+          "media_id": 6,
+          "filename": "primitive_prey.png",
+          "orig_name": "primitive_prey.png",
+          "src": "/media/primitive_prey.png",
+          "mime": "image/png",
+          "bytes": 44716,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Primitive-prey test frame"
+        }
+      ]
+    },
+    {
+      "slug": "fairlead-electrical-assembly-technician",
+      "name": "1st Class Electrical Assembly Technician (DoD Skillbridge)",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "fixit-dc-coach",
+      "name": "Fix-It DC repair coach (electronics and appliances)",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "navy-mh53e-airframe-maintenance",
+      "name": "MH-53E Sea Dragon flight-critical airframe maintenance",
+      "domain": "embedded-hw",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ce-4610-hw2-intelligent-cities-index",
+      "name": "Intelligent Cities Index 2026 Review",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ce-4610-smart-communities-final-project",
+      "name": "TallyHoo: Privacy-First Micro-Mobility Traffic Counting System",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "media:133",
+      "candidates": [
+        {
+          "id": "media:133",
+          "media_id": 133,
+          "filename": "cover_ce-4610-smart-communities-final-project_p1.png",
+          "orig_name": "cover_ce-4610-smart-communities-final-project_p1.png",
+          "src": "/media/cover_ce-4610-smart-communities-final-project_p1.png",
+          "mime": "image/png",
+          "bytes": 77108,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "civic-cornerstone-fellowship",
+      "name": "Civic Cornerstone Fellowship cohort member",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ps-1030-american-government-federal-budget",
+      "name": "Federal Budget Challenge & House Simulation",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "media:146",
+      "candidates": [
+        {
+          "id": "media:146",
+          "media_id": 146,
+          "filename": "cover_ps-1030-american-government-federal-budget_p1.png",
+          "orig_name": "cover_ps-1030-american-government-federal-budget_p1.png",
+          "src": "/media/cover_ps-1030-american-government-federal-budget_p1.png",
+          "mime": "image/png",
+          "bytes": 85074,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "sts-2600-engineering-ethics-essays",
+      "name": "Engineering Ethics Essays & Debate",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "media:144",
+      "candidates": [
+        {
+          "id": "media:144",
+          "media_id": 144,
+          "filename": "cover_sts-2600-engineering-ethics-essays_p1.png",
+          "orig_name": "cover_sts-2600-engineering-ethics-essays_p1.png",
+          "src": "/media/cover_sts-2600-engineering-ethics-essays_p1.png",
+          "mime": "image/png",
+          "bytes": 23227,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "sts-3020-course-paper-final-research-paper",
+      "name": "Small Modular Reactor (SMR) Nuclear Policy Research Paper",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "media:139",
+      "candidates": [
+        {
+          "id": "media:139",
+          "media_id": 139,
+          "filename": "cover_sts-3020-course-paper-final-research-paper_p1.png",
+          "orig_name": "cover_sts-3020-course-paper-final-research-paper_p1.png",
+          "src": "/media/cover_sts-3020-course-paper-final-research-paper_p1.png",
+          "mime": "image/png",
+          "bytes": 223189,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "sts-3020-issue-advocacy-deliverable-2-transportation-impact",
+      "name": "Transportation IMPACT Advocacy Briefing & Reflections",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "media:150",
+      "candidates": [
+        {
+          "id": "media:150",
+          "media_id": 150,
+          "filename": "cover_sts3020_cat_dashboard.png",
+          "orig_name": "cover_sts3020_cat_dashboard.png",
+          "src": "/media/cover_sts3020_cat_dashboard.png",
+          "mime": "image/png",
+          "bytes": 965616,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "sts-3020-policy-memo-1",
+      "name": "Science & Technology Policy Memos (Series of 4)",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "",
+      "candidates": [
+        {
+          "id": "media:43",
+          "media_id": 43,
+          "filename": "20260114_102610.jpg",
+          "orig_name": "20260114_102610.jpg",
+          "src": "/media/20260114_102610.jpg",
+          "mime": "image/jpeg",
+          "bytes": 555571,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "20260114 102610"
+        }
+      ]
+    },
+    {
+      "slug": "sts-4500-capstone-thesis",
+      "name": "Engineering Ethics Capstone Thesis",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "sts-4500-prospectus-critique",
+      "name": "Peer Thesis Prospectus Critique (STS 4500)",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "wayne-state-eng-3050-technical-writing-project",
+      "name": "Technical Writing Project & Field Appendix",
+      "domain": "policy-writing",
+      "featured": false,
+      "cover": "",
+      "candidates": [
+        {
+          "id": "media:123",
+          "media_id": 123,
+          "filename": "Scan_2017-03-21_23.55.39.jpg",
+          "orig_name": "Scan_2017-03-21_23.55.39.jpg",
+          "src": "/media/Scan_2017-03-21_23.55.39.jpg",
+          "mime": "image/jpeg",
+          "bytes": 367399,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Scanned field appendix"
+        },
+        {
+          "id": "media:124",
+          "media_id": 124,
+          "filename": "Scan_2017-03-09_11.21.52.jpg",
+          "orig_name": "Scan_2017-03-09_11.21.52.jpg",
+          "src": "/media/Scan_2017-03-09_11.21.52.jpg",
+          "mime": "image/jpeg",
+          "bytes": 335688,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Scanned field appendix"
+        }
+      ]
+    },
+    {
+      "slug": "dominion-energy-summer-internship",
+      "name": "Dominion Energy Design Team Internship",
+      "domain": "power-energy",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "dominion-municipal-and-utility-coordination",
+      "name": "Municipal & Utility Construction Coordination",
+      "domain": "power-energy",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "dominion-residential-power-hookup-project",
+      "name": "Residential power hookup - full project cycle",
+      "domain": "power-energy",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ece-3250-research-project-advanced-transmission-grid-reliabi",
+      "name": "Transmission Grid Reliability Research",
+      "domain": "power-energy",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ece-3250-transformer-design-project",
+      "name": "Transformer Design Code & Report",
+      "domain": "power-energy",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ece-3251-electric-machines-labs-1-10",
+      "name": "Electric Machines & Transformers Labs (1-10)",
+      "domain": "power-energy",
+      "featured": false,
+      "cover": "media:29",
+      "candidates": [
+        {
+          "id": "media:29",
+          "media_id": 29,
+          "filename": "120v_current.png",
+          "orig_name": "120v_current.png",
+          "src": "/media/120v_current.png",
+          "mime": "image/png",
+          "bytes": 19897,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:30",
+          "media_id": 30,
+          "filename": "120v_hysteresis.png",
+          "orig_name": "120v_hysteresis.png",
+          "src": "/media/120v_hysteresis.png",
+          "mime": "image/png",
+          "bytes": 19149,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Lab 4 — 120v hysteresis"
+        },
+        {
+          "id": "media:31",
+          "media_id": 31,
+          "filename": "120v_resistive_hysteresis.png",
+          "orig_name": "120v_resistive_hysteresis.png",
+          "src": "/media/120v_resistive_hysteresis.png",
+          "mime": "image/png",
+          "bytes": 19611,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Lab 4 — 120v resistive hysteresis"
+        },
+        {
+          "id": "media:32",
+          "media_id": 32,
+          "filename": "80v_current.png",
+          "orig_name": "80v_current.png",
+          "src": "/media/80v_current.png",
+          "mime": "image/png",
+          "bytes": 22001,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Lab 4 — 80v current"
+        },
+        {
+          "id": "media:18",
+          "media_id": 18,
+          "filename": "Lab10Graph.png",
+          "orig_name": "Lab10Graph.png",
+          "src": "/media/Lab10Graph.png",
+          "mime": "image/png",
+          "bytes": 32635,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Lab 10 — Lab10Graph"
+        },
+        {
+          "id": "media:19",
+          "media_id": 19,
+          "filename": "Lab10Graph_v2.png",
+          "orig_name": "Lab10Graph_v2.png",
+          "src": "/media/Lab10Graph_v2.png",
+          "mime": "image/png",
+          "bytes": 32435,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Lab 10 — Lab10Graph v2"
+        }
+      ]
+    },
+    {
+      "slug": "ece-4103-hw8-solar-cell-lab",
+      "name": "Solar Cell Characterization Lab",
+      "domain": "power-energy",
+      "featured": false,
+      "cover": "media:149",
+      "candidates": [
+        {
+          "id": "media:149",
+          "media_id": 149,
+          "filename": "cover_ece4103_solar_cell_plots.png",
+          "orig_name": "cover_ece4103_solar_cell_plots.png",
+          "src": "/media/cover_ece4103_solar_cell_plots.png",
+          "mime": "image/png",
+          "bytes": 1027619,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:75",
+          "media_id": 75,
+          "filename": "20250417_132716.jpg",
+          "orig_name": "20250417_132716.jpg",
+          "src": "/media/20250417_132716.jpg",
+          "mime": "image/jpeg",
+          "bytes": 166866,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "20250417 132716"
+        },
+        {
+          "id": "media:76",
+          "media_id": 76,
+          "filename": "20250417_142512.jpg",
+          "orig_name": "20250417_142512.jpg",
+          "src": "/media/20250417_142512.jpg",
+          "mime": "image/jpeg",
+          "bytes": 211091,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "20250417 142512"
+        },
+        {
+          "id": "media:77",
+          "media_id": 77,
+          "filename": "20250417_151947.jpg",
+          "orig_name": "20250417_151947.jpg",
+          "src": "/media/20250417_151947.jpg",
+          "mime": "image/jpeg",
+          "bytes": 242081,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "20250417 151947"
+        },
+        {
+          "id": "media:78",
+          "media_id": 78,
+          "filename": "Power_measurement.jpg",
+          "orig_name": "Power_measurement.jpg",
+          "src": "/media/Power_measurement.jpg",
+          "mime": "image/jpeg",
+          "bytes": 206187,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Power measurement"
+        }
+      ]
+    },
+    {
+      "slug": "ece-3103-solid-state-devices-problem-sets",
+      "name": "Solid State Devices Problem Sets & Review",
+      "domain": "research-lab",
+      "featured": false,
+      "cover": "media:85",
+      "candidates": [
+        {
+          "id": "media:85",
+          "media_id": 85,
+          "filename": "iv-curve.png",
+          "orig_name": "iv-curve.png",
+          "src": "/media/iv-curve.png",
+          "mime": "image/png",
+          "bytes": 35168,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "ece-3209-electromagnetic-fields-labs-1-6",
+      "name": "Electromagnetic Fields & Wave Propagation Labs (1-6)",
+      "domain": "research-lab",
+      "featured": false,
+      "cover": "media:65",
+      "candidates": [
+        {
+          "id": "media:65",
+          "media_id": 65,
+          "filename": "experimental_simulation.png",
+          "orig_name": "experimental_simulation.png",
+          "src": "/media/experimental_simulation.png",
+          "mime": "image/png",
+          "bytes": 184285,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:66",
+          "media_id": 66,
+          "filename": "matched_load_experimental_simulation.png",
+          "orig_name": "matched_load_experimental_simulation.png",
+          "src": "/media/matched_load_experimental_simulation.png",
+          "mime": "image/png",
+          "bytes": 194577,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "matched load experimental simulation"
+        },
+        {
+          "id": "media:67",
+          "media_id": 67,
+          "filename": "oc_experimental_simulation.png",
+          "orig_name": "oc_experimental_simulation.png",
+          "src": "/media/oc_experimental_simulation.png",
+          "mime": "image/png",
+          "bytes": 185865,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "oc experimental simulation"
+        },
+        {
+          "id": "media:68",
+          "media_id": 68,
+          "filename": "sc_experimental_simulation.png",
+          "orig_name": "sc_experimental_simulation.png",
+          "src": "/media/sc_experimental_simulation.png",
+          "mime": "image/png",
+          "bytes": 184575,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "sc experimental simulation"
+        }
+      ]
+    },
+    {
+      "slug": "ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res",
+      "name": "Rare-Earth Element Recovery from HDDs (LIBS/EDS)",
+      "domain": "research-lab",
+      "featured": false,
+      "cover": "media:148",
+      "candidates": [
+        {
+          "id": "media:148",
+          "media_id": 148,
+          "filename": "cover_gupta_real_figures.png",
+          "orig_name": "cover_gupta_real_figures.png",
+          "src": "/media/cover_gupta_real_figures.png",
+          "mime": "image/png",
+          "bytes": 899860,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:11",
+          "media_id": 11,
+          "filename": "70_hatch_30_power_single_pass_20X.png",
+          "orig_name": "70_hatch_30_power_single_pass_20X.png",
+          "src": "/media/70_hatch_30_power_single_pass_20X.png",
+          "mime": "image/png",
+          "bytes": 3392163,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "70 hatch 30 power single pass 20X"
+        },
+        {
+          "id": "media:12",
+          "media_id": 12,
+          "filename": "70_hatch_30_power_single_pass_50X.png",
+          "orig_name": "70_hatch_30_power_single_pass_50X.png",
+          "src": "/media/70_hatch_30_power_single_pass_50X.png",
+          "mime": "image/png",
+          "bytes": 3686274,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "70 hatch 30 power single pass 50X"
+        },
+        {
+          "id": "media:13",
+          "media_id": 13,
+          "filename": "70_hatch_70_power_single_pass_20X.png",
+          "orig_name": "70_hatch_70_power_single_pass_20X.png",
+          "src": "/media/70_hatch_70_power_single_pass_20X.png",
+          "mime": "image/png",
+          "bytes": 3219930,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "70 hatch 70 power single pass 20X"
+        },
+        {
+          "id": "media:14",
+          "media_id": 14,
+          "filename": "85_hatch_10_power_single_pass_50X_above_debond_EDF.png",
+          "orig_name": "85_hatch_10_power_single_pass_50X_above_debond_EDF.png",
+          "src": "/media/85_hatch_10_power_single_pass_50X_above_debond_EDF.png",
+          "mime": "image/png",
+          "bytes": 3440817,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "85 hatch 10 power single pass 50X above debond EDF"
+        }
+      ]
+    },
+    {
+      "slug": "gel-3100-environmental-inquiry-ocean-garbage",
+      "name": "Ocean Garbage Environmental Systems Analysis",
+      "domain": "research-lab",
+      "featured": false,
+      "cover": "",
+      "candidates": [
+        {
+          "id": "media:114",
+          "media_id": 114,
+          "filename": "beach-clean-up-lesson.png",
+          "orig_name": "beach-clean-up-lesson.png",
+          "src": "/media/beach-clean-up-lesson.png",
+          "mime": "image/png",
+          "bytes": 161921,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Beach clean-up lesson plan"
+        }
+      ]
+    },
+    {
+      "slug": "aes-energy-startup-longitudinal-database",
+      "name": "Energy-tech startup longitudinal database (>1,300 companies)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "aes-flagship-energy-startups-report",
+      "name": "Energy-Tech Startups Flagship Report",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "aes-research-data-documentation-and-onboarding",
+      "name": "AES Research Data Pipeline Documentation",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ai-safety-hackathon-2026",
+      "name": "AI Safety Hackathon 2026 — Incident Analysis & Eval",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "media:135",
+      "candidates": [
+        {
+          "id": "media:135",
+          "media_id": 135,
+          "filename": "cover_ai-safety-hackathon-2026_p1.png",
+          "orig_name": "cover_ai-safety-hackathon-2026_p1.png",
+          "src": "/media/cover_ai-safety-hackathon-2026_p1.png",
+          "mime": "image/png",
+          "bytes": 58830,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "american-energy-society-energy-startups-dashboard",
+      "name": "American Energy Society - Energy Startups Dashboard (D3.js)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "media:151",
+      "candidates": [
+        {
+          "id": "media:151",
+          "media_id": 151,
+          "filename": "cover_aes_dummy_dashboard.png",
+          "orig_name": "cover_aes_dummy_dashboard.png",
+          "src": "/media/cover_aes_dummy_dashboard.png",
+          "mime": "image/png",
+          "bytes": 37766,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "apma-3080-linear-algebra-project-1",
+      "name": "Linear Algebra Modeling Project (MATLAB)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "apma-3100-probability-project-1",
+      "name": "Probability & Simulation Project",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": [
+        {
+          "id": "media:92",
+          "media_id": 92,
+          "filename": "2b.jpg",
+          "orig_name": "2b.jpg",
+          "src": "/media/2b.jpg",
+          "mime": "image/jpeg",
+          "bytes": 253764,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "2b"
+        },
+        {
+          "id": "media:93",
+          "media_id": 93,
+          "filename": "2b_problem.jpg",
+          "orig_name": "2b_problem.jpg",
+          "src": "/media/2b_problem.jpg",
+          "mime": "image/jpeg",
+          "bytes": 88569,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "2b problem"
+        },
+        {
+          "id": "media:94",
+          "media_id": 94,
+          "filename": "4A.jpg",
+          "orig_name": "4A.jpg",
+          "src": "/media/4A.jpg",
+          "mime": "image/jpeg",
+          "bytes": 109832,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "4A"
+        },
+        {
+          "id": "media:95",
+          "media_id": 95,
+          "filename": "4b.jpg",
+          "orig_name": "4b.jpg",
+          "src": "/media/4b.jpg",
+          "mime": "image/jpeg",
+          "bytes": 212178,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "4b"
+        }
+      ]
+    },
+    {
+      "slug": "apma-3100-probability-project-2",
+      "name": "Probability Modeling Report & Notebook",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "media:145",
+      "candidates": [
+        {
+          "id": "media:145",
+          "media_id": 145,
+          "filename": "cover_apma-3100-probability-project-2_p1.png",
+          "orig_name": "cover_apma-3100-probability-project-2_p1.png",
+          "src": "/media/cover_apma-3100-probability-project-2_p1.png",
+          "mime": "image/png",
+          "bytes": 146873,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "ce-4610-hw3-smart-communities-dataset",
+      "name": "Smart Communities Dataset Analysis & Notebook",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "media:137",
+      "candidates": [
+        {
+          "id": "media:137",
+          "media_id": 137,
+          "filename": "cover_ce-4610-hw3-smart-communities-dataset_p1.png",
+          "orig_name": "cover_ce-4610-hw3-smart-communities-dataset_p1.png",
+          "src": "/media/cover_ce-4610-hw3-smart-communities-dataset_p1.png",
+          "mime": "image/png",
+          "bytes": 259512,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "cs-2130-computer-systems-and-org-1-labs-1-13",
+      "name": "Computer Systems & Organization Labs (C, Labs 1-13)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "dominion-route-planning-excel-tool",
+      "name": "Excel Site-Visit Route-Planning Tool",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ece-2410-intro-to-ml-final-project",
+      "name": "Student Performance ML Model (kNN & Regression)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "media:143",
+      "candidates": [
+        {
+          "id": "media:143",
+          "media_id": 143,
+          "filename": "cover_ece-2410-intro-to-ml-final-project_p1.png",
+          "orig_name": "cover_ece-2410-intro-to-ml-final-project_p1.png",
+          "src": "/media/cover_ece-2410-intro-to-ml-final-project_p1.png",
+          "mime": "image/png",
+          "bytes": 168977,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "ece-4103-solid-state-devices-project-1",
+      "name": "Solid-State Semiconductor Modeling Project (MATLAB)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "ece-4501-hw-co-design-for-ml",
+      "name": "Hardware-Software Co-Design for ML",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "media:134",
+      "candidates": [
+        {
+          "id": "media:134",
+          "media_id": 134,
+          "filename": "cover_ece-4501-hw-co-design-for-ml_p1.png",
+          "orig_name": "cover_ece-4501-hw-co-design-for-ml_p1.png",
+          "src": "/media/cover_ece-4501-hw-co-design-for-ml_p1.png",
+          "mime": "image/png",
+          "bytes": 116396,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        }
+      ]
+    },
+    {
+      "slug": "egr-125-intro-engineering-final-exam",
+      "name": "Engineering Design Final Project",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "media:102",
+      "candidates": [
+        {
+          "id": "media:102",
+          "media_id": 102,
+          "filename": "Module3-ICA_UTS.png",
+          "orig_name": "Module3-ICA_UTS.png",
+          "src": "/media/Module3-ICA_UTS.png",
+          "mime": "image/png",
+          "bytes": 270669,
+          "is_current_cover": true,
+          "tier": "high",
+          "notes": "Current cover"
+        },
+        {
+          "id": "media:100",
+          "media_id": 100,
+          "filename": "PXL_20240301_010221706.jpg",
+          "orig_name": "PXL_20240301_010221706.jpg",
+          "src": "/media/PXL_20240301_010221706.jpg",
+          "mime": "image/jpeg",
+          "bytes": 273512,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Module 4 project build"
+        },
+        {
+          "id": "media:101",
+          "media_id": 101,
+          "filename": "PXL_20240301_010211707.jpg",
+          "orig_name": "PXL_20240301_010211707.jpg",
+          "src": "/media/PXL_20240301_010211707.jpg",
+          "mime": "image/jpeg",
+          "bytes": 220716,
+          "is_current_cover": false,
+          "tier": "uncertain",
+          "notes": "Module 4 project build"
+        }
+      ]
+    },
+    {
+      "slug": "genetics-pipeline-writeup",
+      "name": "Personal Genomics Analysis Pipeline (Technical Write-Up)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "heterovdiff-pixel-6a",
+      "name": "HeteroVDiff on Google Pixel 6a (NPU/GPU Video Diffusion)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "openboard-lecture-to-concept-map-automation-pipeline",
+      "name": "OpenBoard Lecture-to-Concept-Map Pipeline",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "text-and-pdf-to-audiobook-converter",
+      "name": "Text & PDF to Audiobook Converter (edge-tts)",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "thevenin-equivalent-website",
+      "name": "Thevenin-equivalent explainer website",
+      "domain": "software-data",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "navy-maintenance-training-program",
+      "name": "Navy Maintenance Training Program (91% → 97%)",
+      "domain": "teaching-field",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "rkc-coaching-and-canal-tour",
+      "name": "RKC summer coaching and Detroit canal tour program",
+      "domain": "teaching-field",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    },
+    {
+      "slug": "uva-ta-applied-circuits-ece-2300",
+      "name": "Teaching Assistant - Applied Circuits (ECE 2300)",
+      "domain": "teaching-field",
+      "featured": false,
+      "cover": "",
+      "candidates": []
+    }
+  ]
+}

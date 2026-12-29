@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>isidore.work — Visual Reviewer</title>
+  <style>
+    :root { --bg:#f7f7f5; --card:#fff; --ink:#1c1d20; --muted:#5f646d; --line:#e3e4e8; --accent:#1b5ef0; --ok:#16794f; --warn:#b25e09; --bad:#b42318; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+    header { position:sticky; top:0; z-index:20; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; padding:10px 18px; background:#14161a; color:#fff; }
+    header h1 { font-size:15px; margin:0; font-weight:600; }
+    .btn { border:1px solid var(--line); background:#fff; color:var(--ink); padding:6px 12px; border-radius:6px; font-size:13px; cursor:pointer; }
+    .btn:hover { background:#f0f1f4; }
+    .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .btn.primary:hover { filter:brightness(1.06); }
+    .btn.danger { color:var(--bad); border-color:#f3c4c0; }
+    .btn.dark { background:#272b33; color:#fff; border-color:#3a404c; }
+    .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    main { max-width:1280px; margin:0 auto; padding:18px; }
+    .toolbar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:14px; }
+    .pill { padding:4px 10px; border-radius:999px; font-size:12px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+    .pill.active { background:#14161a; color:#fff; border-color:#14161a; }
+    .projects-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:12px; }
+    .pcard { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:8px; }
+    .pcard h3 { margin:0; font-size:14px; }
+    .meta { font-size:12px; color:var(--muted); display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+    .badge { font-size:11px; font-weight:600; padding:2px 7px; border-radius:999px; text-transform:uppercase; letter-spacing:.03em; }
+    .badge.high { background:#e6f4ec; color:var(--ok); }
+    .badge.medium { background:#fff3e0; color:var(--warn); }
+    .badge.low { background:#fdecea; color:var(--bad); }
+    .badge.uncertain { background:#eef0f4; color:var(--muted); }
+    .badge.cover { background:#e8f0fe; color:var(--accent); }
+    .grid-section h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:18px 0 8px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:12px; }
+    .tile { background:var(--card); border:2px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; }
+    .tile.selected { border-color:var(--accent); }
+    .tile img { width:100%; height:150px; object-fit:contain; background:#f2f3f5; cursor:pointer; }
+    .tile-body { padding:8px 10px; display:flex; flex-direction:column; gap:6px; font-size:12px; }
+    .tile-name { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-weight:600; }
+    .single { display:grid; grid-template-columns:1fr 320px; gap:16px; align-items:start; }
+    @media (max-width:900px) { .single { grid-template-columns:1fr; } }
+    .stage { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; text-align:center; }
+    .stage canvas, .stage img { max-width:100%; max-height:66vh; border:1px solid var(--line); background:#f2f3f5; border-radius:6px; }
+    .side { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; display:flex; flex-direction:column; gap:12px; }
+    .preview-box { border:1px solid var(--line); border-radius:8px; overflow:hidden; aspect-ratio:16/9; background:#eee; }
+    .preview-box img { width:100%; height:100%; object-fit:cover; }
+    .check { display:flex; flex-direction:column; gap:6px; font-size:12px; background:#f8f9fb; padding:10px; border-radius:8px; border:1px solid var(--line); }
+    .check label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+    .warn-box { font-size:12px; color:var(--warn); background:#fff8eb; border:1px solid #f4d8a8; padding:8px 10px; border-radius:6px; }
+    textarea { width:100%; min-height:54px; font-family:inherit; font-size:12px; padding:6px; border:1px solid var(--line); border-radius:6px; }
+    .hidden { display:none !important; }
+    details.trash { margin-top:20px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; }
+    .kbd { font-family:ui-monospace,monospace; font-size:11px; background:#eef0f4; padding:1px 5px; border-radius:4px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>isidore.work — Visual Reviewer</h1>
+  <div class="bar">
+    <label class="btn dark" style="cursor:pointer">Load manifest.json <input id="manifestInput" type="file" accept=".json" hidden /></label>
+    <button class="btn dark" id="exportBtn">Export Decisions</button>
+    <label class="btn dark" style="cursor:pointer">Import Decisions <input id="importInput" type="file" accept=".json" hidden /></label>
+    <button class="btn dark" id="undoBtn">Undo</button>
+    <span id="statusText" style="font-size:12px;color:#b8bec8"></span>
+  </div>
+</header>
+
+<main>
+  <section id="homeView">
+    <div class="toolbar">
+      <button class="pill active" data-filter="all">All</button>
+      <button class="pill" data-filter="needs-cover">Needs cover</button>
+      <button class="pill" data-filter="has-cover">Has cover</button>
+      <button class="pill" data-filter="unreviewed">Unreviewed</button>
+      <input id="searchInput" type="search" placeholder="Search projects..." style="padding:5px 10px;border:1px solid var(--line);border-radius:6px;font-size:13px;min-width:220px" />
+    </div>
+    <div id="projectsList" class="projects-list"></div>
+  </section>
+
+  <section id="gridView" class="hidden">
+    <div class="toolbar">
+      <button class="btn" id="backHomeBtn">← All Projects</button>
+      <strong id="gridTitle" style="font-size:16px"></strong>
+      <span id="gridMeta" class="meta"></span>
+      <div style="flex:1"></div>
+      <button class="btn" id="leaveBlankBtn">Leave Project Blank</button>
+      <button class="btn primary" id="startSingleBtn">Start One-by-One Review</button>
+    </div>
+    <div id="gridContainer"></div>
+    <details id="trashTray" class="trash hidden">
+      <summary style="cursor:pointer;font-size:13px;font-weight:600">Rejected (<span id="trashCount">0</span>)</summary>
+      <div id="trashList" class="grid" style="margin-top:10px"></div>
+    </details>
+  </section>
+
+  <section id="singleView" class="hidden">
+    <div class="toolbar">
+      <button class="btn" id="backGridBtn">← Grid (G)</button>
+      <strong id="singleTitle"></strong>
+      <span id="singleCounter" class="meta"></span>
+      <div style="flex:1"></div>
+      <button class="btn" id="prevBtn">← Prev</button>
+      <button class="btn" id="nextBtn">Next →</button>
+      <button class="btn" id="nextProjBtn">Next Project (N)</button>
+    </div>
+    <div class="single">
+      <div class="stage">
+        <div id="cropControls" class="toolbar hidden" style="justify-content:center">
+          <span style="font-size:12px">Aspect:</span>
+          <button class="pill active" data-aspect="free">Free</button>
+          <button class="pill" data-aspect="1.7778">16:9</button>
+          <button class="pill" data-aspect="1.3333">4:3</button>
+          <button class="pill" data-aspect="1">1:1</button>
+          <button class="btn" id="resetCropBtn">Reset</button>
+          <button class="btn primary" id="saveCropBtn">Save Crop as Cover</button>
+        </div>
+        <img id="singleImg" alt="" />
+        <canvas id="cropCanvas" class="hidden"></canvas>
+      </div>
+      <div class="side">
+        <div class="meta"><span id="singleTier" class="badge"></span><span id="singleFile" style="word-break:break-all"></span></div>
+        <div>
+          <div style="font-size:11px;color:var(--muted);margin-bottom:4px">Live portfolio card preview (16:9)</div>
+          <div class="preview-box"><img id="previewImg" alt="" /></div>
+        </div>
+        <div class="check">
+          <strong style="font-size:12px">Safety Checklist</strong>
+          <label><input type="checkbox" id="chkOwn" /> Own work (not instructions/vendor)</label>
+          <label><input type="checkbox" id="chkPii" /> No PII (names, IDs, phones, roster)</label>
+          <label><input type="checkbox" id="chkClean" /> Clean visual (no low-signal wall of text)</label>
+        </div>
+        <div id="safetyWarn" class="warn-box hidden">Check all 3 boxes above before promoting this cover.</div>
+        <button class="btn primary" id="setCoverBtn">Set as Key Visual / Cover (K)</button>
+        <button class="btn" id="toggleCropBtn">Crop Visual (C)</button>
+        <button class="btn danger" id="rejectBtn">Soft Delete / Reject (D)</button>
+        <div>
+          <div style="font-size:11px;color:var(--muted);margin-bottom:4px">Reviewer note</div>
+          <textarea id="noteInput" placeholder="Optional note..."></textarea>
+        </div>
+        <div style="font-size:11px;color:var(--muted)">
+          Shortcuts: <span class="kbd">←/→</span> nav · <span class="kbd">K</span> cover · <span class="kbd">C</span> crop · <span class="kbd">D</span> reject · <span class="kbd">G</span> grid · <span class="kbd">U</span> undo
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const TIERS = ['high', 'medium', 'low', 'uncertain'];
+const STORE_KEY = 'isidore_visual_reviewer_v1';
+
+let manifest = { projects: [] };
+let state = loadState();
+let filter = 'all';
+let currentSlug = null;
+let singleIdx = 0;
+let cropMode = false;
+let cropAspect = null;
+let cropRect = null;
+let dragStart = null;
+let cropImage = null;
+let undoStack = [];
+
+function loadState() {
+  try { return JSON.parse(localStorage.getItem(STORE_KEY)) || { projects: {} }; }
+  catch { return { projects: {} }; }
+}
+function saveState() {
+  localStorage.setItem(STORE_KEY, JSON.stringify(state));
+  document.getElementById('statusText').textContent = 'Saved locally';
+}
+function pushUndo() {
+  undoStack.push(JSON.stringify(state));
+  if (undoStack.length > 30) undoStack.shift();
+}
+function pState(slug) {
+  if (!state.projects[slug]) state.projects[slug] = { cover: undefined, rejected: [], notes: {}, reviewed: false };
+  return state.projects[slug];
+}
+function getProject(slug) { return manifest.projects.find(p => p.slug === slug); }
+function resolveSrc(c) {
+  if (!c) return '';
+  if (c.src.startsWith('http') || c.src.startsWith('data:')) return c.src;
+  const base = manifest.media_base_url || '';
+  return base + c.src;
+}
+function sortedCandidates(p) {
+  const ps = pState(p.slug);
+  const rej = new Set(ps.rejected || []);
+  return p.candidates
+    .filter(c => !rej.has(c.id))
+    .sort((a, b) => TIERS.indexOf(a.tier || 'uncertain') - TIERS.indexOf(b.tier || 'uncertain'));
+}
+function rejectedCandidates(p) {
+  const ps = pState(p.slug);
+  const rej = new Set(ps.rejected || []);
+  return p.candidates.filter(c => rej.has(c.id));
+}
+function effectiveCover(p) {
+  const ps = pState(p.slug);
+  return ps.cover !== undefined ? ps.cover : (p.cover || '');
+}
+
+function showView(id) {
+  for (const v of ['homeView', 'gridView', 'singleView']) {
+    document.getElementById(v).classList.toggle('hidden', v !== id);
+  }
+}
+
+function renderHome() {
+  showView('homeView');
+  const q = document.getElementById('searchInput').value.trim().toLowerCase();
+  const list = document.getElementById('projectsList');
+  list.innerHTML = '';
+  for (const p of manifest.projects) {
+    const cov = effectiveCover(p);
+    const ps = pState(p.slug);
+    if (filter === 'needs-cover' && cov) continue;
+    if (filter === 'has-cover' && !cov) continue;
+    if (filter === 'unreviewed' && ps.reviewed) continue;
+    if (q && !p.name.toLowerCase().includes(q) && !p.slug.toLowerCase().includes(q)) continue;
+    const card = document.createElement('div');
+    card.className = 'pcard';
+    card.innerHTML = `
+      <h3>${p.name}</h3>
+      <div class="meta">
+        <span>${p.domain}</span>
+        <span>${p.candidates.length} image(s)</span>
+        <span class="badge ${cov ? 'cover' : 'uncertain'}">${cov ? 'Has cover' : 'Blank'}</span>
+        ${ps.reviewed ? '<span class="badge high">Reviewed</span>' : ''}
+      </div>
+      <div style="margin-top:auto"><button class="btn primary">Start Review</button></div>
+    `;
+    card.querySelector('button').onclick = () => openGrid(p.slug);
+    list.appendChild(card);
+  }
+}
+
+function openGrid(slug) {
+  currentSlug = slug;
+  cropMode = false;
+  showView('gridView');
+  const p = getProject(slug);
+  const ps = pState(slug);
+  const cov = effectiveCover(p);
+  document.getElementById('gridTitle').textContent = p.name;
+  document.getElementById('gridMeta').textContent = `${p.slug} · ${sortedCandidates(p).length} active · cover: ${cov || 'blank'}`;
+
+  const container = document.getElementById('gridContainer');
+  container.innerHTML = '';
+  const active = sortedCandidates(p);
+  if (!active.length) {
+    container.innerHTML = '<p style="color:var(--muted)">No candidate images in manifest for this project.</p>';
+  } else {
+    for (const tier of TIERS) {
+      const group = active.filter(c => (c.tier || 'uncertain') === tier);
+      if (!group.length) continue;
+      const sec = document.createElement('div');
+      sec.className = 'grid-section';
+      sec.innerHTML = `<h2>${tier} (${group.length})</h2><div class="grid"></div>`;
+      const g = sec.querySelector('.grid');
+      for (const c of group) {
+        const idx = active.indexOf(c);
+        const tile = document.createElement('div');
+        tile.className = 'tile' + (cov === c.id ? ' selected' : '');
+        tile.innerHTML = `
+          <img src="${resolveSrc(c)}" alt="${c.filename}" loading="lazy" />
+          <div class="tile-body">
+            <div class="meta"><span class="badge ${tier}">${tier}</span>${cov === c.id ? '<span class="badge cover">Cover</span>' : ''}</div>
+            <div class="tile-name" title="${c.filename}">${c.filename}</div>
+            <div class="bar">
+              <button class="btn" data-act="view">Review</button>
+              <button class="btn primary" data-act="cover">Cover</button>
+              <button class="btn danger" data-act="del">Reject</button>
+            </div>
+          </div>`;
+        tile.querySelector('img').onclick = () => openSingle(idx);
+        tile.querySelector('[data-act="view"]').onclick = () => openSingle(idx);
+        tile.querySelector('[data-act="cover"]').onclick = () => {
+          pushUndo();
+          ps.cover = c.id;
+          ps.reviewed = true;
+          saveState();
+          openGrid(slug);
+        };
+        tile.querySelector('[data-act="del"]').onclick = () => {
+          pushUndo();
+          ps.rejected = Array.from(new Set([...(ps.rejected || []), c.id]));
+          if (ps.cover === c.id) ps.cover = '';
+          saveState();
+          openGrid(slug);
+        };
+        g.appendChild(tile);
+      }
+      container.appendChild(sec);
+    }
+  }
+
+  const rej = rejectedCandidates(p);
+  const tray = document.getElementById('trashTray');
+  tray.classList.toggle('hidden', rej.length === 0);
+  document.getElementById('trashCount').textContent = rej.length;
+  const tlist = document.getElementById('trashList');
+  tlist.innerHTML = '';
+  for (const c of rej) {
+    const t = document.createElement('div');
+    t.className = 'tile';
+    t.innerHTML = `<img src="${resolveSrc(c)}" alt="" /><div class="tile-body"><div class="tile-name">${c.filename}</div><button class="btn">Restore</button></div>`;
+    t.querySelector('button').onclick = () => {
+      pushUndo();
+      ps.rejected = (ps.rejected || []).filter(x => x !== c.id);
+      saveState();
+      openGrid(slug);
+    };
+    tlist.appendChild(t);
+  }
+}
+
+function openSingle(idx) {
+  const p = getProject(currentSlug);
+  const list = sortedCandidates(p);
+  if (!list.length) return openGrid(currentSlug);
+  singleIdx = (idx + list.length) % list.length;
+  const c = list[singleIdx];
+  const ps = pState(currentSlug);
+  cropMode = false;
+  showView('singleView');
+  document.getElementById('cropControls').classList.add('hidden');
+  document.getElementById('cropCanvas').classList.add('hidden');
+  document.getElementById('singleImg').classList.remove('hidden');
+
+  document.getElementById('singleTitle').textContent = p.name;
+  document.getElementById('singleCounter').textContent = `${singleIdx + 1} / ${list.length}`;
+  document.getElementById('singleTier').className = `badge ${c.tier || 'uncertain'}`;
+  document.getElementById('singleTier').textContent = c.tier || 'uncertain';
+  document.getElementById('singleFile').textContent = c.filename;
+  const src = resolveSrc(c);
+  document.getElementById('singleImg').src = src;
+  document.getElementById('previewImg').src = src;
+  document.getElementById('noteInput').value = (ps.notes && ps.notes[c.id]) || '';
+  document.getElementById('safetyWarn').classList.add('hidden');
+}
+
+function toggleCrop() {
+  const p = getProject(currentSlug);
+  const c = sortedCandidates(p)[singleIdx];
+  if (!c) return;
+  cropMode = !cropMode;
+  document.getElementById('cropControls').classList.toggle('hidden', !cropMode);
+  document.getElementById('cropCanvas').classList.toggle('hidden', !cropMode);
+  document.getElementById('singleImg').classList.toggle('hidden', cropMode);
+  if (!cropMode) return;
+  const canvas = document.getElementById('cropCanvas');
+  cropImage = new Image();
+  cropImage.crossOrigin = 'anonymous';
+  cropImage.onload = () => {
+    canvas.width = cropImage.naturalWidth;
+    canvas.height = cropImage.naturalHeight;
+    cropRect = { x: 0, y: 0, w: canvas.width, h: canvas.height };
+    drawCrop();
+  };
+  cropImage.src = resolveSrc(c);
+}
+
+function drawCrop() {
+  const canvas = document.getElementById('cropCanvas');
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.drawImage(cropImage, 0, 0);
+  if (!cropRect) return;
+  ctx.fillStyle = 'rgba(0,0,0,0.45)';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.clearRect(cropRect.x, cropRect.y, cropRect.w, cropRect.h);
+  ctx.drawImage(cropImage, cropRect.x, cropRect.y, cropRect.w, cropRect.h, cropRect.x, cropRect.y, cropRect.w, cropRect.h);
+  ctx.strokeStyle = '#1b5ef0';
+  ctx.lineWidth = Math.max(2, canvas.width / 300);
+  ctx.strokeRect(cropRect.x, cropRect.y, cropRect.w, cropRect.h);
+}
+
+const cc = document.getElementById('cropCanvas');
+cc.onmousedown = (e) => {
+  const r = cc.getBoundingClientRect();
+  dragStart = { x: (e.clientX - r.left) * (cc.width / r.width), y: (e.clientY - r.top) * (cc.height / r.height) };
+};
+cc.onmousemove = (e) => {
+  if (!dragStart) return;
+  const r = cc.getBoundingClientRect();
+  let x2 = (e.clientX - r.left) * (cc.width / r.width);
+  let y2 = (e.clientY - r.top) * (cc.height / r.height);
+  let w = x2 - dragStart.x;
+  let h = y2 - dragStart.y;
+  if (cropAspect) h = Math.sign(h || 1) * Math.abs(w) / cropAspect;
+  cropRect = { x: Math.max(0, Math.min(dragStart.x, dragStart.x + w)), y: Math.max(0, Math.min(dragStart.y, dragStart.y + h)), w: Math.abs(w), h: Math.abs(h) };
+  drawCrop();
+};
+window.onmouseup = () => { dragStart = null; };
+
+document.getElementById('resetCropBtn').onclick = () => {
+  if (cropImage) { cropRect = { x: 0, y: 0, w: cropImage.naturalWidth, h: cropImage.naturalHeight }; drawCrop(); }
+};
+document.getElementById('saveCropBtn').onclick = () => {
+  if (!cropImage || !cropRect || cropRect.w < 10 || cropRect.h < 10) return;
+  const out = document.createElement('canvas');
+  out.width = Math.round(cropRect.w);
+  out.height = Math.round(cropRect.h);
+  out.getContext('2d').drawImage(cropImage, cropRect.x, cropRect.y, cropRect.w, cropRect.h, 0, 0, out.width, out.height);
+  pushUndo();
+  const ps = pState(currentSlug);
+  ps.cropped_data_url = out.toDataURL('image/png');
+  ps.cropped_filename = `cover_${currentSlug.slice(0, 40)}_cropped.png`;
+  ps.cover = `cropped:${ps.cropped_filename}`;
+  ps.reviewed = true;
+  saveState();
+  document.getElementById('previewImg').src = ps.cropped_data_url;
+  document.getElementById('statusText').textContent = `Cropped saved (${ps.cropped_filename})`;
+  toggleCrop();
+};
+
+document.querySelectorAll('[data-aspect]').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('[data-aspect]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    cropAspect = btn.dataset.aspect === 'free' ? null : Number(btn.dataset.aspect);
+  };
+});
+
+document.getElementById('setCoverBtn').onclick = () => {
+  const ok = document.getElementById('chkOwn').checked && document.getElementById('chkPii').checked && document.getElementById('chkClean').checked;
+  if (!ok) { document.getElementById('safetyWarn').classList.remove('hidden'); return; }
+  const c = sortedCandidates(getProject(currentSlug))[singleIdx];
+  pushUndo();
+  const ps = pState(currentSlug);
+  ps.cover = c.id;
+  ps.reviewed = true;
+  saveState();
+  document.getElementById('statusText').textContent = `Cover set: ${c.filename}`;
+};
+document.getElementById('rejectBtn').onclick = () => {
+  const c = sortedCandidates(getProject(currentSlug))[singleIdx];
+  pushUndo();
+  const ps = pState(currentSlug);
+  ps.rejected = Array.from(new Set([...(ps.rejected || []), c.id]));
+  if (ps.cover === c.id) ps.cover = '';
+  saveState();
+  openSingle(singleIdx);
+};
+document.getElementById('noteInput').onchange = (e) => {
+  const c = sortedCandidates(getProject(currentSlug))[singleIdx];
+  if (!c) return;
+  pState(currentSlug).notes[c.id] = e.target.value;
+  saveState();
+};
+document.getElementById('backHomeBtn').onclick = renderHome;
+document.getElementById('backGridBtn').onclick = () => openGrid(currentSlug);
+document.getElementById('startSingleBtn').onclick = () => openSingle(0);
+document.getElementById('leaveBlankBtn').onclick = () => {
+  pushUndo();
+  const ps = pState(currentSlug);
+  ps.cover = '';
+  ps.reviewed = true;
+  saveState();
+  openGrid(currentSlug);
+};
+document.getElementById('prevBtn').onclick = () => openSingle(singleIdx - 1);
+document.getElementById('nextBtn').onclick = () => openSingle(singleIdx + 1);
+document.getElementById('nextProjBtn').onclick = () => {
+  const idx = manifest.projects.findIndex(p => p.slug === currentSlug);
+  const next = manifest.projects[(idx + 1) % manifest.projects.length];
+  openGrid(next.slug);
+};
+document.getElementById('toggleCropBtn').onclick = toggleCrop;
+document.getElementById('undoBtn').onclick = () => {
+  if (!undoStack.length) return;
+  state = JSON.parse(undoStack.pop());
+  saveState();
+  if (!document.getElementById('singleView').classList.contains('hidden')) openSingle(singleIdx);
+  else if (currentSlug) openGrid(currentSlug);
+  else renderHome();
+};
+
+document.querySelectorAll('[data-filter]').forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll('[data-filter]').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    filter = b.dataset.filter;
+    renderHome();
+  };
+});
+document.getElementById('searchInput').oninput = renderHome;
+
+document.getElementById('exportBtn').onclick = () => {
+  const blob = new Blob([JSON.stringify({ exported_at: new Date().toISOString(), projects: state.projects }, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'review_decisions.json';
+  a.click();
+};
+document.getElementById('importInput').onchange = async (e) => {
+  const f = e.target.files[0]; if (!f) return;
+  state = JSON.parse(await f.text());
+  saveState();
+  renderHome();
+};
+document.getElementById('manifestInput').onchange = async (e) => {
+  const f = e.target.files[0]; if (!f) return;
+  manifest = JSON.parse(await f.text());
+  renderHome();
+};
+
+window.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+  if (!document.getElementById('singleView').classList.contains('hidden')) {
+    if (e.key === 'ArrowLeft') openSingle(singleIdx - 1);
+    else if (e.key === 'ArrowRight') openSingle(singleIdx + 1);
+    else if (e.key.toLowerCase() === 'k') document.getElementById('setCoverBtn').click();
+    else if (e.key.toLowerCase() === 'c') toggleCrop();
+    else if (e.key.toLowerCase() === 'd' || e.key === 'Delete') document.getElementById('rejectBtn').click();
+    else if (e.key.toLowerCase() === 'g') openGrid(currentSlug);
+    else if (e.key.toLowerCase() === 'n') document.getElementById('nextProjBtn').click();
+  }
+  if ((e.key.toLowerCase() === 'u') || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z')) {
+    document.getElementById('undoBtn').click();
+  }
+});
+
+// Auto-load ./manifest.json when served over HTTP
+fetch('./manifest.json').then(r => r.ok ? r.json() : null).then(m => {
+  if (m) { manifest = m; renderHome(); }
+}).catch(() => renderHome());
+</script>
+</body>
+</html>
