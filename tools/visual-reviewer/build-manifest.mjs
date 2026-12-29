@@ -66,6 +66,16 @@ function rateMedia(file, coverMid, mid, caption) {
 }
 
 function rateCandidatePng(slug, file) {
+  const lowEmb = file.toLowerCase();
+  if (lowEmb.includes('_emb-')) {
+    if (/practical_waveforms|la10_waveform|bode_plot|schematic|lab10_report|hw8_solar|larocco_undergrad_research|ece4501_paper_presentation/.test(lowEmb)) {
+      return { tier: 'high', notes: `Embedded PDF figure/photo (${file})` };
+    }
+    if (/tallyhoo_pitch|ai_safety_hackathon|apma_3100|deliverable_2|federal_budget|module4-ica|hw1_|hw9_/.test(lowEmb)) {
+      return { tier: 'medium', notes: `Embedded PDF image (${file}) — check crop/context/PII` };
+    }
+    return { tier: 'uncertain', notes: `Embedded PDF image (${file}) — verify quality & PII` };
+  }
   const low = file.toLowerCase();
   if (/schematic|waveform|gantt_chart|bode_plot/.test(low)) {
     return { tier: 'high', notes: `Extracted PDF visual (${file})` };
@@ -132,7 +142,7 @@ const outProjects = projects.map((p) => {
   const slugCandDir = path.join(CANDIDATES_DIR, p.slug);
   if (fs.existsSync(slugCandDir)) {
     const files = fs.readdirSync(slugCandDir)
-      .filter((f) => f.toLowerCase().endsWith('.png'))
+      .filter((f) => /\.(png|jpe?g|webp)$/i.test(f))
       .sort();
     for (const f of files) {
       const stat = fs.statSync(path.join(slugCandDir, f));
@@ -143,7 +153,7 @@ const outProjects = projects.map((p) => {
         filename: f,
         orig_name: f,
         src: `./candidates/${encodeURIComponent(p.slug)}/${encodeURIComponent(f)}`,
-        mime: 'image/png',
+        mime: /\.jpe?g$/i.test(f) ? 'image/jpeg' : /\.webp$/i.test(f) ? 'image/webp' : 'image/png',
         bytes: stat.size,
         is_current_cover: false,
         tier: r.tier,
