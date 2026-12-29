@@ -173,7 +173,7 @@ for (const p of outProjects) {
 
 const manifest = {
   generated_at: new Date().toISOString(),
-  media_base_url: 'https://isidore.work',
+  media_base_url: '',
   project_count: outProjects.length,
   candidate_count: totalCands,
   tier_counts: tierCounts,
