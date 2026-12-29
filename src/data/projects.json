@@ -1,5 +1,101 @@
 [
 	{
+		"slug": "heterovdiff-pixel-6a",
+		"name": "HeteroVDiff on Google Pixel 6a (NPU/GPU Video Diffusion)",
+		"date": "2026-12-13",
+		"domain": "software-data",
+		"category": "School",
+		"audience": "UVA",
+		"effort": "High",
+		"timeHours": "",
+		"summary": "Reproduction of HeteroVDiff (arXiv:2610.16244) retargeted to Google Tensor G1 on Pixel 6a, pipelining a multi-expert video diffusion transformer across Mali-G78 OpenCL and NNAPI Edge TPU from shared INT8 weights.",
+		"hasVisuals": false,
+		"tags": [
+			"ml",
+			"edge-ai",
+			"npu",
+			"quantization",
+			"android"
+		],
+		"assets": [],
+		"course": "ECE 4501/6501",
+		"term": "2026 Fall",
+		"org": "UVA",
+		"kind": "Coursework",
+		"status": "In progress",
+		"deliverables": [
+			"INT8 quantizer & weight manifest",
+			"On-device capability probe & cut solver",
+			"OpenCL + NNAPI pipeline"
+		],
+		"tools": [
+			"Python",
+			"C++",
+			"OpenCL",
+			"NNAPI",
+			"Android NDK"
+		]
+	},
+	{
+		"slug": "genetics-pipeline-writeup",
+		"name": "Personal Genomics Analysis Pipeline (Technical Write-Up)",
+		"date": "2026-11-26",
+		"domain": "software-data",
+		"category": "Personal",
+		"audience": "Public",
+		"effort": "Medium",
+		"timeHours": "",
+		"summary": "Architecture and methodology write-up for an automated local genomics reporting workflow. No raw genotype data, biometrics, or personal health reports are published.",
+		"hasVisuals": false,
+		"tags": [
+			"bioinformatics",
+			"pipeline",
+			"privacy"
+		],
+		"assets": [],
+		"term": "2026 Fall",
+		"org": "Independent",
+		"kind": "Personal",
+		"status": "Complete",
+		"deliverables": [
+			"Technical methodology summary (no raw PII files)"
+		],
+		"tools": [
+			"Python"
+		]
+	},
+	{
+		"slug": "ai-safety-hackathon-2026",
+		"name": "AI Safety Hackathon 2026 â€” Incident Analysis & Eval",
+		"date": "2026-11-26",
+		"domain": "software-data",
+		"category": "Personal",
+		"audience": "Public",
+		"effort": "Medium-High",
+		"timeHours": "",
+		"summary": "Hackathon evaluation studying model behavior and safety reporting dynamics, pairing structured n=30 JSONL/CSV experiment runs with the presentation deck.",
+		"hasVisuals": false,
+		"tags": [
+			"ai-safety",
+			"evals",
+			"hackathon"
+		],
+		"assets": [],
+		"term": "2026 Fall",
+		"org": "Independent",
+		"kind": "Personal",
+		"status": "Complete",
+		"deliverables": [
+			"n=30 evaluation runs (JSONL/CSV)",
+			"AI_Safety_Hackathon_Incident_Deck.pdf"
+		],
+		"tools": [
+			"Python",
+			"JSONL",
+			"CSV"
+		]
+	},
+	{
 		"slug": "sts-4500-capstone-thesis",
 		"name": "STS 4500 capstone thesis (engineering ethics)",
 		"date": "2026-09-15",
@@ -115,14 +211,14 @@
 	},
 	{
 		"slug": "ce-4610-smart-communities-final-project",
-		"name": "UVA HPRC High-Performance Computing Briefing",
+		"name": "TallyHoo: Privacy-First Micro-Mobility Traffic Counting System",
 		"date": "2026-09-09",
 		"domain": "policy-writing",
 		"category": "School",
 		"audience": "UVA",
 		"effort": "",
 		"timeHours": "",
-		"summary": "Team briefing analyzing UVA Research Computing (HPRC) high-performance-computing initiatives against the course's smart-communities framework.",
+		"summary": "CE 4610 final project combining pulsed coherent radar hardware (XM125), embedded signal processing, and field evaluation into a privacy-first micro-mobility traffic counter.",
 		"hasVisuals": false,
 		"tags": [
 			"smart-cities",
@@ -1486,25 +1582,6 @@
 		"kind": "Coursework"
 	},
 	{
-		"slug": "hoohacks-2025",
-		"name": "HooHacks 2025 (hackathon - topic brainstorm)",
-		"date": "2025-03-30",
-		"domain": "software-data",
-		"category": "School",
-		"audience": "Hackathon",
-		"effort": "Low",
-		"timeHours": "3",
-		"summary": "HooHacks 2025 hackathon — project ideation and topic brainstorming.",
-		"hasVisuals": false,
-		"tags": [
-			"hackathon",
-			"ideation"
-		],
-		"assets": [],
-		"org": "Hackathon",
-		"kind": "Coursework"
-	},
-	{
 		"slug": "thevenin-equivalent-website",
 		"name": "Thevenin-equivalent explainer website",
 		"date": "2025-03-11",
@@ -1870,36 +1947,6 @@
 		]
 	},
 	{
-		"slug": "mth-267-differential-equations-coursework",
-		"name": "MTH 267 Differential Equations - coursework",
-		"date": "2023-08-21",
-		"domain": "research-lab",
-		"category": "School",
-		"audience": "Tidewater Community College",
-		"effort": "",
-		"timeHours": "",
-		"summary": "Differential equations coursework taken at Tidewater Community College during the Navy years.",
-		"hasVisuals": true,
-		"tags": [
-			"differential-equations",
-			"applied-maths"
-		],
-		"assets": [
-			{
-				"type": "pdf",
-				"src": "/projects/mth-267-differential-equations-coursework/MTH_267_OL1C_Dale_FA23_-_Differential_Equations.pdf",
-				"caption": "Course syllabus"
-			}
-		],
-		"course": "MTH 267",
-		"term": "2023 Fall",
-		"org": "Tidewater Community College",
-		"kind": "Coursework",
-		"deliverables": [
-			"coursework (syllabus on file)"
-		]
-	},
-	{
 		"slug": "fairlead-electrical-assembly-technician",
 		"name": "1st Class Electrical Assembly Technician (DoD Skillbridge)",
 		"date": "2023-03",
@@ -2002,53 +2049,6 @@
 			"Arduino IDE",
 			"C++"
 		]
-	},
-	{
-		"slug": "chm-111-general-chemistry-i-lab-reports",
-		"name": "CHM 111 General Chemistry I - Lab reports",
-		"date": "2021-08-01",
-		"domain": "research-lab",
-		"category": "School",
-		"audience": "Course instructor",
-		"effort": "Medium",
-		"timeHours": "15",
-		"summary": "General Chemistry I lab reports — experiments, data, and analysis.",
-		"hasVisuals": true,
-		"tags": [
-			"chemistry",
-			"lab-reports"
-		],
-		"assets": [
-			{
-				"type": "image",
-				"src": "/projects/chm-111-general-chemistry-i-lab-reports/module_2_laboratory_safety_map_-_Isidore_Harris.png",
-				"caption": "module 2 laboratory safety map Isidore Harris"
-			},
-			{
-				"type": "image",
-				"src": "/projects/chm-111-general-chemistry-i-lab-reports/module_3_graph.PNG",
-				"caption": "module 3 graph"
-			},
-			{
-				"type": "image",
-				"src": "/projects/chm-111-general-chemistry-i-lab-reports/module_3_scatter_chart.PNG",
-				"caption": "module 3 scatter chart"
-			},
-			{
-				"type": "image",
-				"src": "/projects/chm-111-general-chemistry-i-lab-reports/module_3_scatter_plot_graph.PNG",
-				"caption": "module 3 scatter plot graph"
-			},
-			{
-				"type": "pdf",
-				"src": "/projects/chm-111-general-chemistry-i-lab-reports/jet_fuel.pdf",
-				"caption": "jet fuel"
-			}
-		],
-		"course": "CHM 111",
-		"term": "2021",
-		"org": "Course instructor",
-		"kind": "Coursework"
 	},
 	{
 		"slug": "arduino-elegoo-mega-33-lesson-kit",
@@ -2265,57 +2265,6 @@
 		],
 		"org": "Students / program staff",
 		"kind": "Work"
-	},
-	{
-		"slug": "bio-2870-anatomy-lab-6-study-guide",
-		"name": "BIO 2870 Anatomy - Lab 6 Study Guide (group)",
-		"date": "2018-03-13",
-		"domain": "research-lab",
-		"category": "School",
-		"audience": "Course peers",
-		"effort": "Low",
-		"timeHours": "3",
-		"summary": "Group-authored anatomy study guide for Lab 6.",
-		"hasVisuals": false,
-		"tags": [
-			"biology",
-			"study-guide"
-		],
-		"assets": [],
-		"course": "BIO 2870",
-		"term": "2018 Winter",
-		"org": "Course peers",
-		"kind": "Coursework"
-	},
-	{
-		"slug": "wayne-state-phy-2130-lab-reports",
-		"name": "PHY 2130 Physics for the Life Sciences I - labs 3-5",
-		"date": "2017-11-16",
-		"domain": "research-lab",
-		"category": "School",
-		"audience": "Wayne State University",
-		"effort": "",
-		"timeHours": "",
-		"summary": "Lab sequence with data sheets, chart work and a lab-manual report set (microsphere settling experiments).",
-		"hasVisuals": false,
-		"tags": [
-			"measurement",
-			"data-analysis",
-			"lab-reporting"
-		],
-		"assets": [],
-		"course": "PHY 2130",
-		"term": "2017 Fall",
-		"org": "Wayne State University",
-		"kind": "Coursework",
-		"deliverables": [
-			"lab data sheets",
-			"charts",
-			"lab 4 report"
-		],
-		"tools": [
-			"Excel"
-		]
 	},
 	{
 		"slug": "rkc-coaching-and-canal-tour",
