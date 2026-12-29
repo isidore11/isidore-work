@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-29T22:20:07.857Z",
+  "generated_at": "2026-12-29T22:24:03.647Z",
   "media_base_url": "https://isidore.work",
   "project_count": 57,
+  "candidate_count": 166,
+  "tier_counts": {
+    "high": 63,
+    "medium": 70,
+    "low": 33,
+    "uncertain": 0
+  },
   "projects": [
     {
       "slug": "arduino-elegoo-mega-33-lesson-kit",
@@ -60,7 +67,7 @@
           "mime": "image/png",
           "bytes": 164121,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "Copy of Screenshot 2025 03 26 210549"
         },
         {
@@ -72,8 +79,92 @@
           "mime": "image/png",
           "bytes": 164121,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "Screenshot 2025 03 26 210549"
+        },
+        {
+          "id": "cand:ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p01.png",
+          "media_id": null,
+          "filename": "Practical_Waveforms_p01.png",
+          "orig_name": "Practical_Waveforms_p01.png",
+          "src": "./candidates/ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p01.png",
+          "mime": "image/png",
+          "bytes": 158200,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Practical_Waveforms_p01.png)"
+        },
+        {
+          "id": "cand:ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p02.png",
+          "media_id": null,
+          "filename": "Practical_Waveforms_p02.png",
+          "orig_name": "Practical_Waveforms_p02.png",
+          "src": "./candidates/ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p02.png",
+          "mime": "image/png",
+          "bytes": 60431,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Practical_Waveforms_p02.png)"
+        },
+        {
+          "id": "cand:ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p03.png",
+          "media_id": null,
+          "filename": "Practical_Waveforms_p03.png",
+          "orig_name": "Practical_Waveforms_p03.png",
+          "src": "./candidates/ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p03.png",
+          "mime": "image/png",
+          "bytes": 113203,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Practical_Waveforms_p03.png)"
+        },
+        {
+          "id": "cand:ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p04.png",
+          "media_id": null,
+          "filename": "Practical_Waveforms_p04.png",
+          "orig_name": "Practical_Waveforms_p04.png",
+          "src": "./candidates/ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p04.png",
+          "mime": "image/png",
+          "bytes": 102108,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Practical_Waveforms_p04.png)"
+        },
+        {
+          "id": "cand:ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p05.png",
+          "media_id": null,
+          "filename": "Practical_Waveforms_p05.png",
+          "orig_name": "Practical_Waveforms_p05.png",
+          "src": "./candidates/ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p05.png",
+          "mime": "image/png",
+          "bytes": 97719,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Practical_Waveforms_p05.png)"
+        },
+        {
+          "id": "cand:ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p06.png",
+          "media_id": null,
+          "filename": "Practical_Waveforms_p06.png",
+          "orig_name": "Practical_Waveforms_p06.png",
+          "src": "./candidates/ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p06.png",
+          "mime": "image/png",
+          "bytes": 645233,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Practical_Waveforms_p06.png)"
+        },
+        {
+          "id": "cand:ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p07.png",
+          "media_id": null,
+          "filename": "Practical_Waveforms_p07.png",
+          "orig_name": "Practical_Waveforms_p07.png",
+          "src": "./candidates/ece-2300-applied-circuits-boost-converter-pcb-project/Practical_Waveforms_p07.png",
+          "mime": "image/png",
+          "bytes": 92062,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Practical_Waveforms_p07.png)"
         }
       ]
     },
@@ -94,7 +185,7 @@
           "bytes": 49222,
           "is_current_cover": true,
           "tier": "high",
-          "notes": "Current cover"
+          "notes": "Approved published cover"
         },
         {
           "id": "media:97",
@@ -105,8 +196,20 @@
           "mime": "image/png",
           "bytes": 99457,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "LA3 logic table"
+        },
+        {
+          "id": "cand:ece-2330-digital-logic-design-learning-activities/LA10_Waveform_p01.png",
+          "media_id": null,
+          "filename": "LA10_Waveform_p01.png",
+          "orig_name": "LA10_Waveform_p01.png",
+          "src": "./candidates/ece-2330-digital-logic-design-learning-activities/LA10_Waveform_p01.png",
+          "mime": "image/png",
+          "bytes": 147396,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (LA10_Waveform_p01.png)"
         }
       ]
     },
@@ -164,6 +267,18 @@
           "is_current_cover": false,
           "tier": "high",
           "notes": "summing amp waveforms"
+        },
+        {
+          "id": "cand:ece-2600-electronics-audio-analyzer-final-project/AudioAnalyzer_Schematic_p01.png",
+          "media_id": null,
+          "filename": "AudioAnalyzer_Schematic_p01.png",
+          "orig_name": "AudioAnalyzer_Schematic_p01.png",
+          "src": "./candidates/ece-2600-electronics-audio-analyzer-final-project/AudioAnalyzer_Schematic_p01.png",
+          "mime": "image/png",
+          "bytes": 120082,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (AudioAnalyzer_Schematic_p01.png)"
         }
       ]
     },
@@ -221,6 +336,54 @@
           "is_current_cover": false,
           "tier": "high",
           "notes": "studio6 graph I D over V RD"
+        },
+        {
+          "id": "cand:ece-2600-electronics-studios-1-8/Bode_Plot_p01.png",
+          "media_id": null,
+          "filename": "Bode_Plot_p01.png",
+          "orig_name": "Bode_Plot_p01.png",
+          "src": "./candidates/ece-2600-electronics-studios-1-8/Bode_Plot_p01.png",
+          "mime": "image/png",
+          "bytes": 53945,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Bode_Plot_p01.png)"
+        },
+        {
+          "id": "cand:ece-2600-electronics-studios-1-8/Bode_Plot_p02.png",
+          "media_id": null,
+          "filename": "Bode_Plot_p02.png",
+          "orig_name": "Bode_Plot_p02.png",
+          "src": "./candidates/ece-2600-electronics-studios-1-8/Bode_Plot_p02.png",
+          "mime": "image/png",
+          "bytes": 27224,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Bode_Plot_p02.png)"
+        },
+        {
+          "id": "cand:ece-2600-electronics-studios-1-8/Bode_Plot_p10.png",
+          "media_id": null,
+          "filename": "Bode_Plot_p10.png",
+          "orig_name": "Bode_Plot_p10.png",
+          "src": "./candidates/ece-2600-electronics-studios-1-8/Bode_Plot_p10.png",
+          "mime": "image/png",
+          "bytes": 81587,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Bode_Plot_p10.png)"
+        },
+        {
+          "id": "cand:ece-2600-electronics-studios-1-8/Bode_Plot_p21.png",
+          "media_id": null,
+          "filename": "Bode_Plot_p21.png",
+          "orig_name": "Bode_Plot_p21.png",
+          "src": "./candidates/ece-2600-electronics-studios-1-8/Bode_Plot_p21.png",
+          "mime": "image/png",
+          "bytes": 102563,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Bode_Plot_p21.png)"
         }
       ]
     },
@@ -264,8 +427,20 @@
           "mime": "image/png",
           "bytes": 245608,
           "is_current_cover": false,
-          "tier": "medium",
+          "tier": "high",
           "notes": "Simulation Results"
+        },
+        {
+          "id": "cand:ece-2700-signals-and-systems-dc-ac-converter-final-project/schematic_p01.png",
+          "media_id": null,
+          "filename": "schematic_p01.png",
+          "orig_name": "schematic_p01.png",
+          "src": "./candidates/ece-2700-signals-and-systems-dc-ac-converter-final-project/schematic_p01.png",
+          "mime": "image/png",
+          "bytes": 69022,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (schematic_p01.png)"
         }
       ]
     },
@@ -343,7 +518,7 @@
           "bytes": 78812,
           "is_current_cover": true,
           "tier": "high",
-          "notes": "Current cover"
+          "notes": "Approved published cover"
         },
         {
           "id": "media:4",
@@ -354,7 +529,7 @@
           "mime": "image/jpeg",
           "bytes": 161226,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "Pool-edge frame used for detection experiments"
         },
         {
@@ -366,7 +541,7 @@
           "mime": "image/jpeg",
           "bytes": 137908,
           "is_current_cover": false,
-          "tier": "low",
+          "tier": "medium",
           "notes": "Early concept render of the scoring view"
         },
         {
@@ -378,8 +553,44 @@
           "mime": "image/png",
           "bytes": 44716,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "Primitive-prey test frame"
+        },
+        {
+          "id": "cand:ece-4440-4991-capstone-dog-diving-scoring-system/Gantt_Chart_p01.png",
+          "media_id": null,
+          "filename": "Gantt_Chart_p01.png",
+          "orig_name": "Gantt_Chart_p01.png",
+          "src": "./candidates/ece-4440-4991-capstone-dog-diving-scoring-system/Gantt_Chart_p01.png",
+          "mime": "image/png",
+          "bytes": 118646,
+          "is_current_cover": false,
+          "tier": "high",
+          "notes": "Extracted PDF visual (Gantt_Chart_p01.png)"
+        },
+        {
+          "id": "cand:ece-4440-4991-capstone-dog-diving-scoring-system/Project_Plan_p01.png",
+          "media_id": null,
+          "filename": "Project_Plan_p01.png",
+          "orig_name": "Project_Plan_p01.png",
+          "src": "./candidates/ece-4440-4991-capstone-dog-diving-scoring-system/Project_Plan_p01.png",
+          "mime": "image/png",
+          "bytes": 154541,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:ece-4440-4991-capstone-dog-diving-scoring-system/Project_Plan_p02.png",
+          "media_id": null,
+          "filename": "Project_Plan_p02.png",
+          "orig_name": "Project_Plan_p02.png",
+          "src": "./candidates/ece-4440-4991-capstone-dog-diving-scoring-system/Project_Plan_p02.png",
+          "mime": "image/png",
+          "bytes": 151605,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 2 — check for figures/plots & crop"
         }
       ]
     },
@@ -433,6 +644,150 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p01.png",
+          "media_id": null,
+          "filename": "Final_Pres_p01.png",
+          "orig_name": "Final_Pres_p01.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p01.png",
+          "mime": "image/png",
+          "bytes": 70200,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p03.png",
+          "media_id": null,
+          "filename": "Final_Pres_p03.png",
+          "orig_name": "Final_Pres_p03.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p03.png",
+          "mime": "image/png",
+          "bytes": 67346,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 3 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p05.png",
+          "media_id": null,
+          "filename": "Final_Pres_p05.png",
+          "orig_name": "Final_Pres_p05.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p05.png",
+          "mime": "image/png",
+          "bytes": 39104,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 5 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p08.png",
+          "media_id": null,
+          "filename": "Final_Pres_p08.png",
+          "orig_name": "Final_Pres_p08.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p08.png",
+          "mime": "image/png",
+          "bytes": 78689,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 8 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p12.png",
+          "media_id": null,
+          "filename": "Final_Pres_p12.png",
+          "orig_name": "Final_Pres_p12.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p12.png",
+          "mime": "image/png",
+          "bytes": 338986,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 12 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p16.png",
+          "media_id": null,
+          "filename": "Final_Pres_p16.png",
+          "orig_name": "Final_Pres_p16.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p16.png",
+          "mime": "image/png",
+          "bytes": 22167,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 16 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p20.png",
+          "media_id": null,
+          "filename": "Final_Pres_p20.png",
+          "orig_name": "Final_Pres_p20.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p20.png",
+          "mime": "image/png",
+          "bytes": 191068,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 20 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p25.png",
+          "media_id": null,
+          "filename": "Final_Pres_p25.png",
+          "orig_name": "Final_Pres_p25.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p25.png",
+          "mime": "image/png",
+          "bytes": 22054,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 25 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p30.png",
+          "media_id": null,
+          "filename": "Final_Pres_p30.png",
+          "orig_name": "Final_Pres_p30.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p30.png",
+          "mime": "image/png",
+          "bytes": 42983,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 30 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p35.png",
+          "media_id": null,
+          "filename": "Final_Pres_p35.png",
+          "orig_name": "Final_Pres_p35.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p35.png",
+          "mime": "image/png",
+          "bytes": 278096,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 35 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p40.png",
+          "media_id": null,
+          "filename": "Final_Pres_p40.png",
+          "orig_name": "Final_Pres_p40.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p40.png",
+          "mime": "image/png",
+          "bytes": 197258,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 40 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ce-4610-smart-communities-final-project/Final_Pres_p45.png",
+          "media_id": null,
+          "filename": "Final_Pres_p45.png",
+          "orig_name": "Final_Pres_p45.png",
+          "src": "./candidates/ce-4610-smart-communities-final-project/Final_Pres_p45.png",
+          "mime": "image/png",
+          "bytes": 32582,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 45 — check for figures/plots & crop"
         }
       ]
     },
@@ -462,6 +817,18 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:ps-1030-american-government-federal-budget/Federal_Budget_p01.png",
+          "media_id": null,
+          "filename": "Federal_Budget_p01.png",
+          "orig_name": "Federal_Budget_p01.png",
+          "src": "./candidates/ps-1030-american-government-federal-budget/Federal_Budget_p01.png",
+          "mime": "image/png",
+          "bytes": 80280,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (Federal_Budget_p01.png) — likely text/code/table"
         }
       ]
     },
@@ -483,6 +850,30 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:sts-2600-engineering-ethics-essays/Boeing_Whistleblower_p01.png",
+          "media_id": null,
+          "filename": "Boeing_Whistleblower_p01.png",
+          "orig_name": "Boeing_Whistleblower_p01.png",
+          "src": "./candidates/sts-2600-engineering-ethics-essays/Boeing_Whistleblower_p01.png",
+          "mime": "image/png",
+          "bytes": 126550,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Text-heavy essay page — verify if any figures"
+        },
+        {
+          "id": "cand:sts-2600-engineering-ethics-essays/Ethics_Statement_p01.png",
+          "media_id": null,
+          "filename": "Ethics_Statement_p01.png",
+          "orig_name": "Ethics_Statement_p01.png",
+          "src": "./candidates/sts-2600-engineering-ethics-essays/Ethics_Statement_p01.png",
+          "mime": "image/png",
+          "bytes": 20276,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Text-heavy essay page — verify if any figures"
         }
       ]
     },
@@ -504,6 +895,54 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:sts-3020-course-paper-final-research-paper/Draft_1_p01.png",
+          "media_id": null,
+          "filename": "Draft_1_p01.png",
+          "orig_name": "Draft_1_p01.png",
+          "src": "./candidates/sts-3020-course-paper-final-research-paper/Draft_1_p01.png",
+          "mime": "image/png",
+          "bytes": 206140,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Text-heavy essay page — verify if any figures"
+        },
+        {
+          "id": "cand:sts-3020-course-paper-final-research-paper/Draft_1_p03.png",
+          "media_id": null,
+          "filename": "Draft_1_p03.png",
+          "orig_name": "Draft_1_p03.png",
+          "src": "./candidates/sts-3020-course-paper-final-research-paper/Draft_1_p03.png",
+          "mime": "image/png",
+          "bytes": 218049,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Text-heavy essay page — verify if any figures"
+        },
+        {
+          "id": "cand:sts-3020-course-paper-final-research-paper/Draft_1_p05.png",
+          "media_id": null,
+          "filename": "Draft_1_p05.png",
+          "orig_name": "Draft_1_p05.png",
+          "src": "./candidates/sts-3020-course-paper-final-research-paper/Draft_1_p05.png",
+          "mime": "image/png",
+          "bytes": 39458,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Text-heavy essay page — verify if any figures"
+        },
+        {
+          "id": "cand:sts-3020-course-paper-final-research-paper/Draft_1_p06.png",
+          "media_id": null,
+          "filename": "Draft_1_p06.png",
+          "orig_name": "Draft_1_p06.png",
+          "src": "./candidates/sts-3020-course-paper-final-research-paper/Draft_1_p06.png",
+          "mime": "image/png",
+          "bytes": 164052,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Text-heavy essay page — verify if any figures"
         }
       ]
     },
@@ -524,7 +963,79 @@
           "bytes": 965616,
           "is_current_cover": true,
           "tier": "high",
-          "notes": "Current cover"
+          "notes": "Approved published cover"
+        },
+        {
+          "id": "cand:sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p01.png",
+          "media_id": null,
+          "filename": "Deliverable_2_p01.png",
+          "orig_name": "Deliverable_2_p01.png",
+          "src": "./candidates/sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p01.png",
+          "mime": "image/png",
+          "bytes": 78206,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p03.png",
+          "media_id": null,
+          "filename": "Deliverable_2_p03.png",
+          "orig_name": "Deliverable_2_p03.png",
+          "src": "./candidates/sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p03.png",
+          "mime": "image/png",
+          "bytes": 67065,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 3 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p05.png",
+          "media_id": null,
+          "filename": "Deliverable_2_p05.png",
+          "orig_name": "Deliverable_2_p05.png",
+          "src": "./candidates/sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p05.png",
+          "mime": "image/png",
+          "bytes": 113894,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 5 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p07.png",
+          "media_id": null,
+          "filename": "Deliverable_2_p07.png",
+          "orig_name": "Deliverable_2_p07.png",
+          "src": "./candidates/sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p07.png",
+          "mime": "image/png",
+          "bytes": 112930,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 7 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p09.png",
+          "media_id": null,
+          "filename": "Deliverable_2_p09.png",
+          "orig_name": "Deliverable_2_p09.png",
+          "src": "./candidates/sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p09.png",
+          "mime": "image/png",
+          "bytes": 78428,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 9 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p11.png",
+          "media_id": null,
+          "filename": "Deliverable_2_p11.png",
+          "orig_name": "Deliverable_2_p11.png",
+          "src": "./candidates/sts-3020-issue-advocacy-deliverable-2-transportation-impact/Deliverable_2_p11.png",
+          "mime": "image/png",
+          "bytes": 71352,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 11 — check for figures/plots & crop"
         }
       ]
     },
@@ -544,7 +1055,7 @@
           "mime": "image/jpeg",
           "bytes": 555571,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "20260114 102610"
         }
       ]
@@ -580,18 +1091,6 @@
           "src": "/media/Scan_2017-03-21_23.55.39.jpg",
           "mime": "image/jpeg",
           "bytes": 367399,
-          "is_current_cover": false,
-          "tier": "low",
-          "notes": "Scanned field appendix"
-        },
-        {
-          "id": "media:124",
-          "media_id": 124,
-          "filename": "Scan_2017-03-09_11.21.52.jpg",
-          "orig_name": "Scan_2017-03-09_11.21.52.jpg",
-          "src": "/media/Scan_2017-03-09_11.21.52.jpg",
-          "mime": "image/jpeg",
-          "bytes": 335688,
           "is_current_cover": false,
           "tier": "low",
           "notes": "Scanned field appendix"
@@ -666,7 +1165,7 @@
           "mime": "image/png",
           "bytes": 19149,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "high",
           "notes": "Lab 4 — 120v hysteresis"
         },
         {
@@ -678,7 +1177,7 @@
           "mime": "image/png",
           "bytes": 19611,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "high",
           "notes": "Lab 4 — 120v resistive hysteresis"
         },
         {
@@ -690,7 +1189,7 @@
           "mime": "image/png",
           "bytes": 22001,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "high",
           "notes": "Lab 4 — 80v current"
         },
         {
@@ -716,6 +1215,126 @@
           "is_current_cover": false,
           "tier": "high",
           "notes": "Lab 10 — Lab10Graph v2"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p01.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p01.png",
+          "orig_name": "Lab10_Report_p01.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p01.png",
+          "mime": "image/png",
+          "bytes": 83121,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p02.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p02.png",
+          "orig_name": "Lab10_Report_p02.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p02.png",
+          "mime": "image/png",
+          "bytes": 229570,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 2 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p03.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p03.png",
+          "orig_name": "Lab10_Report_p03.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p03.png",
+          "mime": "image/png",
+          "bytes": 211384,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 3 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p04.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p04.png",
+          "orig_name": "Lab10_Report_p04.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p04.png",
+          "mime": "image/png",
+          "bytes": 202085,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 4 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p05.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p05.png",
+          "orig_name": "Lab10_Report_p05.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p05.png",
+          "mime": "image/png",
+          "bytes": 141483,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 5 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p06.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p06.png",
+          "orig_name": "Lab10_Report_p06.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p06.png",
+          "mime": "image/png",
+          "bytes": 120829,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 6 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p07.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p07.png",
+          "orig_name": "Lab10_Report_p07.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p07.png",
+          "mime": "image/png",
+          "bytes": 110418,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 7 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p08.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p08.png",
+          "orig_name": "Lab10_Report_p08.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p08.png",
+          "mime": "image/png",
+          "bytes": 400697,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 8 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p09.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p09.png",
+          "orig_name": "Lab10_Report_p09.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p09.png",
+          "mime": "image/png",
+          "bytes": 729839,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 9 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-3251-electric-machines-labs-1-10/Lab10_Report_p10.png",
+          "media_id": null,
+          "filename": "Lab10_Report_p10.png",
+          "orig_name": "Lab10_Report_p10.png",
+          "src": "./candidates/ece-3251-electric-machines-labs-1-10/Lab10_Report_p10.png",
+          "mime": "image/png",
+          "bytes": 244296,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 10 — check for figures/plots & crop"
         }
       ]
     },
@@ -736,7 +1355,7 @@
           "bytes": 1027619,
           "is_current_cover": true,
           "tier": "high",
-          "notes": "Current cover"
+          "notes": "Approved published cover"
         },
         {
           "id": "media:75",
@@ -747,7 +1366,7 @@
           "mime": "image/jpeg",
           "bytes": 166866,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "20250417 132716"
         },
         {
@@ -759,7 +1378,7 @@
           "mime": "image/jpeg",
           "bytes": 211091,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "20250417 142512"
         },
         {
@@ -771,7 +1390,7 @@
           "mime": "image/jpeg",
           "bytes": 242081,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "20250417 151947"
         },
         {
@@ -783,8 +1402,104 @@
           "mime": "image/jpeg",
           "bytes": 206187,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "Power measurement"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p01.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p01.png",
+          "orig_name": "HW8_Solar_p01.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p01.png",
+          "mime": "image/png",
+          "bytes": 306764,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p02.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p02.png",
+          "orig_name": "HW8_Solar_p02.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p02.png",
+          "mime": "image/png",
+          "bytes": 101654,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 2 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p03.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p03.png",
+          "orig_name": "HW8_Solar_p03.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p03.png",
+          "mime": "image/png",
+          "bytes": 108938,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 3 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p04.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p04.png",
+          "orig_name": "HW8_Solar_p04.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p04.png",
+          "mime": "image/png",
+          "bytes": 384200,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 4 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p05.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p05.png",
+          "orig_name": "HW8_Solar_p05.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p05.png",
+          "mime": "image/png",
+          "bytes": 57426,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 5 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p06.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p06.png",
+          "orig_name": "HW8_Solar_p06.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p06.png",
+          "mime": "image/png",
+          "bytes": 94913,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 6 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p07.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p07.png",
+          "orig_name": "HW8_Solar_p07.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p07.png",
+          "mime": "image/png",
+          "bytes": 81080,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 7 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4103-hw8-solar-cell-lab/HW8_Solar_p08.png",
+          "media_id": null,
+          "filename": "HW8_Solar_p08.png",
+          "orig_name": "HW8_Solar_p08.png",
+          "src": "./candidates/ece-4103-hw8-solar-cell-lab/HW8_Solar_p08.png",
+          "mime": "image/png",
+          "bytes": 83465,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 8 — check for figures/plots & crop"
         }
       ]
     },
@@ -806,6 +1521,78 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:ece-3103-solid-state-devices-problem-sets/HW1_p01.png",
+          "media_id": null,
+          "filename": "HW1_p01.png",
+          "orig_name": "HW1_p01.png",
+          "src": "./candidates/ece-3103-solid-state-devices-problem-sets/HW1_p01.png",
+          "mime": "image/png",
+          "bytes": 118372,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (HW1_p01.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:ece-3103-solid-state-devices-problem-sets/HW1_p03.png",
+          "media_id": null,
+          "filename": "HW1_p03.png",
+          "orig_name": "HW1_p03.png",
+          "src": "./candidates/ece-3103-solid-state-devices-problem-sets/HW1_p03.png",
+          "mime": "image/png",
+          "bytes": 129816,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (HW1_p03.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:ece-3103-solid-state-devices-problem-sets/HW1_p05.png",
+          "media_id": null,
+          "filename": "HW1_p05.png",
+          "orig_name": "HW1_p05.png",
+          "src": "./candidates/ece-3103-solid-state-devices-problem-sets/HW1_p05.png",
+          "mime": "image/png",
+          "bytes": 69028,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (HW1_p05.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:ece-3103-solid-state-devices-problem-sets/HW9_p01.png",
+          "media_id": null,
+          "filename": "HW9_p01.png",
+          "orig_name": "HW9_p01.png",
+          "src": "./candidates/ece-3103-solid-state-devices-problem-sets/HW9_p01.png",
+          "mime": "image/png",
+          "bytes": 375318,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (HW9_p01.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:ece-3103-solid-state-devices-problem-sets/HW9_p02.png",
+          "media_id": null,
+          "filename": "HW9_p02.png",
+          "orig_name": "HW9_p02.png",
+          "src": "./candidates/ece-3103-solid-state-devices-problem-sets/HW9_p02.png",
+          "mime": "image/png",
+          "bytes": 326974,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (HW9_p02.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:ece-3103-solid-state-devices-problem-sets/HW9_p03.png",
+          "media_id": null,
+          "filename": "HW9_p03.png",
+          "orig_name": "HW9_p03.png",
+          "src": "./candidates/ece-3103-solid-state-devices-problem-sets/HW9_p03.png",
+          "mime": "image/png",
+          "bytes": 274037,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (HW9_p03.png) — likely text/code/table"
         }
       ]
     },
@@ -837,7 +1624,7 @@
           "mime": "image/png",
           "bytes": 194577,
           "is_current_cover": false,
-          "tier": "medium",
+          "tier": "high",
           "notes": "matched load experimental simulation"
         },
         {
@@ -849,7 +1636,7 @@
           "mime": "image/png",
           "bytes": 185865,
           "is_current_cover": false,
-          "tier": "medium",
+          "tier": "high",
           "notes": "oc experimental simulation"
         },
         {
@@ -861,7 +1648,7 @@
           "mime": "image/png",
           "bytes": 184575,
           "is_current_cover": false,
-          "tier": "medium",
+          "tier": "high",
           "notes": "sc experimental simulation"
         }
       ]
@@ -883,7 +1670,7 @@
           "bytes": 899860,
           "is_current_cover": true,
           "tier": "high",
-          "notes": "Current cover"
+          "notes": "Approved published cover"
         },
         {
           "id": "media:11",
@@ -894,7 +1681,7 @@
           "mime": "image/png",
           "bytes": 3392163,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "high",
           "notes": "70 hatch 30 power single pass 20X"
         },
         {
@@ -906,7 +1693,7 @@
           "mime": "image/png",
           "bytes": 3686274,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "high",
           "notes": "70 hatch 30 power single pass 50X"
         },
         {
@@ -918,7 +1705,7 @@
           "mime": "image/png",
           "bytes": 3219930,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "high",
           "notes": "70 hatch 70 power single pass 20X"
         },
         {
@@ -930,8 +1717,32 @@
           "mime": "image/png",
           "bytes": 3440817,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "high",
           "notes": "85 hatch 10 power single pass 50X above debond EDF"
+        },
+        {
+          "id": "cand:ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res/Research_Report_p01.png",
+          "media_id": null,
+          "filename": "Research_Report_p01.png",
+          "orig_name": "Research_Report_p01.png",
+          "src": "./candidates/ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res/Research_Report_p01.png",
+          "mime": "image/png",
+          "bytes": 201267,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res/Research_Report_p02.png",
+          "media_id": null,
+          "filename": "Research_Report_p02.png",
+          "orig_name": "Research_Report_p02.png",
+          "src": "./candidates/ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res/Research_Report_p02.png",
+          "mime": "image/png",
+          "bytes": 475408,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 2 — check for figures/plots & crop"
         }
       ]
     },
@@ -941,20 +1752,7 @@
       "domain": "research-lab",
       "featured": false,
       "cover": "",
-      "candidates": [
-        {
-          "id": "media:114",
-          "media_id": 114,
-          "filename": "beach-clean-up-lesson.png",
-          "orig_name": "beach-clean-up-lesson.png",
-          "src": "/media/beach-clean-up-lesson.png",
-          "mime": "image/png",
-          "bytes": 161921,
-          "is_current_cover": false,
-          "tier": "low",
-          "notes": "Beach clean-up lesson plan"
-        }
-      ]
+      "candidates": []
     },
     {
       "slug": "aes-energy-startup-longitudinal-database",
@@ -998,6 +1796,90 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:ai-safety-hackathon-2026/Incident_Deck_p01.png",
+          "media_id": null,
+          "filename": "Incident_Deck_p01.png",
+          "orig_name": "Incident_Deck_p01.png",
+          "src": "./candidates/ai-safety-hackathon-2026/Incident_Deck_p01.png",
+          "mime": "image/png",
+          "bytes": 46257,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:ai-safety-hackathon-2026/Incident_Deck_p03.png",
+          "media_id": null,
+          "filename": "Incident_Deck_p03.png",
+          "orig_name": "Incident_Deck_p03.png",
+          "src": "./candidates/ai-safety-hackathon-2026/Incident_Deck_p03.png",
+          "mime": "image/png",
+          "bytes": 61026,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 3 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ai-safety-hackathon-2026/Incident_Deck_p05.png",
+          "media_id": null,
+          "filename": "Incident_Deck_p05.png",
+          "orig_name": "Incident_Deck_p05.png",
+          "src": "./candidates/ai-safety-hackathon-2026/Incident_Deck_p05.png",
+          "mime": "image/png",
+          "bytes": 102218,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 5 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ai-safety-hackathon-2026/Incident_Deck_p07.png",
+          "media_id": null,
+          "filename": "Incident_Deck_p07.png",
+          "orig_name": "Incident_Deck_p07.png",
+          "src": "./candidates/ai-safety-hackathon-2026/Incident_Deck_p07.png",
+          "mime": "image/png",
+          "bytes": 75941,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 7 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ai-safety-hackathon-2026/Incident_Deck_p09.png",
+          "media_id": null,
+          "filename": "Incident_Deck_p09.png",
+          "orig_name": "Incident_Deck_p09.png",
+          "src": "./candidates/ai-safety-hackathon-2026/Incident_Deck_p09.png",
+          "mime": "image/png",
+          "bytes": 169013,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 9 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ai-safety-hackathon-2026/Incident_Deck_p11.png",
+          "media_id": null,
+          "filename": "Incident_Deck_p11.png",
+          "orig_name": "Incident_Deck_p11.png",
+          "src": "./candidates/ai-safety-hackathon-2026/Incident_Deck_p11.png",
+          "mime": "image/png",
+          "bytes": 82367,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 11 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ai-safety-hackathon-2026/Incident_Deck_p13.png",
+          "media_id": null,
+          "filename": "Incident_Deck_p13.png",
+          "orig_name": "Incident_Deck_p13.png",
+          "src": "./candidates/ai-safety-hackathon-2026/Incident_Deck_p13.png",
+          "mime": "image/png",
+          "bytes": 76036,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 13 — check for figures/plots & crop"
         }
       ]
     },
@@ -1018,7 +1900,7 @@
           "bytes": 37766,
           "is_current_cover": true,
           "tier": "high",
-          "notes": "Current cover"
+          "notes": "Approved published cover"
         }
       ]
     },
@@ -1046,7 +1928,7 @@
           "mime": "image/jpeg",
           "bytes": 253764,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "2b"
         },
         {
@@ -1058,7 +1940,7 @@
           "mime": "image/jpeg",
           "bytes": 88569,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "2b problem"
         },
         {
@@ -1070,7 +1952,7 @@
           "mime": "image/jpeg",
           "bytes": 109832,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "4A"
         },
         {
@@ -1082,8 +1964,80 @@
           "mime": "image/jpeg",
           "bytes": 212178,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "4b"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-1/APMA3100_P1_p01.png",
+          "media_id": null,
+          "filename": "APMA3100_P1_p01.png",
+          "orig_name": "APMA3100_P1_p01.png",
+          "src": "./candidates/apma-3100-probability-project-1/APMA3100_P1_p01.png",
+          "mime": "image/png",
+          "bytes": 52070,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (APMA3100_P1_p01.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-1/APMA3100_P1_p03.png",
+          "media_id": null,
+          "filename": "APMA3100_P1_p03.png",
+          "orig_name": "APMA3100_P1_p03.png",
+          "src": "./candidates/apma-3100-probability-project-1/APMA3100_P1_p03.png",
+          "mime": "image/png",
+          "bytes": 89259,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (APMA3100_P1_p03.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-1/APMA3100_P1_p05.png",
+          "media_id": null,
+          "filename": "APMA3100_P1_p05.png",
+          "orig_name": "APMA3100_P1_p05.png",
+          "src": "./candidates/apma-3100-probability-project-1/APMA3100_P1_p05.png",
+          "mime": "image/png",
+          "bytes": 103524,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (APMA3100_P1_p05.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-1/APMA3100_P1_p07.png",
+          "media_id": null,
+          "filename": "APMA3100_P1_p07.png",
+          "orig_name": "APMA3100_P1_p07.png",
+          "src": "./candidates/apma-3100-probability-project-1/APMA3100_P1_p07.png",
+          "mime": "image/png",
+          "bytes": 88269,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (APMA3100_P1_p07.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-1/APMA3100_P1_p09.png",
+          "media_id": null,
+          "filename": "APMA3100_P1_p09.png",
+          "orig_name": "APMA3100_P1_p09.png",
+          "src": "./candidates/apma-3100-probability-project-1/APMA3100_P1_p09.png",
+          "mime": "image/png",
+          "bytes": 62357,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (APMA3100_P1_p09.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-1/APMA3100_P1_p11.png",
+          "media_id": null,
+          "filename": "APMA3100_P1_p11.png",
+          "orig_name": "APMA3100_P1_p11.png",
+          "src": "./candidates/apma-3100-probability-project-1/APMA3100_P1_p11.png",
+          "mime": "image/png",
+          "bytes": 562601,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (APMA3100_P1_p11.png) — likely text/code/table"
         }
       ]
     },
@@ -1105,6 +2059,90 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-2/APMA3100_P2_p01.png",
+          "media_id": null,
+          "filename": "APMA3100_P2_p01.png",
+          "orig_name": "APMA3100_P2_p01.png",
+          "src": "./candidates/apma-3100-probability-project-2/APMA3100_P2_p01.png",
+          "mime": "image/png",
+          "bytes": 132724,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-2/APMA3100_P2_p03.png",
+          "media_id": null,
+          "filename": "APMA3100_P2_p03.png",
+          "orig_name": "APMA3100_P2_p03.png",
+          "src": "./candidates/apma-3100-probability-project-2/APMA3100_P2_p03.png",
+          "mime": "image/png",
+          "bytes": 107129,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 3 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-2/APMA3100_P2_p05.png",
+          "media_id": null,
+          "filename": "APMA3100_P2_p05.png",
+          "orig_name": "APMA3100_P2_p05.png",
+          "src": "./candidates/apma-3100-probability-project-2/APMA3100_P2_p05.png",
+          "mime": "image/png",
+          "bytes": 142561,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 5 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-2/APMA3100_P2_p07.png",
+          "media_id": null,
+          "filename": "APMA3100_P2_p07.png",
+          "orig_name": "APMA3100_P2_p07.png",
+          "src": "./candidates/apma-3100-probability-project-2/APMA3100_P2_p07.png",
+          "mime": "image/png",
+          "bytes": 145744,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 7 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-2/APMA3100_P2_p09.png",
+          "media_id": null,
+          "filename": "APMA3100_P2_p09.png",
+          "orig_name": "APMA3100_P2_p09.png",
+          "src": "./candidates/apma-3100-probability-project-2/APMA3100_P2_p09.png",
+          "mime": "image/png",
+          "bytes": 145828,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 9 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-2/APMA3100_P2_p11.png",
+          "media_id": null,
+          "filename": "APMA3100_P2_p11.png",
+          "orig_name": "APMA3100_P2_p11.png",
+          "src": "./candidates/apma-3100-probability-project-2/APMA3100_P2_p11.png",
+          "mime": "image/png",
+          "bytes": 153977,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 11 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:apma-3100-probability-project-2/APMA3100_P2_p13.png",
+          "media_id": null,
+          "filename": "APMA3100_P2_p13.png",
+          "orig_name": "APMA3100_P2_p13.png",
+          "src": "./candidates/apma-3100-probability-project-2/APMA3100_P2_p13.png",
+          "mime": "image/png",
+          "bytes": 145727,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 13 — check for figures/plots & crop"
         }
       ]
     },
@@ -1126,6 +2164,18 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:ce-4610-hw3-smart-communities-dataset/Week_3_p01.png",
+          "media_id": null,
+          "filename": "Week_3_p01.png",
+          "orig_name": "Week_3_p01.png",
+          "src": "./candidates/ce-4610-hw3-smart-communities-dataset/Week_3_p01.png",
+          "mime": "image/png",
+          "bytes": 233477,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (Week_3_p01.png) — likely text/code/table"
         }
       ]
     },
@@ -1163,6 +2213,18 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:ece-2410-intro-to-ml-final-project/Project_Summary_p01.png",
+          "media_id": null,
+          "filename": "Project_Summary_p01.png",
+          "orig_name": "Project_Summary_p01.png",
+          "src": "./candidates/ece-2410-intro-to-ml-final-project/Project_Summary_p01.png",
+          "mime": "image/png",
+          "bytes": 154543,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (Project_Summary_p01.png) — likely text/code/table"
         }
       ]
     },
@@ -1192,6 +2254,102 @@
           "is_current_cover": true,
           "tier": "high",
           "notes": "Current cover"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p01.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p01.png",
+          "orig_name": "Paper_Pres_p01.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p01.png",
+          "mime": "image/png",
+          "bytes": 100568,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "PDF page 1 (likely title/text) — review or skip"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p03.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p03.png",
+          "orig_name": "Paper_Pres_p03.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p03.png",
+          "mime": "image/png",
+          "bytes": 156337,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 3 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p05.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p05.png",
+          "orig_name": "Paper_Pres_p05.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p05.png",
+          "mime": "image/png",
+          "bytes": 97935,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 5 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p07.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p07.png",
+          "orig_name": "Paper_Pres_p07.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p07.png",
+          "mime": "image/png",
+          "bytes": 199401,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 7 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p09.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p09.png",
+          "orig_name": "Paper_Pres_p09.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p09.png",
+          "mime": "image/png",
+          "bytes": 263712,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 9 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p11.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p11.png",
+          "orig_name": "Paper_Pres_p11.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p11.png",
+          "mime": "image/png",
+          "bytes": 121329,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 11 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p13.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p13.png",
+          "orig_name": "Paper_Pres_p13.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p13.png",
+          "mime": "image/png",
+          "bytes": 113462,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 13 — check for figures/plots & crop"
+        },
+        {
+          "id": "cand:ece-4501-hw-co-design-for-ml/Paper_Pres_p15.png",
+          "media_id": null,
+          "filename": "Paper_Pres_p15.png",
+          "orig_name": "Paper_Pres_p15.png",
+          "src": "./candidates/ece-4501-hw-co-design-for-ml/Paper_Pres_p15.png",
+          "mime": "image/png",
+          "bytes": 319866,
+          "is_current_cover": false,
+          "tier": "medium",
+          "notes": "Extracted PDF page 15 — check for figures/plots & crop"
         }
       ]
     },
@@ -1212,7 +2370,7 @@
           "bytes": 270669,
           "is_current_cover": true,
           "tier": "high",
-          "notes": "Current cover"
+          "notes": "Approved published cover"
         },
         {
           "id": "media:100",
@@ -1223,7 +2381,7 @@
           "mime": "image/jpeg",
           "bytes": 273512,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "Module 4 project build"
         },
         {
@@ -1235,8 +2393,32 @@
           "mime": "image/jpeg",
           "bytes": 220716,
           "is_current_cover": false,
-          "tier": "uncertain",
+          "tier": "medium",
           "notes": "Module 4 project build"
+        },
+        {
+          "id": "cand:egr-125-intro-engineering-final-exam/Module4_Code_p01.png",
+          "media_id": null,
+          "filename": "Module4_Code_p01.png",
+          "orig_name": "Module4_Code_p01.png",
+          "src": "./candidates/egr-125-intro-engineering-final-exam/Module4_Code_p01.png",
+          "mime": "image/png",
+          "bytes": 105950,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (Module4_Code_p01.png) — likely text/code/table"
+        },
+        {
+          "id": "cand:egr-125-intro-engineering-final-exam/Module4_Code_p02.png",
+          "media_id": null,
+          "filename": "Module4_Code_p02.png",
+          "orig_name": "Module4_Code_p02.png",
+          "src": "./candidates/egr-125-intro-engineering-final-exam/Module4_Code_p02.png",
+          "mime": "image/png",
+          "bytes": 343287,
+          "is_current_cover": false,
+          "tier": "low",
+          "notes": "Extracted PDF page (Module4_Code_p02.png) — likely text/code/table"
         }
       ]
     },

@@ -181,7 +181,7 @@ function pState(slug) {
 function getProject(slug) { return manifest.projects.find(p => p.slug === slug); }
 function resolveSrc(c) {
   if (!c) return '';
-  if (c.src.startsWith('http') || c.src.startsWith('data:')) return c.src;
+  if (c.src.startsWith('http') || c.src.startsWith('data:') || c.src.startsWith('./') || c.src.startsWith('candidates/')) return c.src;
   const base = manifest.media_base_url || '';
   return base + c.src;
 }
