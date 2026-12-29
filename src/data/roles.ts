@@ -358,9 +358,15 @@ export const AWARDS: Role[] = ROLES.filter((r) => r.kind === "Award" || r.kind =
 
 export const EDUCATION: Education[] = [
 	{
-		institution: "University of Virginia — B.S. in Electrical & Computer Engineering",
+		institution: "University of Virginia — M.E. Electrical Engineering (Matriculation Fall 2027)",
+		from: "Fall 2027",
+		to: "Expected May 2028",
+		current: false,
+	},
+	{
+		institution: "University of Virginia — B.S. Electrical Engineering",
 		from: "Fall 2024",
-		to: "Fall 2026",
+		to: "Expected May 2027",
 		current: true,
 	},
 	{
@@ -370,8 +376,8 @@ export const EDUCATION: Education[] = [
 		current: false,
 	},
 	{
-		institution: "Wayne State University — Undergraduate Coursework (no degree)",
-		from: "Winter 2017",
+		institution: "Wayne State University — B.S. in Environmental Science & Public Health (no degree)",
+		from: "Fall 2016",
 		to: "Winter 2019",
 		current: false,
 	},
