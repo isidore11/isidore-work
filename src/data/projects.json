@@ -66,7 +66,7 @@
 	},
 	{
 		"slug": "ai-safety-hackathon-2026",
-		"name": "AI Safety Hackathon 2026 â€” Incident Analysis & Eval",
+		"name": "AI Safety Hackathon 2026 — Incident Analysis & Eval",
 		"date": "2026-11-26",
 		"domain": "software-data",
 		"category": "Personal",
@@ -97,7 +97,7 @@
 	},
 	{
 		"slug": "sts-4500-capstone-thesis",
-		"name": "STS 4500 capstone thesis (engineering ethics)",
+		"name": "Engineering Ethics Capstone Thesis",
 		"date": "2026-09-15",
 		"domain": "policy-writing",
 		"category": "School",
@@ -135,7 +135,7 @@
 	},
 	{
 		"slug": "ce-4610-hw3-smart-communities-dataset",
-		"name": "CE 4610 HW3 - smart-communities dataset notebook and report",
+		"name": "Smart Communities Dataset Analysis & Notebook",
 		"date": "2026-09-13",
 		"domain": "software-data",
 		"category": "School",
@@ -177,7 +177,7 @@
 		"domain": "software-data",
 		"category": "School",
 		"audience": "UVA",
-		"effort": "",
+		"effort": "Medium-High",
 		"timeHours": "",
 		"summary": "Graduate-level co-design for machine learning: learning types, supervised learning, neural nets, CNNs, training and representative network architectures; HW1 plus auto-generated lecture concept maps.",
 		"hasVisuals": true,
@@ -202,7 +202,8 @@
 		"status": "In progress",
 		"deliverables": [
 			"HW1",
-			"8 lecture concept maps"
+			"8 lecture concept maps",
+			"ECE4501_Paper_Presentation_LaRocco_zdn5uf.pdf"
 		],
 		"tools": [
 			"Python",
@@ -216,15 +217,16 @@
 		"domain": "policy-writing",
 		"category": "School",
 		"audience": "UVA",
-		"effort": "",
+		"effort": "High",
 		"timeHours": "",
 		"summary": "CE 4610 final project combining pulsed coherent radar hardware (XM125), embedded signal processing, and field evaluation into a privacy-first micro-mobility traffic counter.",
 		"hasVisuals": false,
 		"tags": [
 			"smart-cities",
-			"research-synthesis",
-			"policy-analysis",
-			"technical-writing"
+			"radar",
+			"embedded-systems",
+			"micro-mobility",
+			"privacy"
 		],
 		"assets": [],
 		"course": "CE 4610",
@@ -233,16 +235,20 @@
 		"kind": "Coursework",
 		"status": "In progress",
 		"deliverables": [
-			"HPRC initiatives briefing (draft V10)"
+			"TallyHoo_Pitch_Deck.pdf",
+			"CE4610_Final_Project_Final_Presentation_LaRocco.pdf",
+			"XM125 pulsed coherent radar prototype"
 		],
 		"tools": [
-			"Word",
-			"Google Docs"
+			"XM125 Radar",
+			"Python",
+			"Embedded C",
+			"Signal Processing"
 		]
 	},
 	{
 		"slug": "sts-4500-prospectus-critique",
-		"name": "STS 4500 prospectus critique of a peer's thesis prospectus",
+		"name": "Peer Thesis Prospectus Critique (STS 4500)",
 		"date": "2026-09-03",
 		"domain": "policy-writing",
 		"category": "School",
@@ -270,7 +276,7 @@
 	},
 	{
 		"slug": "ce-4610-hw2-intelligent-cities-index",
-		"name": "CE 4610 HW2 - Intelligent Cities Index 2026 review",
+		"name": "Intelligent Cities Index 2026 Review",
 		"date": "2026-09-01",
 		"domain": "policy-writing",
 		"category": "School",
@@ -400,7 +406,7 @@
 		"audience": "Internship employer (AES)",
 		"effort": "Medium-High",
 		"timeHours": "10-20",
-		"summary": "Interactive D3/Plotly dashboard profiling energy-sector startups by funding, stage, and sector. Rebuilt here with entirely synthetic data.",
+		"summary": "Interactive D3/Plotly dashboard profiling energy-sector startups by funding stage and founder movement. Rebuilt here with entirely synthetic placeholder data (sectors hidden).",
 		"hasVisuals": true,
 		"tags": [
 			"d3",
@@ -418,7 +424,18 @@
 		"cover": "/projects/american-energy-society-energy-startups-dashboard/cover.svg",
 		"body": "<h2>Problem</h2>\n<p>Energy-sector analysts needed an interactive way to explore startups across funding stage, sector, and geography without manually slicing spreadsheets.</p>\n<h2>Specific Role</h2>\n<p>Built the interactive visualization layer using D3.js and Plotly, and prepared a standalone public demo backed by synthetic data so the interface could be showcased without exposing proprietary employer records.</p>\n<h2>Trade-offs</h2>\n<p>Replaced live internal datasets with synthetic records to preserve confidentiality while retaining realistic filtering, hover details, and comparative layouts.</p>\n<h2>Proof of Work</h2>\n<p>Interactive D3/Plotly dashboard profiling energy startups by funding, stage, and sector, paired with the published preview artwork on this page.</p>\n<h2>Outcomes</h2>\n<p>Delivered a reusable, browser-based exploration tool demonstrating data-pipeline and interactive visualization skills for energy-tech research.</p>",
 		"org": "Internship employer (AES)",
-		"kind": "Work"
+		"kind": "Work",
+		"status": "Complete",
+		"deliverables": [
+			"Interactive D3/Plotly demo (aes_dummy_dashboard.html)",
+			"Sankey, bar, and US flow map views (synthetic data)"
+		],
+		"tools": [
+			"D3.js",
+			"Plotly",
+			"JavaScript",
+			"HTML/CSS"
+		]
 	},
 	{
 		"slug": "aes-research-data-documentation-and-onboarding",
@@ -558,7 +575,7 @@
 	},
 	{
 		"slug": "sts-3020-course-paper-final-research-paper",
-		"name": "STS 3020 Course Paper - Final Research Paper (SMR policy)",
+		"name": "Small Modular Reactor (SMR) Nuclear Policy Research Paper",
 		"date": "2026-05-03",
 		"domain": "policy-writing",
 		"category": "School",
@@ -616,28 +633,6 @@
 		]
 	},
 	{
-		"slug": "ece-3250-individual-research-report",
-		"name": "ECE 3250 Individual Research Report",
-		"date": "2026-04-24",
-		"domain": "power-energy",
-		"category": "School",
-		"audience": "Course instructor",
-		"effort": "Medium",
-		"timeHours": "8",
-		"summary": "Individual research report on an electromechanical energy-conversion topic.",
-		"hasVisuals": false,
-		"tags": [
-			"power",
-			"research",
-			"writing"
-		],
-		"assets": [],
-		"course": "ECE 3250",
-		"term": "2026 Spring",
-		"org": "Course instructor",
-		"kind": "Coursework"
-	},
-	{
 		"slug": "ece-3250-research-project-advanced-transmission-grid-reliabi",
 		"name": "Transmission Grid Reliability Research",
 		"date": "2026-04-19",
@@ -667,97 +662,8 @@
 		"kind": "Coursework"
 	},
 	{
-		"slug": "sts-3020-course-paper-presentation-poster",
-		"name": "Modular Nuclear Power Regulation Poster & Talk",
-		"date": "2026-04-13",
-		"domain": "policy-writing",
-		"category": "School",
-		"audience": "Course instructor / peers",
-		"effort": "Medium",
-		"timeHours": "8",
-		"summary": "Presentation and poster: accelerating nuclear power through modular regulation.",
-		"hasVisuals": true,
-		"tags": [
-			"policy",
-			"nuclear",
-			"poster"
-		],
-		"assets": [
-			{
-				"type": "image",
-				"src": "/projects/sts-3020-course-paper-presentation-poster/student-pwr.gif",
-				"caption": "student pwr"
-			},
-			{
-				"type": "pdf",
-				"src": "/projects/sts-3020-course-paper-presentation-poster/poster.pdf",
-				"caption": "poster"
-			}
-		],
-		"course": "STS 3020",
-		"term": "2026 Spring",
-		"org": "Course instructor / peers",
-		"kind": "Coursework"
-	},
-	{
-		"slug": "sts-3020-policy-memo-4",
-		"name": "Policy Memo: Health Agencies & Public Trust",
-		"date": "2026-04-05",
-		"domain": "policy-writing",
-		"category": "School",
-		"audience": "Course instructor",
-		"effort": "Medium",
-		"timeHours": "6",
-		"summary": "Policy memo on health agencies and rebuilding public confidence.",
-		"hasVisuals": true,
-		"tags": [
-			"policy",
-			"public-health",
-			"writing"
-		],
-		"assets": [
-			{
-				"type": "pdf",
-				"src": "/projects/sts-3020-policy-memo-4/2025-ReadyOrNot-FINALr.pdf",
-				"caption": "2025 ReadyOrNot FINALr"
-			}
-		],
-		"course": "STS 3020",
-		"term": "2026 Spring",
-		"org": "Course instructor",
-		"kind": "Coursework"
-	},
-	{
-		"slug": "sts-3020-issue-advocacy-deliverable-4-impact-assembly-reflec",
-		"name": "IMPACT Assembly Advocacy Reflections",
-		"date": "2026-03-29",
-		"domain": "policy-writing",
-		"category": "School",
-		"audience": "Course instructor / group",
-		"effort": "Low",
-		"timeHours": "2",
-		"summary": "Reflections on the IMPACT assembly and the issue-advocacy campaign outcome.",
-		"hasVisuals": true,
-		"tags": [
-			"policy",
-			"advocacy",
-			"reflection"
-		],
-		"assets": [
-			{
-				"type": "pdf",
-				"src": "/projects/sts-3020-issue-advocacy-deliverable-4-impact-assembly-reflec/IMPACT_March_9_Follow_up.pdf",
-				"caption": "IMPACT March 9 Follow up"
-			}
-		],
-		"course": "STS 3020",
-		"term": "2026 Spring",
-		"org": "Course instructor / group",
-		"kind": "Coursework"
-	},
-	{
 		"slug": "sts-3020-issue-advocacy-deliverable-2-transportation-impact",
-		"name": "Transportation IMPACT Advocacy Brief",
+		"name": "Transportation IMPACT Advocacy Briefing & Reflections",
 		"date": "2026-03-01",
 		"domain": "policy-writing",
 		"category": "School",
@@ -812,114 +718,8 @@
 		"kind": "Coursework"
 	},
 	{
-		"slug": "sts-3020-policy-memo-3",
-		"name": "Policy Memo: NSF Indirect Research Costs",
-		"date": "2026-02-22",
-		"domain": "policy-writing",
-		"category": "School",
-		"audience": "Course instructor",
-		"effort": "Medium",
-		"timeHours": "6",
-		"summary": "Policy memo on NSF indirect-cost rates and federal research funding.",
-		"hasVisuals": false,
-		"tags": [
-			"policy",
-			"research-funding",
-			"writing"
-		],
-		"assets": [],
-		"course": "STS 3020",
-		"term": "2026 Spring",
-		"org": "Course instructor",
-		"kind": "Coursework"
-	},
-	{
-		"slug": "sts-3020-course-paper-problem-statement",
-		"name": "SMR Nuclear Regulation Problem Statement",
-		"date": "2026-02-18",
-		"domain": "policy-writing",
-		"category": "School",
-		"audience": "Course instructor",
-		"effort": "Medium",
-		"timeHours": "8",
-		"summary": "Problem statement framing SMR nuclear regulation as the course-paper research question.",
-		"hasVisuals": true,
-		"tags": [
-			"policy",
-			"nuclear",
-			"smr"
-		],
-		"assets": [
-			{
-				"type": "pdf",
-				"src": "/projects/sts-3020-course-paper-problem-statement/World_Bank_Group_Annual_Report_2025.pdf",
-				"caption": "World Bank Group Annual Report 2025"
-			}
-		],
-		"course": "STS 3020",
-		"term": "2026 Spring",
-		"org": "Course instructor",
-		"kind": "Coursework"
-	},
-	{
-		"slug": "sts-3020-issue-advocacy-deliverable-1-virginia-transit-prese",
-		"name": "Virginia Transit (CAT) Advocacy Briefing",
-		"date": "2026-02-08",
-		"domain": "policy-writing",
-		"category": "School",
-		"audience": "Course instructor / group",
-		"effort": "Medium",
-		"timeHours": "8",
-		"summary": "Issue-advocacy presentation and summary on Virginia transit (Charlottesville Area Transit).",
-		"hasVisuals": true,
-		"tags": [
-			"policy",
-			"transit",
-			"advocacy"
-		],
-		"assets": [
-			{
-				"type": "pdf",
-				"src": "/projects/sts-3020-issue-advocacy-deliverable-1-virginia-transit-prese/Deliverable_1_presentation_Transportation.pdf",
-				"caption": "Deliverable 1 presentation Transportation"
-			}
-		],
-		"course": "STS 3020",
-		"term": "2026 Spring",
-		"org": "Course instructor / group",
-		"kind": "Coursework"
-	},
-	{
-		"slug": "sts-3020-policy-memo-2",
-		"name": "STS 3020 Policy Memo #2 (sustainable development / STI)",
-		"date": "2026-02-01",
-		"domain": "policy-writing",
-		"category": "School",
-		"audience": "Course instructor",
-		"effort": "Medium",
-		"timeHours": "6",
-		"summary": "Policy memo on sustainable development and science-technology-innovation (STI) strategy.",
-		"hasVisuals": true,
-		"tags": [
-			"policy",
-			"sustainability",
-			"writing"
-		],
-		"assets": [
-			{
-				"type": "pdf",
-				"src": "/projects/sts-3020-policy-memo-2/The-Sustainable-Development-Goals-Report-2025.pdf",
-				"caption": "The Sustainable Development Goals Report 2025"
-			}
-		],
-		"course": "STS 3020",
-		"term": "2026 Spring",
-		"org": "Course instructor",
-		"kind": "Coursework"
-	},
-	{
 		"slug": "ece-3251-electric-machines-labs-1-10",
-		"name": "ECE 3251 Electric Machines and Transformers - Labs 1-10",
+		"name": "Electric Machines & Transformers Labs (1-10)",
 		"date": "2026-01-29",
 		"domain": "power-energy",
 		"category": "School",
@@ -1025,14 +825,14 @@
 	},
 	{
 		"slug": "sts-3020-policy-memo-1",
-		"name": "STS 3020 Policy Memo #1",
+		"name": "Science & Technology Policy Memos (Series of 4)",
 		"date": "2026-01-15",
 		"domain": "policy-writing",
 		"category": "School",
 		"audience": "Course instructor",
 		"effort": "Medium",
 		"timeHours": "6",
-		"summary": "Science-and-technology policy memo analyzing a current federal policy question.",
+		"summary": "Series of four policy memos covering sustainable development and STI, NSF indirect research costs, health agencies and public trust, and federal science policy.",
 		"hasVisuals": true,
 		"tags": [
 			"policy",
@@ -1053,33 +853,17 @@
 		"course": "STS 3020",
 		"term": "2026 Spring",
 		"org": "Course instructor",
-		"kind": "Coursework"
-	},
-	{
-		"slug": "ece-3430-embedded-systems-final-project-video",
-		"name": "ECE 3430 Embedded Systems - Final Project Video (Team 20)",
-		"date": "2025-12-16",
-		"domain": "embedded-hw",
-		"category": "School",
-		"audience": "Course instructor",
-		"effort": "Medium-High",
-		"timeHours": "10-20",
-		"summary": "Demo video for the Team 20 embedded-systems final project.",
-		"hasVisuals": false,
-		"tags": [
-			"embedded",
-			"demo",
-			"video"
-		],
-		"assets": [],
-		"course": "ECE 3430",
-		"term": "2025 Fall",
-		"org": "Course instructor",
-		"kind": "Coursework"
+		"kind": "Coursework",
+		"deliverables": [
+			"Policy Memo #1",
+			"Policy Memo #2 (Sustainable Development / STI)",
+			"Policy Memo #3 (NSF Indirect Research Costs)",
+			"Policy Memo #4 (Health Agencies & Public Trust)"
+		]
 	},
 	{
 		"slug": "ece-2600-electronics-audio-analyzer-final-project",
-		"name": "ECE 2600 Electronics - Audio Analyzer Final Project",
+		"name": "Audio Analyzer Circuit & Enclosure",
 		"date": "2025-12-15",
 		"domain": "embedded-hw",
 		"category": "School",
@@ -1127,7 +911,7 @@
 	},
 	{
 		"slug": "ece-2700-signals-and-systems-dc-ac-converter-final-project",
-		"name": "ECE 2700 Signals & Systems - DC-AC Converter Final Project",
+		"name": "DC-AC Inverter & Signal Analysis Project",
 		"date": "2025-12-12",
 		"domain": "embedded-hw",
 		"category": "School",
@@ -1218,7 +1002,7 @@
 	},
 	{
 		"slug": "ece-2600-electronics-studios-1-8",
-		"name": "ECE 2600 Electronics - Studios 1-8 (lab activities)",
+		"name": "Analog Electronics Studio Labs (Op-Amps, Filters & MOSFETs)",
 		"date": "2025-11-23",
 		"domain": "embedded-hw",
 		"category": "School",
@@ -1316,7 +1100,7 @@
 	},
 	{
 		"slug": "ece-3209-electromagnetic-fields-labs-1-6",
-		"name": "ECE 3209 Electromagnetic Fields - Labs 1-6",
+		"name": "Electromagnetic Fields & Wave Propagation Labs (1-6)",
 		"date": "2025-08-25",
 		"domain": "research-lab",
 		"category": "School",
@@ -1535,7 +1319,7 @@
 	},
 	{
 		"slug": "ece-4103-hw8-solar-cell-lab",
-		"name": "ECE 4103 - HW8 Solar Cell Lab",
+		"name": "Solar Cell Characterization Lab",
 		"date": "2025-04-17",
 		"domain": "power-energy",
 		"category": "School",
@@ -1609,7 +1393,7 @@
 	},
 	{
 		"slug": "apma-3080-linear-algebra-project-1",
-		"name": "APMA 3080 Linear Algebra - Project 1 (MATLAB)",
+		"name": "Linear Algebra Modeling Project (MATLAB)",
 		"date": "2025-02-05",
 		"domain": "software-data",
 		"category": "School",
@@ -1631,7 +1415,7 @@
 	},
 	{
 		"slug": "ece-4103-solid-state-devices-project-1",
-		"name": "ECE 4103 Solid State Devices - Project 1 (MATLAB)",
+		"name": "Solid-State Semiconductor Modeling Project (MATLAB)",
 		"date": "2025-01-24",
 		"domain": "software-data",
 		"category": "School",
@@ -1653,7 +1437,7 @@
 	},
 	{
 		"slug": "cs-2130-computer-systems-and-org-1-labs-1-13",
-		"name": "CS 2130 Computer Systems & Org 1 - Labs 1-13 (C programming)",
+		"name": "Computer Systems & Organization Labs (C, Labs 1-13)",
 		"date": "2025-01-21",
 		"domain": "software-data",
 		"category": "School",
@@ -1814,7 +1598,7 @@
 	},
 	{
 		"slug": "apma-3100-probability-project-1",
-		"name": "APMA 3100 Probability - Project 1",
+		"name": "Probability & Simulation Project",
 		"date": "2024-10-13",
 		"domain": "software-data",
 		"category": "School",
@@ -1899,7 +1683,7 @@
 	},
 	{
 		"slug": "egr-125-intro-engineering-final-exam",
-		"name": "Intro to Engineering Final Design Project",
+		"name": "Engineering Design Final Project",
 		"date": "2024-05-02",
 		"domain": "software-data",
 		"category": "School",
@@ -2081,32 +1865,6 @@
 		]
 	},
 	{
-		"slug": "rkc-detroit-historical-canal-tour-and-tour-guide-manual",
-		"name": "RKC Detroit Historical Canal Tour & Tour Guide Manual",
-		"date": "2019-06-13",
-		"domain": "teaching-field",
-		"category": "Work",
-		"audience": "Tourists / program students",
-		"effort": "Medium-High",
-		"timeHours": "20+",
-		"summary": "Designed a historical canal tour of Detroit and wrote the accompanying tour-guide training manual.",
-		"hasVisuals": true,
-		"tags": [
-			"curriculum",
-			"writing",
-			"program-design"
-		],
-		"assets": [
-			{
-				"type": "pdf",
-				"src": "/projects/rkc-detroit-historical-canal-tour-and-tour-guide-manual/A_Detroit_Architect_s_Journal__Eastside_Venice__The_Fox_Creek_Canals.pdf",
-				"caption": "A Detroit Architect s Journal Eastside Venice The Fox Creek Canals"
-			}
-		],
-		"org": "Tourists / program students",
-		"kind": "Work"
-	},
-	{
 		"slug": "navy-mh53e-airframe-maintenance",
 		"name": "MH-53E Sea Dragon flight-critical airframe maintenance",
 		"date": "2019-04",
@@ -2219,52 +1977,6 @@
 			"PowerPoint",
 			"Word"
 		]
-	},
-	{
-		"slug": "rkc-coaching-records-and-fun-start-lesson-plans",
-		"name": "RKC Coaching Records & Fun Start Lesson Plans",
-		"date": "2018-05-10",
-		"domain": "teaching-field",
-		"category": "Work",
-		"audience": "Students / program staff",
-		"effort": "Medium",
-		"timeHours": "10",
-		"summary": "Coaching records and 'Fun Start' beginner lesson plans for a rowing program.",
-		"hasVisuals": true,
-		"tags": [
-			"coaching",
-			"lesson-plans",
-			"program-design"
-		],
-		"assets": [
-			{
-				"type": "image",
-				"src": "/projects/rkc-coaching-records-and-fun-start-lesson-plans/coaching_record.jpg",
-				"caption": "coaching record"
-			},
-			{
-				"type": "image",
-				"src": "/projects/rkc-coaching-records-and-fun-start-lesson-plans/IMG_07061_01.png",
-				"caption": "IMG 07061 01"
-			},
-			{
-				"type": "image",
-				"src": "/projects/rkc-coaching-records-and-fun-start-lesson-plans/IMG_07071_02.png",
-				"caption": "IMG 07071 02"
-			},
-			{
-				"type": "image",
-				"src": "/projects/rkc-coaching-records-and-fun-start-lesson-plans/record_of_experience.jpg",
-				"caption": "record of experience"
-			},
-			{
-				"type": "pdf",
-				"src": "/projects/rkc-coaching-records-and-fun-start-lesson-plans/coaching_record.pdf",
-				"caption": "coaching record"
-			}
-		],
-		"org": "Students / program staff",
-		"kind": "Work"
 	},
 	{
 		"slug": "rkc-coaching-and-canal-tour",
