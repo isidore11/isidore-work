@@ -172,7 +172,7 @@ export const ROLES: Role[] = [
 	},
 	{
 		id: "fairlead-systems",
-		title: "1st Class Electrical Assembly Technician (DoD Skillbridge)",
+		title: "Electrical Assembly Technician, Intern (DoD Skillbridge)",
 		org: "Fairlead Integrated Solutions",
 		location: "Portsmouth, VA",
 		kind: "Role",
@@ -236,7 +236,7 @@ export const ROLES: Role[] = [
 	},
 	{
 		id: "riverside-kayak-connection",
-		title: "Youth Coach and Historical Canal Tour Guide",
+		title: "Kayak Instructor and Tour Guide",
 		org: "Riverside Kayak Connection",
 		location: "Detroit, MI",
 		kind: "Role",
