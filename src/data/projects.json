@@ -392,7 +392,7 @@
 				"caption": "Project schedule (Gantt)"
 			}
 		],
-		"cover": "/projects/ece-4440-4991-capstone-dog-diving-scoring-system/cover_dog_diving_pipeline.svg",
+		"cover": "/projects/ece-4440-4991-capstone-dog-diving-scoring-system/cover_dog_diving_real_plan.png",
 		"body": "<h2>Problem</h2>\n<p>DockDogs dog-diving competitions rely on manual judging to estimate jump distance from the pool edge, introducing subjectivity and slow turnaround between jumps.</p>\n<h2>Specific Role</h2>\n<p>Contributing to the ECE 4440/4991 Fall 2026 capstone team designing a camera-based automated scoring system to detect entry and exit events at the pool edge and compute jump distance and flight time.</p>\n<h2>Trade-offs</h2>\n<p>Balancing camera placement, lighting variability, and real-time splash detection against embedded compute constraints and outdoor event portability.</p>\n<h2>Proof of Work</h2>\n<p>Initial system architecture sketch and formal Project Proposal PDF documenting requirements, sensor placement, and evaluation criteria.</p>\n<h2>Outcomes</h2>\n<p>Established the technical baseline and proposal for automated jump-distance and timing measurement to replace manual line judging.</p>",
 		"course": "ECE 4440/4991",
 		"term": "2026 Fall",
@@ -445,13 +445,13 @@
 		"assets": [
 			{
 				"type": "embed",
-				"src": "/projects/american-energy-society-energy-startups-dashboard/dashboard.html",
-				"caption": "Live demo (synthetic data)"
+				"src": "/projects/american-energy-society-energy-startups-dashboard/aes_dummy_dashboard.html",
+				"caption": "Synthetic placeholder dashboard (sectors hidden)"
 			},
 			{
 				"type": "embed",
-				"src": "/projects/american-energy-society-energy-startups-dashboard/aes_dummy_dashboard.html",
-				"caption": "Synthetic placeholder dashboard (sectors hidden)"
+				"src": "/projects/american-energy-society-energy-startups-dashboard/dashboard.html",
+				"caption": "Live demo (synthetic data)"
 			}
 		],
 		"cover": "/projects/american-energy-society-energy-startups-dashboard/cover.svg",
@@ -600,7 +600,7 @@
 				"caption": "LaRocco Undergrad Research Report 2026 Spring FIRST SUBMISSION"
 			}
 		],
-		"cover": "/projects/ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res/cover_gupta_ree_recovery.svg",
+		"cover": "/projects/ece-4907-gupta-lab-rare-earth-element-recovery-from-hdds-res/cover_gupta_real_figures.png",
 		"body": "<h2>Problem</h2>\n<p>Scrapped hard disk drives contain valuable rare-earth elements (REEs) that are difficult to characterize and recover efficiently at scale.</p>\n<h2>Specific Role</h2>\n<p>Conducted undergraduate research in the Gupta Lab (ECE 4907) investigating REE characterization and recovery pathways using laser-induced breakdown spectroscopy (LIBS), energy-dispersive X-ray spectroscopy (EDS), and laser ablation.</p>\n<h2>Trade-offs</h2>\n<p>Weighing rapid, minimal-prep elemental screening (LIBS) against higher spatial/elemental resolution (EDS) and material ablation control.</p>\n<h2>Proof of Work</h2>\n<p>Research report and experimental documentation detailing sample preparation, spectroscopic methods, and comparative findings.</p>\n<h2>Outcomes</h2>\n<p>Documented a repeatable lab workflow for identifying rare-earth elements in end-of-life hard-drive magnets to support downstream recovery studies.</p>",
 		"course": "ECE 4907",
 		"term": "2026 Spring",
