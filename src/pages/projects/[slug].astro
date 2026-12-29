@@ -15,7 +15,6 @@ const { project } = Astro.props;
 const dom = domainMap[project.domain];
 const images = project.assets.filter((a) => a.type === 'image' && a.src);
 const coverSrc = project.cover || (images.length ? images[0].src : null);
-const otherAssets = project.assets.filter((a) => a.type !== 'image' && a.src);
 const meta = [monthYear(project.date), project.category, project.effort, project.course, project.term].filter(Boolean);
 ---
 
@@ -103,18 +102,5 @@ const meta = [monthYear(project.date), project.category, project.effort, project
 			</section>
 		) : null}
 
-		{otherAssets.length ? (
-			<section class="detail-assets">
-				<h2>Documents &amp; Artifacts</h2>
-				<ul>
-					{otherAssets.map((a) => (
-						<li>
-							<a href={a.src} target="_blank" rel="noopener">{a.title || a.src.split('/').pop()}</a>
-							{a.type ? <span class="asset-kind"> ({a.type})</span> : null}
-						</li>
-					))}
-				</ul>
-			</section>
-		) : null}
 	</article>
 </Layout>
