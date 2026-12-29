@@ -364,19 +364,13 @@ export const EDUCATION: Education[] = [
 		current: true,
 	},
 	{
-		institution: "Germanna Community College",
-		from: "Spring 2024",
+		institution: "Virginia Community College System (TCC, NOVA, VPCC, Germanna)",
+		from: "Summer 2021",
 		to: "Spring 2024",
 		current: false,
 	},
 	{
-		institution: "Tidewater Community College",
-		from: "Summer 2021",
-		to: "Fall 2023",
-		current: false,
-	},
-	{
-		institution: "Wayne State University",
+		institution: "Wayne State University (no degree)",
 		from: "Winter 2017",
 		to: "Winter 2019",
 		current: false,
