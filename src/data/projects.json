@@ -453,7 +453,7 @@
 				"caption": "Live demo (synthetic data)"
 			}
 		],
-		"cover": "/projects/american-energy-society-energy-startups-dashboard/cover.svg",
+		"cover": "/projects/american-energy-society-energy-startups-dashboard/cover_aes_dummy_dashboard.png",
 		"body": "<h2>Problem</h2>\n<p>Energy-sector analysts needed an interactive way to explore startups across funding stage, sector, and geography without manually slicing spreadsheets.</p>\n<h2>Specific Role</h2>\n<p>Built the interactive visualization layer using D3.js and Plotly, and prepared a standalone public demo backed by synthetic data so the interface could be showcased without exposing proprietary employer records.</p>\n<h2>Trade-offs</h2>\n<p>Replaced live internal datasets with synthetic records to preserve confidentiality while retaining realistic filtering, hover details, and comparative layouts.</p>\n<h2>Proof of Work</h2>\n<p>Interactive D3/Plotly dashboard profiling energy startups by funding, stage, and sector, paired with the published preview artwork on this page.</p>\n<h2>Outcomes</h2>\n<p>Delivered a reusable, browser-based exploration tool demonstrating data-pipeline and interactive visualization skills for energy-tech research.</p>",
 		"org": "Internship employer (AES)",
 		"kind": "Work",
