@@ -208,3 +208,7 @@ portfolio_db/
 scrape_live/
 # session handoff state (agent-only, churns every wrap-up)
 HANDOFF.md
+
+### Temporary /wip page Basic Auth credentials
+# username: WIP
+# password: WIP
